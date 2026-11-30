@@ -267,9 +267,9 @@
    "rank": 11,
    "name": "Bohol Countryside Tour (Shared/Private)",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "about 8 hours, 8AM to 5PM",
    "price": null,
-   "blurb": "",
+   "blurb": "A full-day countryside tour of Bohol covering the Chocolate Hills, Philippine tarsier sanctuary, Loboc River, and historic sites, with a lunch cruise on the river. Guests can choose a shared group tour or a private tour, with pickup from hotels in Tagbilaran City or Panglao Island and a DOT-accredited guide.",
    "image": "https://triphappy.ph/wp-content/uploads/2024/12/hills-park-min.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2024/12/hills-park-min.jpg",
@@ -280,7 +280,57 @@
     "https://triphappy.ph/wp-content/uploads/2024/12/6-blood-compact-min.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-loboc_aerial1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/12-_bike-zip1a.jpg"
-   ]
+   ],
+   "steps": [
+    "8AM hotel pickup and meet the tour guide",
+    "Baclayon Church and Museum",
+    "Loboc River cruise with lunch on board (shared boat)",
+    "Philippine tarsier sanctuary",
+    "Bilar mahogany man-made forest",
+    "Chocolate Hills",
+    "Blood Compact Monument",
+    "Souvenir shopping",
+    "About 5PM return to hotel"
+   ],
+   "info": [
+    "Duration: about 8 hours, 8AM to 5PM",
+    "Pickup: hotels in Tagbilaran City or Panglao Island; 7:30AM for shared, 8AM for private",
+    "Type: shared group or private tour",
+    "Group size: at least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano",
+    "Dropoff: Tagbilaran City or Panglao Island hotels"
+   ],
+   "know": [
+    "Chocolate Hills viewdeck has 200+ steps",
+    "Wear comfortable clothes and shoes; bring sunglasses, hat, sunblock, camera",
+    "Cancellations 4 days or less before the tour incur a 100% fee",
+    "5% system charge is non-refundable, even if the provider cancels",
+    "Holiday surcharge of PHP 750 per group on Dec 25, Jan 1, May 1, and Good Friday",
+    "Stops may change at the guide's discretion; rates may change without notice"
+   ],
+   "inclusions": [
+    "Food and drinks",
+    "Entrance and admission fees",
+    "Services of a DOT-accredited professional tour guide",
+    "Air-conditioned transfers to and from Tagbilaran or Panglao hotels",
+    "River cruise with lunch on a shared boat"
+   ],
+   "exclusions": [
+    "Tips or gratuities (suggested PHP 100 to 200 per person)",
+    "Holiday surcharge of PHP 750 per group, paid to the guide before the tour"
+   ],
+   "rates": [
+    "Shared: PHP 4300 per person",
+    "Shared child (2 to 6 years): PHP 2150",
+    "Private 2-3 pax: PHP 5450 per person",
+    "Private 4-6 pax: PHP 4460 per person",
+    "Private 7-9 pax: PHP 4150 per person",
+    "Private 10+ pax: PHP 3920 per person",
+    "Private child 0-2 years: PHP 100 (no lunch)",
+    "Private add-on Chocolate Hills Adventure Park zipline: PHP 1625 per person (2-3 pax)"
+   ],
+   "priceText": "₱3,920",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-firefly-cruise-dinner",
@@ -289,9 +339,9 @@
    "rank": 12,
    "name": "Bohol Firefly Cruise & Dinner",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "4 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A relaxed evening cruise on Bohol's Abatan/Maribojoc River, with a packed dinner before the boat ride. Riverbank trees lit by fireflies make the night a striking natural show, viewed from a traditional outrigger boat.",
    "image": "https://triphappy.ph/wp-content/uploads/2024/12/3-firefly2-min.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2024/12/3-firefly2-min.jpg",
@@ -299,7 +349,47 @@
     "https://triphappy.ph/wp-content/uploads/2024/12/2-firefly_dock2-min.jpg",
     "https://triphappy.ph/wp-content/uploads/2024/12/6-firefly-min.jpg",
     "https://triphappy.ph/wp-content/uploads/2024/12/5-firefly_landing-min.jpg"
-   ]
+   ],
+   "steps": [
+    "6 PM hotel pickup in Tagbilaran City and Panglao Island",
+    "Packed dinner on arrival at the jump-off site",
+    "Boat ride upstream to watch fireflies along the riverbanks",
+    "9:30 PM drop-off at hotel"
+   ],
+   "info": [
+    "Duration: 4 hours",
+    "Pickup: Tagbilaran City and Panglao Island hotels",
+    "Dropoff: Tagbilaran City and Panglao Island hotels",
+    "Type: Firefly cruise with dinner",
+    "Group size: minimum 2 pax",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Rates may change without notice",
+    "Children 0-2 free without meal; 3-6 pay 50%; 7+ pay adult rate",
+    "Holiday surcharge of PHP 750 per group on Dec 25, Jan 1, May 1, and Good Friday, paid to driver",
+    "100% cancellation fee if cancelled 4 days or less before the event",
+    "5% system charge, non-refundable for any reason",
+    "Bring comfortable clothes, footwear, mosquito repellent, raincoat, and a waterproof bag"
+   ],
+   "inclusions": [
+    "Entry or admission fee",
+    "Air-conditioned transport with free hotel pickup and drop-off",
+    "Driver/guide",
+    "Packed dinner",
+    "Firefly tour on Loboc-Loay River or Abatan River"
+   ],
+   "exclusions": [
+    "Tips or gratuity (optional but appreciated)"
+   ],
+   "rates": [
+    "2-3 pax: PHP 4,470 per person",
+    "4-6 pax: PHP 3,650 per person",
+    "7-9 pax: PHP 3,300 per person",
+    "10+ pax: PHP 3,100 per person"
+   ],
+   "priceText": "₱3,100",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-dolphin-watching-island-hopping-balicasag-virgin",
@@ -308,9 +398,9 @@
    "rank": 13,
    "name": "Bohol Dolphin Watching & Island Hopping (Balicasag & Virgin)",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "about 7 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Spend the morning watching spinner and bottlenose dolphins in open water, then snorkel with sea turtles at Balicasag Island. Finish with a relaxing stop on Virgin Island's white sandbar for swimming and photos.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a-1.jpg",
@@ -321,7 +411,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/9-virgin-island1A-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/10-virgin-island_disciples-boat-1.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/11-virgin-island3-edited-1.png"
-   ]
+   ],
+   "steps": [
+    "Hotel pickup around 6 AM",
+    "Reach the dolphin area around 6:30 AM",
+    "Boat to Balicasag Island by about 7:30 AM",
+    "Swimming and snorkeling at Balicasag",
+    "Lunch and beach time",
+    "Visit the Virgin Island sandbar",
+    "Return to hotel around 12 to 1 PM"
+   ],
+   "info": [
+    "Duration: about 7 hours",
+    "Pickup: Tagbilaran City or Panglao Island hotels",
+    "Type: Boat-based dolphin watching and island hopping",
+    "Group size: minimum 2 people"
+   ],
+   "know": [
+    "Dolphin and turtle sightings depend on sea and weather and aren't guaranteed",
+    "Return may come earlier due to weather or Coast Guard advice",
+    "Kids 0-2 go free without lunch; ages 3-6 pay half; age 7+ pays adult rate",
+    "PHP 1000 per group surcharge on Dec 25, Jan 1, May 1, and Good Friday, paid to the guide",
+    "Full refund if canceled 4+ days ahead; no refund within 3 days",
+    "A 5% system charge is non-refundable"
+   ],
+   "inclusions": [
+    "Local guide",
+    "Land transfers within Tagbilaran and Panglao",
+    "Boat transfers with crew",
+    "Dolphin watching stop",
+    "Balicasag snorkeling with a guide and sea turtle viewing",
+    "Lunch",
+    "Virgin Island sandbar visit",
+    "Mask and snorkel use"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)"
+   ],
+   "rates": [
+    "2-3 pax: PHP 4090 per person",
+    "4-6 pax: PHP 3070 per person",
+    "7-9 pax: PHP 2820 per person",
+    "10+ pax: PHP 2670 per person"
+   ],
+   "priceText": "₱2,670",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-dolphin-watching-pamilacan-island-shared-private",
@@ -330,9 +464,9 @@
    "rank": 14,
    "name": "Bohol Dolphin Watching & Pamilacan Island (Shared/Private)",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "8 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A half-day boat trip to where spinner and bottlenose dolphins can be seen leaping in open sea, followed by Pamilacan Island for beach time, snorkeling, and seaside lunch. Dolphin sightings depend on the weather and are not guaranteed.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a.jpg",
@@ -341,7 +475,55 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-pamilacan_aerial.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-pamilacan_boat-hand-fish.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-pamilacan_fish0d.png"
-   ]
+   ],
+   "steps": [
+    "6 AM hotel pickup",
+    "Depart from Baclayon Pier or beachfront",
+    "Reach the dolphin watching area",
+    "Sail to Pamilacan Island",
+    "Village tour on arrival",
+    "Lunch on the beach",
+    "Swimming and snorkeling",
+    "Return to Baclayon Pier",
+    "Drop-off at hotel"
+   ],
+   "info": [
+    "Duration: 8 hours",
+    "Pickup: Tagbilaran City or Panglao Island hotels",
+    "Type: Shared or private",
+    "Group size: at least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano"
+   ],
+   "know": [
+    "Sightings depend on weather and aren't guaranteed",
+    "Return may be earlier due to weather or coast guard advice",
+    "100% cancellation fee if cancelled 4 days or less before",
+    "5% system charge is non-refundable, even if the provider cancels",
+    "PHP 750 per group surcharge on Christmas, New Year's, Labor Day, and Good Friday, paid to the driver",
+    "Ages 0-2 free without meal; ages 3-6 pay 50%; age 7+ pay adult rate"
+   ],
+   "inclusions": [
+    "Local guide",
+    "Air-conditioned land transfers in Tagbilaran or Panglao",
+    "Round-trip boat transfers",
+    "Spotter's fee",
+    "Visit to the dolphin area",
+    "Seaside restaurant lunch",
+    "Beach swimming",
+    "Snorkeling in coral gardens"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)"
+   ],
+   "rates": [
+    "Shared: PHP 3150 per person",
+    "Private 2-3 pax: PHP 4090 per person",
+    "Private 4-6 pax: PHP 3070 per person",
+    "Private 7-9 pax: PHP 2820 per person",
+    "Private 10+ pax: PHP 2670 per person"
+   ],
+   "priceText": "₱2,670",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-dolphin-watching-countryside-tour",
@@ -350,9 +532,9 @@
    "rank": 15,
    "name": "Bohol Dolphin Watching & Countryside Tour",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "about 12 hours (6 AM to 6 PM)",
    "price": null,
-   "blurb": "",
+   "blurb": "A half-day dolphin watch combined with a Bohol countryside tour, suited to visitors with limited time. The day includes a stop at Pamilacan Island for beach swimming or a village visit, then a river cruise lunch and famous inland sights.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins3a.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins3a.jpg",
@@ -363,7 +545,60 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-tarsier3_sleep.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-loboc_cruise2-copy.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-loboc_dance3.jpg"
-   ]
+   ],
+   "steps": [
+    "6 AM hotel pickup",
+    "Travel to the dolphin-watching area in open sea",
+    "Pamilacan Island village tour or beach swim",
+    "Return to the mainland",
+    "Lunch on a Loboc River cruise with folk dance performance",
+    "Visit Baclayon Church and Museum",
+    "Tarsier Sanctuary stop",
+    "Bilar man-made forest",
+    "Chocolate Hills viewpoint",
+    "6 PM return to hotel"
+   ],
+   "info": [
+    "Duration: about 12 hours (6 AM to 6 PM)",
+    "Pickup: any hotel in Tagbilaran City or Panglao Island",
+    "Dropoff: any hotel in Tagbilaran City or Panglao Island",
+    "Group size: at least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano"
+   ],
+   "know": [
+    "Dolphin sightings depend on sea and weather conditions",
+    "Holiday surcharge of PHP 750 per group on Dec 25, Jan 1, May 1 and Good Friday, paid to the driver",
+    "Cancellations 4 days or less before the tour incur a 100% fee",
+    "A 5% system charge is non-refundable, even if the provider cancels",
+    "Rates may change without notice",
+    "Bring swimwear, waterproof shoes, sun protection and a dry bag"
+   ],
+   "inclusions": [
+    "DOT-accredited tour guide",
+    "Round-trip land transfers in Tagbilaran and Panglao",
+    "Boat transfers",
+    "All entrance fees",
+    "Visit to the dolphin area",
+    "Pamilacan Island beach swimming",
+    "Loboc River cruise with lunch on board",
+    "Baclayon Church, Tarsier Sanctuary, Bilar forest and Chocolate Hills"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)",
+    "Holiday surcharge on select dates",
+    "5% system charge (non-refundable)"
+   ],
+   "rates": [
+    "2-3 pax: PHP 8640 per person",
+    "4-6 pax: PHP 7140 per person",
+    "7-9 pax: PHP 6640 per person",
+    "10 or more pax: PHP 5840 per person",
+    "Children 0-2 years: free, no meal included",
+    "Children 3-6 years: 50% of rate",
+    "Children 7 years and older: adult rate"
+   ],
+   "priceText": "₱5,840",
+   "priceNote": "From, per person"
   },
   {
    "id": "panglao-to-oslob-whale-shark-adventure-day-tour",
@@ -372,9 +607,9 @@
    "rank": 16,
    "name": "Panglao to Oslob Whale Shark Adventure Day Tour",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "full day, about 5:00 AM to 4:00 PM",
    "price": null,
-   "blurb": "",
+   "blurb": "Full-day trip from Panglao to Oslob, Cebu, for swimming with or watching whale sharks, with roundtrip boat transfers and breakfast included. Suited to couples, families, and groups, it combines marine wildlife, sea travel, and South Cebu scenery in one day.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/03/1-oslob-whaleshark-water8-3.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/03/1-oslob-whaleshark-water8-3.jpg",
@@ -382,7 +617,53 @@
     "https://triphappy.ph/wp-content/uploads/2025/03/5-whaleshark_boats-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/03/6-oslob-whaleshark-water-1.png",
     "https://triphappy.ph/wp-content/uploads/2025/03/apekop-1-1.jpg"
-   ]
+   ],
+   "steps": [
+    "5:00 AM: pickup within Panglao Island",
+    "6:30 AM: boat departs Panglao",
+    "8:30 AM: arrive Oslob, transfer to whale shark interaction center",
+    "8:45-10:00 AM: whale shark watching or snorkeling",
+    "10:00-10:45 AM: breakfast, then transfer to port",
+    "11:30 AM: boat returns to Panglao",
+    "2:00-4:00 PM: arrival at hotel"
+   ],
+   "info": [
+    "Duration: full day, about 5:00 AM to 4:00 PM",
+    "Pickup: Panglao hotels, private AC door-to-door transport",
+    "Type: shared boat day tour, Panglao to Oslob",
+    "Boat ride: about 2 hours each way, up to 2.5 hours in choppy seas"
+   ],
+   "know": [
+    "Return boat from Oslob leaves strictly at 11:30 AM",
+    "Whale shark slots depend on actual arrival time and are not guaranteed",
+    "Non-Philippine residents pay PHP 500 per person surcharge to the driver-guide",
+    "Tagbilaran pickups carry a PHP 800-1,000 per group surcharge",
+    "Full refund if cancelled 5+ days ahead; no refund at 4 days or less",
+    "If whale shark activity is not possible, the tour switches to Tumalog Falls"
+   ],
+   "inclusions": [
+    "Roundtrip boat transfers, Panglao to Oslob",
+    "Private AC transport in Panglao (door-to-door)",
+    "Non-AC multicab transport in Oslob with driver-guide",
+    "Breakfast",
+    "Whale shark interaction fee",
+    "Boat ride during the activity",
+    "Life vest and mask",
+    "Shared boat experience"
+   ],
+   "exclusions": [
+    "Underwater camera (rentable on site, optional)",
+    "Swim fins (rentable on site)"
+   ],
+   "rates": [
+    "2 pax: PHP 5,350 per person",
+    "3-4 pax: PHP 5,100 per person",
+    "5-6 pax: PHP 4,950 per person",
+    "7+ pax: PHP 4,875 per person",
+    "Tagbilaran City hotel surcharge: PHP 800 per group up to 4 pax; PHP 1,000 per group up to 10 pax"
+   ],
+   "priceText": "₱4,875",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-whale-shark-adventure-half-day",
@@ -391,9 +672,9 @@
    "rank": 17,
    "name": "Bohol Whale Shark Adventure (Half Day)",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "4 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Half-day whale shark tour in Lila, Bohol, with hotel pickup, a 30-minute boat interaction to swim with or view the sharks, and an optional lunch. TripHappy says whale shark watching in Lila is expected to resume in November 2026, pending official approval.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-LILA-BOHOL-WHALE-SHARKS.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-LILA-BOHOL-WHALE-SHARKS.jpg",
@@ -401,7 +682,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/3-SWIM-WITH-WHALE-SHARKS-IN-LILA-BOHOL.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/4-LILA-BOHOL-WHALE-SHARK-BRIEFING.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/5-LILA-BOHOL-WHALE-SHARK-INTERACTION-BOAT-1.jpg"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: hotel pickup in Tagbilaran City or Panglao Island",
+    "8:00-8:30 AM: arrive at Barangay Taug, Lila",
+    "8:30-9:30 AM: briefing and whale shark interaction, depending on queue",
+    "9:30-11 AM: optional lunch (add-on)",
+    "11 AM-12 PM: return to hotel"
+   ],
+   "info": [
+    "Duration: 4 hours",
+    "Pickup: Any hotel in Tagbilaran City or Panglao Island",
+    "Type: Half-day whale shark swim or watch",
+    "Group size: at least 2",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Not yet bookable on TripHappy's site; ask for the reopening date",
+    "Weather dependent; cancellation odds are about 15% (Jan to mid-June), 60% (late June to Oct), and 30% (Nov to Jan)",
+    "Cancel 4+ days ahead for full refund; 3 or fewer days, no refund",
+    "Weather cancellations still forfeit the 5% processing fee",
+    "Bring your own snorkel gear, which is better than on-site rentals",
+    "Bring swimwear, water shoes, sunscreen, hat, and a dry bag"
+   ],
+   "inclusions": [
+    "Round-trip air-conditioned transfers within Panglao and Tagbilaran",
+    "Entrance fee",
+    "Whale shark interaction",
+    "Mask and snorkel rental"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)",
+    "Optional lunch add-ons",
+    "Holiday surcharge: PHP 750 per group on Dec 25, Jan 1, May 1, and Good Friday, paid to driver"
+   ],
+   "rates": [
+    "1 pax: PHP 5,795 per person",
+    "2-3 pax: PHP 4,300 per person",
+    "4-6 pax: PHP 3,900 per person",
+    "7-9 pax: PHP 3,600 per person",
+    "10+ pax: PHP 3,400 per person",
+    "Children: 0-2 free (no meal); 3-6 at 50%; 7+ adult rate",
+    "Add-on: seaside lunch PHP 550 per person; Loboc river cruise lunch PHP 1,200 per person"
+   ],
+   "priceText": "₱3,400",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-whale-shark-countryside-combo-tour",
@@ -410,9 +735,9 @@
    "rank": 18,
    "name": "Bohol Whale Shark & Countryside Combo Tour",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Combines a whale shark interaction in Lila with a full countryside tour of Bohol. Includes a lunch cruise on the Loboc River and stops at the Chocolate Hills and tarsier sanctuary.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_lila1b.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_lila1b.png",
@@ -423,7 +748,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_loboc_cruise2_4edbfa4222.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_loboc_dance3_9f3071ab0c.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_loboc_dance5_a03340eba3.jpg"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: hotel pickup in Tagbilaran City or Panglao Island",
+    "8:00-8:30 AM: arrive at Barangay Taug, Lila",
+    "8:30-9:30 AM: briefing and whale shark interaction, depending on queue",
+    "10 AM-5 PM: lunch on Loboc River, then countryside stops",
+    "Countryside stops: Chocolate Hills, tarsier area, old churches, Bilar man-made forest",
+    "6 PM: return to hotel"
+   ],
+   "info": [
+    "Duration: 10 hours",
+    "Pickup: Tagbilaran City or Panglao Island hotels",
+    "Type: Whale shark interaction plus countryside tour combo",
+    "Group size: at least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano"
+   ],
+   "know": [
+    "Not yet bookable; whale shark watching expected to resume November 2026, pending approval",
+    "Bring swim gear, water shoes, hat, sunblock, dry bag, and waterproof camera",
+    "On-site snorkel gear may be worn out, so bringing your own is advised",
+    "Cancel 4+ days ahead for full refund; 3 days or less gets no refund",
+    "Weather cancellations incur a non-refundable 5% processing fee",
+    "Itinerary timing may change at the guide's discretion"
+   ],
+   "inclusions": [
+    "Air-conditioned round-trip transfers within Panglao and Tagbilaran",
+    "Whale shark interaction",
+    "Countryside tour with lunch on the Loboc River",
+    "All entrance fees",
+    "Licensed DOT-accredited professional guide"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)"
+   ],
+   "rates": [
+    "1 pax: PHP 9,645 per person (2025 rate)",
+    "2-3 pax: PHP 7,000 per person",
+    "4-6 pax: PHP 6,150 per person",
+    "7-9 pax: PHP 5,950 per person",
+    "10+ pax: PHP 5,650 per person",
+    "Children 0-2 free (no meal); ages 3-6 at 50%; age 7+ pays adult rate",
+    "Holiday surcharge: PHP 750 per group on select dates, paid to driver"
+   ],
+   "priceText": "₱5,650",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-whale-shark-twin-falls-adventure",
@@ -432,9 +801,9 @@
    "rank": 19,
    "name": "Bohol Whale Shark & Twin Falls Adventure",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Combines a whale shark swim or boat viewing at Lila with a visit to Pahangog Twin Falls in one day trip from Panglao or Tagbilaran. Whale shark watching in Bohol is expected to resume in November 2026, pending official approval.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-BOHOL-WHALE-SHARK-TOUR.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/3-BOHOL-WHALE-SHARK-TOUR.jpg",
@@ -445,7 +814,53 @@
     "https://triphappy.ph/wp-content/uploads/2025/04/5_20250404_115554.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/6-LILA-BOHOL-WHALE-SHARK-BRIEFING.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/4-SWIM-WITH-WHALE-SHARKS-IN-LILA-BOHOL.jpg"
-   ]
+   ],
+   "steps": [
+    "Hotel pickup around 7 AM in Tagbilaran City or Panglao Island",
+    "Arrive at Barangay Taug, Lila around 8 to 8:30 AM",
+    "Briefing, then whale shark interaction around 8:30 to 9:30 AM, depending on queue",
+    "Seaside lunch around 10 to 11:30 AM",
+    "After lunch, 15-minute walk to Pahangog Falls",
+    "Climb about 270 steps (roughly 15 minutes) to the falls",
+    "Return to hotel around 5 PM"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: Hotels in Tagbilaran City or Panglao Island",
+    "Dropoff: Hotels in Tagbilaran City or Panglao Island",
+    "Group size: At least 2",
+    "Languages: English, Filipino (Tagalog, Cebuano)"
+   ],
+   "know": [
+    "Not yet bookable; ask TripHappy for the reopening date",
+    "Whale shark watching is weather dependent and may be cancelled",
+    "Cancellation: full refund 4+ days before; no refund 3 days or less",
+    "Weather cancellations incur a non-refundable 5% processing fee",
+    "Holiday surcharge of PHP 750 per group, paid to driver (Dec 25, Jan 1, May 1, Good Friday)",
+    "Children 0-2 free without meal; 3-6 at 50%; 7+ pay adult rate"
+   ],
+   "inclusions": [
+    "Entrance or admission fee",
+    "Roundtrip air-conditioned transfers",
+    "Whale shark interaction",
+    "Seaside lunch",
+    "Pahangog Falls visit with entrance fee",
+    "Tour facilitator",
+    "Mask and snorkel rental"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional but appreciated)"
+   ],
+   "rates": [
+    "1 pax: PHP 7,875 per person",
+    "2-3 pax: PHP 6,250 per person",
+    "4-6 pax: PHP 5,600 per person",
+    "7-9 pax: PHP 5,300 per person",
+    "10+ pax: PHP 5,100 per person",
+    "Listed 2025 rates; subject to change without notice"
+   ],
+   "priceText": "₱5,100",
+   "priceNote": "From, per person"
   },
   {
    "id": "napaling-sardines-hinagdanan-cave-pahangog-twin-falls",
@@ -454,9 +869,9 @@
    "rank": 20,
    "name": "Napaling Sardines, Hinagdanan Cave & Pahangog Twin Falls",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Snorkel alongside thousands of sardines at Napaling, then take an optional swim in Hinagdanan Cave's calm waters. Enjoy a seaside lunch before visiting the refreshing Pahangog Waterfalls.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/04/3_20250402_103634.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/04/3_20250402_103634.jpg",
@@ -467,7 +882,49 @@
     "https://triphappy.ph/wp-content/uploads/2025/04/5_20250402_105147.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/04/6_20250402_104801.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/04/6_20250404_120333.jpg"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: Hotel pickup in Tagbilaran City or Panglao Island",
+    "7:30 AM: Arrive at Brgy. Tangnan Panglao (Napaling)",
+    "7:30-8:30 AM: Sardine run snorkeling",
+    "9:00 AM: Hinagdanan Cave",
+    "10:30-11:30 AM: Lunch at a seaside restaurant",
+    "After lunch: Visit Pahangog Waterfalls",
+    "5:00 PM: Return to hotel"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: Tagbilaran City or Panglao Island hotels",
+    "Group size: At least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano"
+   ],
+   "know": [
+    "Twin Falls involves a motorcycle tandem ride and a 276-step trek down and back",
+    "Provided masks and snorkels may be in poor condition; bringing your own is advised",
+    "Cancellations 4+ days ahead get a full refund; 3 days or less get no refund",
+    "A 5% system charge is non-refundable, even if the provider cancels",
+    "Bring swimwear, water shoes, sunblock, a dry bag, and a change of clothes"
+   ],
+   "inclusions": [
+    "Roundtrip air-conditioned transfers within Panglao and Tagbilaran",
+    "Napaling snorkeling experience",
+    "Hinagdanan Cave visit with life vest",
+    "Seaside lunch",
+    "Pahangog Waterfalls entrance fee",
+    "Mask and snorkel"
+   ],
+   "exclusions": [
+    "Tips or gratuities (optional)",
+    "PHP 750 per group surcharge on Dec 25, Jan 1, May 1, and Good Friday"
+   ],
+   "rates": [
+    "2-3 pax: PHP 5,735/pax",
+    "4-6 pax: PHP 5,450/pax",
+    "7-9 pax: PHP 4,805/pax",
+    "10+ pax: PHP 4,395/pax"
+   ],
+   "priceText": "₱4,395",
+   "priceNote": "From, per person"
   },
   {
    "id": "napaling-sardines-bohol-countryside-tour",
@@ -476,9 +933,9 @@
    "rank": 21,
    "name": "Napaling Sardines & Bohol Countryside Tour",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Snorkel among thousands of sardines at the Napaling Sardine Run, with an optional swim in Hinagdanan Cave. Lunch on the Loboc River, then visits to the Tarsier sanctuary, Chocolate Hills, old churches, and Bilar's Manmade Forest.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
@@ -489,7 +946,48 @@
     "https://triphappy.ph/wp-content/uploads/2025/04/2_Screenshot-2025-04-07-at-4.53.11-PM_.png",
     "https://triphappy.ph/wp-content/uploads/2025/04/6_Screenshot-2025-04-07-at-4.58.35-PM-1.png",
     "https://triphappy.ph/wp-content/uploads/2025/04/5_20250402_105147.jpg"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: hotel pickup in Tagbilaran/Panglao",
+    "8-8:30 AM: sardine run snorkeling",
+    "9 AM: Hinagdanan Cave",
+    "10 AM-5 PM: lunch on the Loboc River and countryside tour (Chocolate Hills, Tarsier area, old churches, Bilar Manmade Forest)",
+    "6 PM: return to hotel"
+   ],
+   "info": [
+    "Duration: 10 hours",
+    "Pickup: Tagbilaran City/Panglao Island hotels",
+    "Type: private tour",
+    "Group: at least 2"
+   ],
+   "know": [
+    "Tour runs 7 AM-6 PM; return may be earlier due to weather or Coast Guard advice",
+    "100% cancellation fee if cancelled 4 days or less before the event",
+    "5% system charge is non-refundable, even if the provider cancels",
+    "Bring swimwear, waterproof footwear, sunblock, dry bag, mask and snorkel",
+    "Holiday surcharge of PHP 750/group (Dec 25, Jan 1, May 1, Good Friday), paid to driver"
+   ],
+   "inclusions": [
+    "Roundtrip air-conditioned transfers within Panglao and Tagbilaran",
+    "Napaling snorkeling",
+    "Hinagdanan Cave visit",
+    "Countryside tour with Loboc River lunch",
+    "All entrance fees",
+    "DOT-accredited tour guide"
+   ],
+   "exclusions": [
+    "Tips/gratuities (optional but appreciated)"
+   ],
+   "rates": [
+    "Private 2-3 pax: PHP 7,465/pax",
+    "Private 4-6 pax: PHP 6,320/pax",
+    "Private 7-9 pax: PHP 5,890/pax",
+    "Private 10+ pax: PHP 5,645/pax",
+    "Holiday surcharge: PHP 750/group",
+    "Rates may change without notice"
+   ],
+   "priceText": "₱5,645",
+   "priceNote": "From, per person"
   },
   {
    "id": "napaling-sardine-run-hinagdanan-cave-adventure",
@@ -498,9 +996,9 @@
    "rank": 22,
    "name": "Napaling Sardine Run & Hinagdanan Cave Adventure",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "4 hours, roughly 7:00 AM to 11:30 AM",
    "price": null,
-   "blurb": "",
+   "blurb": "Snorkel at Napaling Reef in Panglao, known for clear water, healthy corals, reef fish, and a seasonal sardine run. Then visit Hinagdanan Cave, a naturally lit limestone cavern with an optional swim in its cool underground pool.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
@@ -511,7 +1009,48 @@
     "https://triphappy.ph/wp-content/uploads/2025/04/5_Screenshot-2025-04-07-at-4.52.26-PM.png",
     "https://triphappy.ph/wp-content/uploads/2025/04/6_Screenshot-2025-04-07-at-4.58.35-PM-1.png",
     "https://triphappy.ph/wp-content/uploads/2025/04/7_Screenshot-2025-04-07-at-5.01.27-PM.png"
-   ]
+   ],
+   "steps": [
+    "About 7:00 AM: hotel pickup",
+    "Snorkeling at Napaling Reef",
+    "Hinagdanan Cave visit and optional swim",
+    "About 11:30 AM: hotel drop-off"
+   ],
+   "info": [
+    "Duration: 4 hours, roughly 7:00 AM to 11:30 AM",
+    "Pickup: Tagbilaran City or Panglao Island hotels",
+    "Type: Private tour",
+    "Group size: at least 2",
+    "Languages: English, Tagalog"
+   ],
+   "know": [
+    "Sardine sightings are seasonal and not guaranteed; reef snorkeling continues without them",
+    "Return may be earlier due to weather or Coast Guard advisories",
+    "Valuables with the guide or in the vehicle are at your own risk",
+    "Bring a waterproof pouch for valuables while swimming",
+    "5% system charge is non-refundable, even if the provider cancels"
+   ],
+   "inclusions": [
+    "All entrance fees",
+    "Private air-conditioned roundtrip transport from hotel",
+    "Driver guide",
+    "Napaling snorkeling experience",
+    "Mask and snorkel"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)",
+    "Lunch add-on at PHP 1,050 per person"
+   ],
+   "rates": [
+    "Private 2-3 pax: PHP 2,880/pax",
+    "Private 4-6 pax: PHP 2,470/pax",
+    "Private 7-9 pax: PHP 2,295/pax",
+    "Private 10+ pax: PHP 2,185/pax",
+    "Children 3-6 yrs: 50% of rate; ages 0-2 free",
+    "Holiday surcharge: PHP 750/group on select holidays"
+   ],
+   "priceText": "₱2,185",
+   "priceNote": "From, per person"
   },
   {
    "id": "panglao-island-eco-cultural-tour-napaling-sardine-run",
@@ -520,9 +1059,9 @@
    "rank": 23,
    "name": "Panglao Island Eco Cultural Tour & Napaling Sardine Run",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "about 9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A Panglao Island eco-cultural tour covers historic landmarks, a farm visit, and an organic seaside lunch. An optional add-on includes snorkeling at the Napaling Reef sardine run.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/4-napaling1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/4-napaling1.jpg",
@@ -533,7 +1072,53 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-_hinagdanan-cave3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-_shell-museum.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-_south-farm2.jpg"
-   ]
+   ],
+   "steps": [
+    "7:30AM hotel pickup",
+    "8AM snorkeling at Napaling sardine run (sardine option)",
+    "9:20AM Hinagdanan Cave visit",
+    "10:20AM-12:30PM lunch at Bohol Bee Farm",
+    "1PM Dauis Church and Miracle Well",
+    "Sea Shells Museum and Panglao Church with watch tower",
+    "South Farm visit",
+    "5:30PM hotel drop-off"
+   ],
+   "info": [
+    "Duration: about 9 hours",
+    "Pickup: Tagbilaran or Panglao hotels",
+    "Type: eco-cultural tour, optional sardine run snorkel",
+    "Group size: 2 pax minimum",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Rates may change without notice",
+    "Itinerary may shift per guide's discretion and conditions",
+    "Holiday surcharges apply on Dec 25, Jan 1, May 1, and Good Friday",
+    "5% system charge is non-refundable, even if the provider cancels",
+    "Tips are not mandatory but appreciated"
+   ],
+   "inclusions": [
+    "DOT-accredited professional tour guide",
+    "Round-trip hotel transfers in Tagbilaran and Panglao",
+    "Organic lunch at Bohol Bee Farm",
+    "Snorkel and mask for sardine run (sardine option)",
+    "South Farm tour, horseback riding, and animal feeding",
+    "Tour entrance fees"
+   ],
+   "exclusions": [
+    "Tips and gratuities",
+    "Holiday surcharge paid to guide"
+   ],
+   "rates": [
+    "Eco-cultural 2-3 pax: PHP 4,510/pax",
+    "Eco-cultural 4-6 pax: PHP 3,775/pax",
+    "Eco-cultural 7-9 pax: PHP 3,450/pax",
+    "Eco-cultural 10+ pax: PHP 3,320/pax",
+    "With sardine run 2-3 pax: PHP 5,350/pax",
+    "With sardine run 4-6 pax: PHP 4,620/pax"
+   ],
+   "priceText": "₱3,320",
+   "priceNote": "From, per person"
   },
   {
    "id": "wonders-of-anda-bohol",
@@ -542,9 +1127,9 @@
    "rank": 24,
    "name": "Wonders of Anda Bohol",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "12 hours (approx. 6AM to 6:30PM)",
    "price": null,
-   "blurb": "",
+   "blurb": "Spend one day seeing Anda's highlights, including waterfalls, rice terraces, Lamanoc Island, snorkeling, and an optional cave pool swim. Lunch is served on a white-sand beach, and the roughly 12-hour tour includes hotel pickup and drop-off in Tagbilaran or Panglao.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-banner.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-banner.jpg",
@@ -555,7 +1140,53 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/7-lamanoc_hermatite2.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-lamanoc_boat-coffin.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/9-lamanoc_footbridge.png"
-   ]
+   ],
+   "steps": [
+    "6AM: Hotel pickup in Tagbilaran or Panglao",
+    "9AM: Arrive at Cadapdapan",
+    "Can-umantad Falls and Cadapdapan Rice Terraces",
+    "12PM: Lunch at Quinale Beach",
+    "1PM: Guided Lamanoc Island tour of cave paintings, boat coffins, rock shelter and caves",
+    "2:30PM: Snorkeling at coral gardens with giant clams",
+    "4:30PM: Leave Anda",
+    "6:30PM: Hotel drop-off"
+   ],
+   "info": [
+    "Duration: 12 hours (approx. 6AM to 6:30PM)",
+    "Pickup: Tagbilaran City or Panglao Island hotels and resorts",
+    "Type: Day tour with guided sightseeing and snorkeling",
+    "Group: At least 2 people",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Falls visit includes a 2 km bumpy motorcycle ride, not advised for those with physical difficulties",
+    "Those skipping the falls can wait in the vehicle",
+    "Swimming at the falls is possible only in dry season, at the guide's discretion",
+    "Bring swimwear, a change of clothes, hat, sunscreen, camera, and dry bag",
+    "Cancellations 4 days or less before the event incur a 100% fee"
+   ],
+   "inclusions": [
+    "Food and drinks",
+    "Entrance and admission fees",
+    "Round-trip air-conditioned transfers in Panglao and Tagbilaran",
+    "Can-umantad Falls and Cadapdapan Rice Terraces visits",
+    "Guided Lamanoc Island tour",
+    "Snorkeling with giant clams"
+   ],
+   "exclusions": [
+    "Tips (optional)",
+    "Cabagnow Cave Pool add-on: PHP 600/person, paid on-site",
+    "Holiday surcharge on Dec 25, Jan 1, May 1, and Good Friday: PHP 750/group"
+   ],
+   "rates": [
+    "1 pax: PHP 9,768/pax",
+    "2–3 pax: PHP 6,600/pax",
+    "4–6 pax: PHP 5,400/pax",
+    "7–9 pax: PHP 4,800/pax",
+    "10+ pax: PHP 4,450/pax"
+   ],
+   "priceText": "₱4,450",
+   "priceNote": "From, per person"
   },
   {
    "id": "cambuhat-river-cruise-oyster-farm-tour",
@@ -564,9 +1195,9 @@
    "rank": 25,
    "name": "Cambuhat River Cruise & Oyster Farm Tour",
    "destination": "Bohol",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A relaxing eco tour of an oyster farm in Buenavista, reached by paddle boat along a mangrove river. The day includes a family-style lunch and a community presentation with local song and dance.",
    "image": "https://triphappy.ph/wp-content/uploads/2024/12/cambuhat1-min.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2024/12/cambuhat1-min.jpg",
@@ -577,7 +1208,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat6.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat7.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat8.jpg"
-   ]
+   ],
+   "steps": [
+    "8AM hotel pickup in Tagbilaran or Panglao",
+    "10AM arrive in Buenavista and start the tour",
+    "Paddle boat cruise through mangroves to the oyster farm",
+    "12NN lunch by the river",
+    "Community talk on oyster culture and mangrove management",
+    "Visit Loon Church",
+    "2:30PM leave Buenavista; optional Punta Cruz Watchtower stop",
+    "5PM hotel drop-off"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: any hotel in Tagbilaran City or Panglao Island",
+    "Type: river cruise and oyster farm eco tour",
+    "Group size: at least 2",
+    "Languages: English, Filipino (Tagalog), Cebuano"
+   ],
+   "know": [
+    "Full refund if canceled 4+ days ahead; no refund within 3 days",
+    "Itinerary may change at the tour guide's discretion or due to conditions",
+    "Bring comfortable clothes, sunglasses, hat, sunblock, and a light bag",
+    "Tips are not mandatory but are appreciated"
+   ],
+   "inclusions": [
+    "Entry or admission fee",
+    "Private roundtrip hotel transfers in Tagbilaran and Panglao",
+    "River cruise and oyster farm tour",
+    "Family-style lunch",
+    "Local guide",
+    "Optional Punta Cruz Watchtower visit"
+   ],
+   "exclusions": [
+    "Tips and gratuities"
+   ],
+   "rates": [
+    "1 pax: PHP 7,300 per pax",
+    "2-3 pax: PHP 5,860 per pax",
+    "4-6 pax: PHP 4,550 per pax",
+    "7-9 pax: PHP 4,200 per pax",
+    "10+ pax: PHP 3,820 per pax",
+    "Ages 3-6: 50% of adult rate (0-2 free without meal)"
+   ],
+   "priceText": "₱3,820",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-island-hopping-premium-boat-private",
@@ -586,9 +1261,9 @@
    "rank": 26,
    "name": "Cebu Island Hopping – Premium Boat Private",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 9:00 AM-4:00 PM",
    "price": null,
-   "blurb": "",
+   "blurb": "Private island hopping on your own premium outrigger boat with padded seating, suited to families, friends, and company outings. Choose from four itineraries across Deluxe and Basic packages, with optional round-trip hotel transfers from Mactan and Cebu City hotels.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/10/viber_image_2026-10-16_12-01-46-028-1.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/10/viber_image_2026-10-16_12-01-46-028-1.webp",
@@ -599,6 +1274,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/10/fruits_.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/lunch2_.webp"
+   ],
+   "steps": [
+    "7:30-8:00 AM: hotel pickup, if transfers are selected",
+    "8:30 AM: arrive at the Mactan port",
+    "9:00 AM: boat departs",
+    "9:00 AM-4:00 PM: private island hopping and snorkeling, based on package",
+    "4:00 PM: return to the Mactan port",
+    "5:00 PM: approximate hotel drop-off, if transfers are selected"
+   ],
+   "info": [
+    "Duration: about 9:00 AM-4:00 PM",
+    "Pickup: optional round-trip hotel transfers from Mactan and Cebu City hotels",
+    "Type: private boat tour, maximum 26 persons",
+    "Destinations: Caohagan, Nalusuan, and Gilutungan Marine Sanctuary",
+    "Packages: Deluxe (Options 1-3) and Basic (Option 4, sanctuaries only)"
+   ],
+   "know": [
+    "Non-swimmers can snorkel with crew help while holding a life ring",
+    "Itinerary may change due to weather, sea conditions, tides, or operations",
+    "Bad weather may cause postponement or cancellation, sometimes confirmed by 7:00 AM",
+    "You may bring your own food and drinks on board",
+    "The boat has a fully enclosed toilet"
+   ],
+   "inclusions": [
+    "Private premium outrigger boat with padded seating and crew",
+    "Lunch onboard",
+    "Life vests and life rings",
+    "Terminal and docking fees",
+    "Deluxe: local guide, snorkel gear, towel, entrance and environmental fees",
+    "Deluxe: soda, beer, fruit, and handline fishing"
+   ],
+   "exclusions": [
+    "Entrance fees (Basic package)",
+    "Environmental fee of PHP 100/person (Basic package)",
+    "Gratuities (optional)",
+    "Hotel transfers unless selected"
+   ],
+   "rates": [
+    "Basic Option 4, 10-15 pax: PHP 2,500/pax without transfers",
+    "Deluxe Options 1-2, 10-15 pax: PHP 4,350/pax with Cebu City transfers",
+    "Deluxe Options 1-2, 10-15 pax: PHP 3,650/pax without transfers",
+    "Deluxe Option 3, 10-15 pax: PHP 4,999/pax with Cebu City transfers",
+    "Deluxe Option 3, 10-15 pax: PHP 4,290/pax without transfers",
+    "2-9 pax and 16-26 pax: rate on request"
    ]
   },
   {
@@ -608,9 +1327,9 @@
    "rank": 27,
    "name": "Cebu Island Hopping – Regular Boat Private",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 8 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private day tour visiting Caohagan, Nalusuan and Gilutongan islands near Mactan, Cebu, with your own boat. Includes swimming, snorkeling, an on-board lunch, a local guide and round-trip hotel transfers.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
@@ -621,7 +1340,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/caohagan6-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/4-hilutungan4_0-1-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/caohagan5-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: hotel pickup in Cebu City or Mactan",
+    "9:00 AM: island hopping begins",
+    "Caohagan: swim and relax on the white-sand beach; sandbar shows at low tide",
+    "Nalusuan: swimming and snorkeling",
+    "Lunch: set meal on board with one round of drinks",
+    "Gilutongan Marine Sanctuary: snorkeling and marine life viewing",
+    "3:00 PM: return to wharf",
+    "4:00 PM: hotel drop-off"
+   ],
+   "info": [
+    "Duration: about 8 hours",
+    "Pickup: hotels in Cebu City or Mactan",
+    "Type: private boat tour",
+    "Islands: Caohagan, Nalusuan, Gilutongan",
+    "Guide: local guide meets you at the port"
+   ],
+   "know": [
+    "No swimming skills needed; non-swimmers can stay on the boat",
+    "Caohagan sandbar is mostly visible at low tide",
+    "Dock has basic changing toilets but no showers; bring toilet paper",
+    "Wear swimwear before pickup to board faster",
+    "Rates may change without notice"
+   ],
+   "inclusions": [
+    "Round-trip private van transfers from hotels",
+    "Private boat rental",
+    "Island entrance fees",
+    "Snorkeling fees and mask and snorkel use",
+    "Set lunch on board with one round of drinks",
+    "Local guide at the port"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 pax: PHP 6,350 per person",
+    "3 pax: PHP 4,750 per person",
+    "4 pax: PHP 3,950 per person",
+    "5 pax: PHP 3,780 per person",
+    "6–7 pax: PHP 3,450 per person",
+    "8+ pax: PHP 2,990 per person"
+   ],
+   "priceText": "₱2,990",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-island-hopping-premium-boat-joiner",
@@ -630,9 +1392,9 @@
    "rank": 28,
    "name": "Cebu Island Hopping – Premium Boat Joiner",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "7 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Half-day Mactan trip with snorkeling at Gilutungan and Nalusuan marine sanctuaries plus seaside lunch. Includes handline fishing, complimentary drinks and fruit, and shared air-conditioned hotel transfers.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach_.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach_.webp",
@@ -643,7 +1405,46 @@
     "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach-3a_.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/lunch2_.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/snorkeling.webp"
-   ]
+   ],
+   "steps": [
+    "Hotel pickup around 7:30-8 AM",
+    "Reach Mactan port around 8:30 AM",
+    "Boat departs around 9 AM",
+    "Snorkel at Gilutungan around 9:45 AM",
+    "Nalusuan Island for snorkeling and lunch around 11:45 AM",
+    "Handline fishing near Gilutungan around 12:30 PM",
+    "Return to Mactan port around 1:30 PM",
+    "Back at hotel around 2:30-3 PM"
+   ],
+   "info": [
+    "Duration: 7 hours",
+    "Pickup: shared transfers from Cebu City and Mactan hotels",
+    "Type: joiner tour on a premium outrigger boat",
+    "Group size: minimum 2 guests"
+   ],
+   "know": [
+    "Itinerary may change with weather, sea, tide, or operational conditions",
+    "Weather cancellations may be confirmed the morning of the tour, by 7 AM",
+    "No swimming skills needed; crew assist with a life ring while snorkeling",
+    "1 guest may join if an existing group is booking; ask for availability",
+    "Rates valid until April 2027 and may change without notice"
+   ],
+   "inclusions": [
+    "Local guide onboard",
+    "Snorkeling gear, life vest, and towel",
+    "Entrance and environmental fees",
+    "Lunch at Nalusuan Island",
+    "Complimentary soda, beer, and fruit on board",
+    "Shared round-trip air-conditioned hotel transfers"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 pax: PHP 5,050 per person",
+    "3-6 pax: PHP 4,500 per person",
+    "7-10 pax: PHP 4,200 per person"
+   ],
+   "priceText": "₱4,200",
+   "priceNote": "From, per person"
   },
   {
    "id": "mactan-cebu-sunset-cruise-joiner",
@@ -652,9 +1453,9 @@
    "rank": 29,
    "name": "Mactan Cebu Sunset Cruise – Joiner",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 6 hours, hotel pickup to return",
    "price": null,
-   "blurb": "",
+   "blurb": "Late-afternoon sunset cruise around Mactan and Olango on a padded premium outrigger, with snorkeling, handline fishing, and light snacks. Sunset views depend on weather, and the trip includes fruit, drinks, and beer.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
@@ -665,7 +1466,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/10/Atlantis4-1.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/rocky2-1.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/fish.webp"
-   ]
+   ],
+   "steps": [
+    "1:30 PM: hotel pickup",
+    "2:40 PM: arrive at Mactan port",
+    "3:00 PM: depart by outrigger",
+    "3:30 PM: snorkel at San Vicente / Talima Marine Sanctuary",
+    "4:30 PM: handline fishing at Sta. Rosa",
+    "5:00 PM: cruise Olango and Mactan Channel",
+    "6:00 PM: return to Mactan port",
+    "7:00-7:30 PM: approximate hotel arrival"
+   ],
+   "info": [
+    "Duration: about 6 hours, hotel pickup to return",
+    "Pickup: hotel, 1:30 PM in Cebu City or 2:00 PM in Lapu-Lapu City",
+    "Type: joiner tour, shared boat with other guests",
+    "Boat: premium outrigger with padded seating",
+    "Transfers: shared round-trip air-conditioned"
+   ],
+   "know": [
+    "Sunset visibility is weather permitting and not guaranteed",
+    "Swimming not required; snorkelers follow crew safety instructions",
+    "Fishing is casual; catches aren't guaranteed and fish are usually released",
+    "Itinerary may change due to weather, sea, or operations",
+    "Tour may be postponed or cancelled for unsafe conditions"
+   ],
+   "inclusions": [
+    "Sunset cruise on a premium outrigger",
+    "Snorkeling at San Vicente / Talima Marine Sanctuary, with snorkel set",
+    "Handline fishing with reels",
+    "Entrance and environmental fees",
+    "Fruits, light snacks, soft drinks, and beer",
+    "Shared round-trip transfer"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 pax: PHP 4,350 per person",
+    "3 pax: PHP 3,800 per person",
+    "4-6 pax: PHP 3,675 per person",
+    "7+ pax: PHP 3,350 per person",
+    "Minimum 2 pax; solo travelers may join existing groups by inquiry",
+    "Rates valid until April 2027"
+   ],
+   "priceText": "₱3,350",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-luxury-sunset-yacht-cruise-with-dinner",
@@ -674,9 +1518,9 @@
    "rank": 30,
    "name": "Cebu Luxury Sunset Yacht Cruise with Dinner",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 3 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Late-afternoon luxury yacht cruise from Mactan past the three Mandaue-Mactan bridges, including the new CCLEX, with sunset views. Includes a buffet dinner by the onboard chef, a welcome drink, and one glass of wine over about 3 hours.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-5.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-5.jpg",
@@ -687,7 +1531,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-3.jpg"
-   ]
+   ],
+   "steps": [
+    "Optional hotel pickup around 2:50-3:00 PM",
+    "Board at Punta Engaño Wharf beside Movenpick Hotel Mactan around 4:00 PM",
+    "Sail around Punta Engaño toward CCLEX",
+    "Pass the first, second, and third Mandaue-Mactan bridges",
+    "Sea breeze and sunset views",
+    "Buffet dinner onboard with a glass of wine",
+    "Return to Punta Engaño Wharf around 7:30 PM"
+   ],
+   "info": [
+    "Duration: about 3 hours",
+    "Meeting point: Punta Engaño Wharf beside Movenpick Hotel Mactan, plus optional hotel transfer",
+    "Type: shared joiner luxury yacht cruise with dinner",
+    "Group: 1 to 20 guests"
+   ],
+   "know": [
+    "Joiner dates are limited, listed through March 2027, and subject to change",
+    "Boat-caused cancellations get free rebooking or full refund; force majeure gets rebooking only",
+    "Other cancellations are non-refundable",
+    "A 5% system charge is non-refundable, even if the provider cancels",
+    "Big luggage is not allowed in transfer vehicles"
+   ],
+   "inclusions": [
+    "Welcome drinks",
+    "Buffet dinner",
+    "One complimentary glass of wine",
+    "DJ onboard",
+    "Official photographer"
+   ],
+   "exclusions": [
+    "Tip or gratuity",
+    "Car parking fee, if any",
+    "Pier terminal fee of PHP 5 per person",
+    "Pier environmental fee of PHP 100 per person"
+   ],
+   "rates": [
+    "Weekday (Mon-Fri): PHP 4,500 per person",
+    "Weekend (Sat-Sun): PHP 5,000 per person",
+    "Ages 0-2: free",
+    "Ages 3-6: 50% off",
+    "Hotel transfer, sedan/AUV (1-4 pax): PHP 2,500 per vehicle",
+    "Hotel transfer, van (5-10 pax): PHP 3,700 per vehicle"
+   ],
+   "priceText": "₱4,500",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-parasailing-jet-ski-island-escape",
@@ -698,7 +1587,7 @@
    "destination": "Cebu",
    "duration": "Full day",
    "price": null,
-   "blurb": "",
+   "blurb": "Full-day Cebu watersports tour from Mactan with parasailing, a self-drive jet ski, banana boat ride, snorkeling and island hopping. Includes a BBQ lunch at Nalusuan Island and a stop at Hilutungan Marine Sanctuary for snorkeling or fish feeding.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_parasail2_0.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_parasail2_0.jpg",
@@ -707,7 +1596,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/4_DSC05914_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/5_fish1_0.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/6_DSC05910_0.jpg"
-   ]
+   ],
+   "steps": [
+    "9:00 AM: Meet at the Punta Engaño dock, Mactan",
+    "9:30 AM: Parasailing",
+    "10:00 AM: Self-drive jet ski",
+    "10:45 AM: Banana boat ride",
+    "11:00 AM: Speedboat to Nalusuan Island",
+    "12:00 NN: BBQ lunch with one round of drinks",
+    "1:30 PM: Snorkeling and sandbar time",
+    "3:00 PM: Hilutungan Marine Sanctuary, back at the dock by 4:00 PM"
+   ],
+   "info": [
+    "Duration: about 7 hours",
+    "Meeting point: Punta Engaño dock, Mactan; free shuttle for select Mactan hotels",
+    "Type: Full-day watersports and island hopping",
+    "Group: 2 to 10 guests, minimum 2 per booking",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Free shuttle covers Mactan hotels between Arterra and Jpark",
+    "Cancellation 2 days or less before: 100% fee",
+    "5% system charge is non-refundable for any reason",
+    "Itinerary is approximate and may change with weather"
+   ],
+   "inclusions": [
+    "Parasailing, jet ski and banana boat (15 min each)",
+    "Set lunch with one round of drinks at Nalusuan",
+    "Mask and snorkel per person",
+    "Marine park fees",
+    "Towel, changing area, lockers and restrooms",
+    "Dock shower, subject to availability"
+   ],
+   "exclusions": [
+    "Round-trip hotel transfers (optional add-on)"
+   ],
+   "rates": [
+    "2–4 pax: PHP 7,750 per person",
+    "5–10 pax: PHP 6,000 per person",
+    "Mactan hotel transfer, up to 4 pax: PHP 2,000 per group",
+    "Cebu City hotel transfer, up to 4 pax: PHP 2,500 per group",
+    "Mactan hotel transfer, 5–10 pax: PHP 2,900 per group",
+    "Cebu City hotel transfer, 5–10 pax: PHP 3,750 per group"
+   ],
+   "priceText": "₱6,000",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-parasailing-in-mactan-prices-packages",
@@ -716,9 +1649,9 @@
    "rank": 32,
    "name": "Cebu Parasailing in Mactan – Prices & Packages",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 15 minutes per parasail ride",
    "price": null,
-   "blurb": "",
+   "blurb": "Parasailing over Mactan Island lifts riders about 150 feet above the sea after a short safety briefing, with no experience needed. Book it alone or bundled with jet skiing, banana boat rides, and optional helmet diving or wakeboarding.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_parasail2_0.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/2_parasail2_0.jpg",
@@ -729,7 +1662,49 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_parasail4_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_parasail3_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_helmet-diving1_0.jpg"
-   ]
+   ],
+   "steps": [
+    "Meet at the Mactan watersports dock",
+    "Short safety briefing",
+    "Parasail flight of about 15 minutes",
+    "Optional jet ski, banana boat, helmet diving or wakeboarding"
+   ],
+   "info": [
+    "Duration: about 15 minutes per parasail ride",
+    "Height: up to 150 ft",
+    "Pickup: optional round-trip hotel transfers from Mactan or Cebu City",
+    "Type: watersports, usually flown in pairs",
+    "Location: Mactan, Cebu"
+   ],
+   "know": [
+    "Riders must weigh at least 90 lbs; 375 lbs maximum combined per tandem flight",
+    "Age limit is 60; under-18s need guardian consent, under-13s need an adult",
+    "Jet ski drivers must be 18+, or 16-17 with written parental authorization",
+    "Weather and sea dependent; mornings are recommended",
+    "A 5% system charge is non-refundable"
+   ],
+   "inclusions": [
+    "Parasailing flight of about 15 minutes",
+    "Jet ski and/or banana boat rides in combo packages",
+    "Helmet diving (about 20 minutes) or wakeboarding if chosen",
+    "Bottled water",
+    "Dock shower access, subject to availability",
+    "Free hotel transfers with the 3-in-1 package"
+   ],
+   "exclusions": [
+    "Private hotel transfers (paid add-on)",
+    "Helmet diving and wakeboarding when not selected"
+   ],
+   "rates": [
+    "Parasailing: PHP 1,850 per person",
+    "2-in-1 parasail and jet ski: PHP 3,200 per person (minimum 2)",
+    "3-in-1 parasail, jet ski and banana boat: PHP 3,875 per person (minimum 2)",
+    "Helmet diving: PHP 1,850 per person (minimum 2)",
+    "Wakeboarding: PHP 3,600 for 30 min (up to 2); PHP 7,200 for 60 min (up to 4)",
+    "Hotel transfers: PHP 2,000 to 3,750 per group"
+   ],
+   "priceText": "₱1,850",
+   "priceNote": "From, per person"
   },
   {
    "id": "sardine-run-in-mactan-snorkeling-or-freediving",
@@ -738,9 +1713,9 @@
    "rank": 33,
    "name": "Sardine Run in Mactan (Snorkeling or Freediving)",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "activity up to 2-3 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Guided sardine run in Maribago, Lapu-Lapu City, where you swim among large sardine schools near the Sunken Jet Ski and Bench. Pick snorkeling or freediving, with round-trip Cebu City transfers, GoPro footage, and color-graded videos included.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/1_mactan-sardines.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/1_mactan-sardines.webp",
@@ -749,7 +1724,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/4_mactan-sardines.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/5_mactan-sardines.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/6_mactan-sardines.webp"
-   ]
+   ],
+   "steps": [
+    "Pickup from Cebu City",
+    "Arrive at The Wharf Lounge, Maribago",
+    "Safety briefing with a certified guide",
+    "Snorkel or freedive with the sardine schools",
+    "Return transfer to Cebu City"
+   ],
+   "info": [
+    "Duration: activity up to 2-3 hours",
+    "Pickup: round-trip transfers from Cebu City",
+    "Location: The Wharf Lounge, Maribago, Lapu-Lapu City",
+    "Type: snorkeling, entry-level or advanced freediving, scuba"
+   ],
+   "know": [
+    "Sardine density can't be guaranteed since they are wild animals",
+    "No license needed for first-time freediving or intro scuba",
+    "All participants must sign a waiver",
+    "Solo participants pay a surcharge"
+   ],
+   "inclusions": [
+    "Round-trip Cebu City-Mactan transfers",
+    "Entrance fee",
+    "Certified safety guide",
+    "GoPro use with all raw files",
+    "Four color-graded videos",
+    "Buoy and toilet/shower use"
+   ],
+   "exclusions": [
+    "Personal masks, snorkels, and fins"
+   ],
+   "rates": [
+    "Snorkeling: PHP 2,990 (2 pax) to PHP 2,150 (8-10 pax) per person",
+    "Entry-level freediving: PHP 4,500 (2 pax) to PHP 3,600 (9-10 pax) per person",
+    "Advanced freediving: PHP 3,900 (2 pax) to PHP 3,000 (9-10 pax) per person",
+    "Mask rental: PHP 100",
+    "Plastic fins rental: PHP 400",
+    "Fiberglass long fins rental: PHP 700"
+   ],
+   "priceText": "₱2,150",
+   "priceNote": "From, per person"
   },
   {
    "id": "oslob-whale-sharks-waterfalls-sumilon-island",
@@ -758,9 +1773,9 @@
    "rank": 34,
    "name": "Oslob Whale Sharks, Waterfalls & Sumilon Island",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "14–15 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Full-day southern Cebu tour pairing Oslob whale shark snorkeling with Tumalog Falls and Sumilon Island. Tumalog Falls is closed from October 28, 2026 due to El Niño, so alternate scenic stops may be arranged.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
@@ -771,7 +1786,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-oslob-whaleshark-water.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-FILE264691-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-FILE264679-1.jpg"
-   ]
+   ],
+   "steps": [
+    "4:00 AM: hotel pickup in Cebu City or Mactan",
+    "7:00–8:00 AM: whale shark briefing and snorkeling in Tan-awan",
+    "8:00–8:30 AM: breakfast",
+    "8:30–9:30 AM: Tumalog Falls (closed until further notice; alternate stop)",
+    "10:20–11:30 AM: boat to Sumilon Sandbar for swimming and photos",
+    "11:30 AM–12:00 PM: boat back to mainland and freshen up",
+    "12:00–3:00 PM: return to Cebu City or Mactan"
+   ],
+   "info": [
+    "Duration: 14–15 hours",
+    "Pickup: hotels in Cebu City, Mandaue, and Mactan",
+    "Type: full-day guided group tour",
+    "Group: minimum 2 guests",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Non-Philippine residents pay a PHP 500 surcharge to the driver-guide in Oslob",
+    "Sightings succeed about 95% of the time; partial refund if none",
+    "Book at least 48 hours ahead with all passenger names and ages for the Coast Guard manifest",
+    "Touching whale sharks is banned; keep at least 4 m away",
+    "A 5% system charge is non-refundable"
+   ],
+   "inclusions": [
+    "Air-conditioned round-trip transfers within Cebu City, Mactan, and Mandaue",
+    "Local guide in Oslob",
+    "Set breakfast",
+    "Whale shark watching with boat ride, life vest, and mask",
+    "Tumalog Falls visit with motorbike transfer and entrance fee",
+    "Sumilon Sandbar boat visit"
+   ],
+   "exclusions": [
+    "PHP 500 surcharge for non-Philippine residents",
+    "Tips and gratuities (optional)"
+   ],
+   "rates": [
+    "Basic Oslob, 2 pax: PHP 5,750 per person",
+    "Basic Oslob, 3 pax: PHP 4,290 per person",
+    "Basic Oslob, 4–6 pax: PHP 3,550 per person",
+    "Basic Oslob, 7+ pax: PHP 3,000 per person",
+    "Sumilon Resort upgrade, 2 pax: PHP 8,250 per person",
+    "Kawasan canyoneering add-on, 2 pax: PHP 7,950 per person"
+   ],
+   "priceText": "₱3,000",
+   "priceNote": "From, per person"
   },
   {
    "id": "oslob-whale-shark-waterfalls-sumilon-sandbar-via-dumaguete",
@@ -780,9 +1840,9 @@
    "rank": 35,
    "name": "Oslob Whale Shark, Waterfalls & Sumilon Sandbar via Dumaguete",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "8 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Day trip from Dumaguete covering Oslob whale shark watching, Tumalog Falls, and Sumilon Sandbar in Southern Cebu. Suited to Dumaguete-based travelers who want Oslob highlights without moving hotels.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/Cebu-Whalesharks.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/Cebu-Whalesharks.webp",
@@ -792,7 +1852,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/Tumalog-Waterfalls.webp",
     "https://triphappy.ph/wp-content/uploads/2026/09/Ferry-Liloan-to-Sibulan-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/09/Ferry-Sibulan-to-Liloan-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "5:00 AM: Hotel pickup in Dumaguete, transfer to Sibulan Port",
+    "6:00 AM: Ferry to Lilo-an Port, Santander",
+    "6:30 AM: Meet local guide, travel to Oslob",
+    "7:00-8:00 AM: Whale shark watching",
+    "8:00 AM: Tumalog Falls (Binalayan Falls while Tumalog is closed)",
+    "9:00 AM: Sumilon Sandbar visit",
+    "12:00-1:30 PM: Return to Lilo-an, ferry to Sibulan",
+    "2:30 PM: Drop-off at Dumaguete hotel"
+   ],
+   "info": [
+    "Duration: 8 hours",
+    "Pickup and dropoff: Dumaguete City",
+    "Group size: at least 2"
+   ],
+   "know": [
+    "Tumalog Falls closed from Oct 28, 2026 due to El Niño; Binalayan Falls substituted",
+    "Rates are per person in PHP, include service charge, and may change without notice",
+    "Sumilon Sandbar's shape changes with the tide",
+    "Itinerary times are approximate"
+   ],
+   "inclusions": [
+    "Private air-conditioned transfers, Dumaguete to Sibulan Port and back",
+    "Round-trip ferry, Sibulan to Liloan Santander",
+    "Local guide from Liloan to Oslob and back",
+    "Private air-conditioned transfers, Liloan to Oslob and back",
+    "One meal (breakfast or lunch)",
+    "Whale shark fee with boat ride, life vest, mask and snorkel"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 pax: PHP 6,350 per person",
+    "3 pax: PHP 5,320 per person",
+    "4 pax: PHP 4,450 per person",
+    "6 pax: PHP 3,850 per person",
+    "8 pax: PHP 3,505 per person",
+    "10 pax: PHP 3,180 per person"
+   ],
+   "priceText": "₱3,180",
+   "priceNote": "From, per person"
   },
   {
    "id": "kawasan-falls-canyoneering-badian",
