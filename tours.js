@@ -32,9 +32,16 @@ function loadData() {
   try { return JSON.parse(fs.readFileSync(DATA_FILE, "utf8")); } catch (e) { console.error("[tours] data file:", e.message); return { live: false, tours: [] }; }
 }
 
+const okImg = (u) => (/^https:\/\//.test(u || "") || /^\/tour-img\/[\w.-]+$/.test(u || "") ? u : "");
+const strList = (a, n = 40) => (Array.isArray(a) ? a.filter((x) => typeof x === "string").slice(0, n) : []);
+
 function publicTour(t) {
   return { id: t.id, type: t.type, rank: t.rank, name: t.name, destination: t.destination, duration: t.duration,
-    price: typeof t.price === "number" ? t.price : null, blurb: t.blurb, image: /^https:\/\//.test(t.image || "") ? t.image : "", sample: !!t.sample };
+    price: typeof t.price === "number" ? t.price : null, blurb: t.blurb, image: okImg(t.image), sample: !!t.sample,
+    priceText: t.priceText || "", wasText: t.wasText || "", priceNote: t.priceNote || "", departs: t.departs || "", poster: okImg(t.poster),
+    badges: strList(t.badges, 6), dates: strList(t.dates, 40), inclusions: strList(t.inclusions), exclusions: strList(t.exclusions), childRates: strList(t.childRates, 6),
+    itinerary: Array.isArray(t.itinerary) ? t.itinerary.slice(0, 20).map((d) => ({ day: String(d.day == null ? "" : d.day), title: d.title || "", flights: d.flights || "",
+      items: strList(d.items, 20), stay: d.stay || "", meals: d.meals || "" })) : [] };
 }
 
 function newRef() {
@@ -49,14 +56,18 @@ function install(app, { redis, hasDb, mailer, notifyAdmin, requireAdmin, express
   const ownerEmail = () => process.env.BRIEF_EMAIL || "admin@3ukph.com";
 
   app.get("/tours", (req, res) => res.sendFile(path.join(__dirname, "public", "tours.html")));
+  app.use("/tour-img", express.static(path.join(__dirname, "public", "tour-img"), { maxAge: "7d", index: false }));
 
   app.get("/api/tours", (req, res) => {
     const data = loadData();
     const preview = req.query.preview === "1";
-    const show = !!data.live || preview;
+    const all = data.tours || [];
+    // Real tours always show; sample tours only in preview (or once "live" is true).
+    const list = preview || data.live ? all : all.filter((t) => !t.sample);
+    const live = !!data.live || all.some((t) => !t.sample);
     res.set("Cache-Control", "no-store");
-    res.json({ live: !!data.live, preview: preview && !data.live, partner: data.partner || "our partner travel agency",
-      tours: show ? (data.tours || []).map(publicTour) : [] });
+    res.json({ live, preview: preview && !data.live, partner: data.partner || "our partner travel agency",
+      tours: list.map(publicTour) });
   });
 
   app.post("/api/tours/inquiry", express.json({ limit: "20kb" }), async (req, res) => {
@@ -67,6 +78,7 @@ function install(app, { redis, hasDb, mailer, notifyAdmin, requireAdmin, express
       const email = clean(b.email, 120).toLowerCase();
       const mobile = clean(b.mobile, 30);
       const notes = clean(b.notes, 800);
+      const departure = clean(b.departure, 80);
       const date = /^\d{4}-\d{2}-\d{2}$/.test(b.date || "") ? b.date : "";
       const flexible = !!b.flexible || !date;
       const adults = Math.max(1, Math.min(50, parseInt(b.adults, 10) || 1));
@@ -90,7 +102,7 @@ function install(app, { redis, hasDb, mailer, notifyAdmin, requireAdmin, express
 
       const ref = newRef();
       const rec = { ref, at: new Date().toISOString(), day: manilaDate(), name, email, mobile, tourId: tour ? tour.id : "", tour: tourName, type: tourType,
-        date: flexible && !date ? "Flexible" : date + (b.flexible ? " (flexible)" : ""), adults, kids, pax: adults + kids, notes, source: clean(b.source, 60), status: "Inquiry" };
+        date: departure ? departure + (b.flexible ? " (flexible)" : "") : flexible && !date ? "Flexible" : date + (b.flexible ? " (flexible)" : ""), adults, kids, pax: adults + kids, notes, source: clean(b.source, 60), status: "Inquiry" };
 
       if (hasDb()) {
         await redis(["SET", `tours:inq:${ref}`, JSON.stringify(rec), "EX", String(800 * 86400)]).catch(() => {});

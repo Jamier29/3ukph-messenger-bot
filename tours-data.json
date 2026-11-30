@@ -1,17 +1,362 @@
 {
-  "_readme": "Tours shown on 3ukph.com/tours. While live is false, the public page shows 'coming soon' with a general inquiry form; the tour cards show only at /tours?preview=1. Replace the sample tours with TripHappy's real Top 5 Local and Top 5 International, then set live to true. price: number in pesos, or null for 'Price on request'. image: optional https URL.",
-  "live": false,
-  "partner": "TripHappy.ph",
-  "tours": [
-    { "id": "oslob-tumalog", "type": "Local", "rank": 1, "name": "Oslob Whale Shark Watching and Tumalog Falls", "destination": "Oslob, Cebu", "duration": "Day tour", "price": null, "blurb": "Swim near gentle whale sharks in the morning, then cool off at the curtain-like Tumalog Falls.", "image": "", "sample": true },
-    { "id": "moalboal-kawasan", "type": "Local", "rank": 2, "name": "Kawasan Falls Canyoneering and Moalboal Sardine Run", "destination": "Badian and Moalboal, Cebu", "duration": "Day tour", "price": null, "blurb": "Jump, slide and swim down turquoise canyons, then snorkel with a million sardines and sea turtles.", "image": "", "sample": true },
-    { "id": "bohol-countryside", "type": "Local", "rank": 3, "name": "Bohol Countryside Day Tour", "destination": "Bohol", "duration": "Day tour", "price": null, "blurb": "Chocolate Hills, the tarsiers, the Loboc River cruise and old stone churches in one easy day.", "image": "", "sample": true },
-    { "id": "cebu-city", "type": "Local", "rank": 4, "name": "Cebu City Heritage and Highlands Tour", "destination": "Cebu City", "duration": "Half or full day", "price": null, "blurb": "Magellan's Cross, Basilica del Santo Niño, Temple of Leah and the city lights from Tops.", "image": "", "sample": true },
-    { "id": "bantayan", "type": "Local", "rank": 5, "name": "Bantayan Island Getaway", "destination": "Bantayan Island, Cebu", "duration": "2 to 3 days", "price": null, "blurb": "White sand, calm water and slow island days in the north of Cebu.", "image": "", "sample": true },
-    { "id": "japan", "type": "International", "rank": 1, "name": "Japan: Tokyo, Kyoto and Osaka", "destination": "Japan", "duration": "5 to 7 days", "price": null, "blurb": "Shrines, food streets and the bullet train. Visa help and itinerary planned with you.", "image": "", "sample": true },
-    { "id": "korea", "type": "International", "rank": 2, "name": "South Korea: Seoul and Nami Island", "destination": "South Korea", "duration": "4 to 6 days", "price": null, "blurb": "Palaces, K-culture, cafés and seasonal views on Nami Island.", "image": "", "sample": true },
-    { "id": "vietnam", "type": "International", "rank": 3, "name": "Vietnam: Da Nang, Hoi An and Ba Na Hills", "destination": "Vietnam", "duration": "4 to 5 days", "price": null, "blurb": "Golden Bridge, lantern-lit Hoi An and beaches, short and easy from Manila or Cebu.", "image": "", "sample": true },
-    { "id": "thailand", "type": "International", "rank": 4, "name": "Thailand: Bangkok and Pattaya", "destination": "Thailand", "duration": "4 to 5 days", "price": null, "blurb": "Temples, floating markets, street food and island hopping off Pattaya.", "image": "", "sample": true },
-    { "id": "singapore", "type": "International", "rank": 5, "name": "Singapore City Escape", "destination": "Singapore", "duration": "3 to 4 days", "price": null, "blurb": "Gardens by the Bay, Sentosa and hawker food, perfect for families.", "image": "", "sample": true }
-  ]
+ "_readme": "Tours shown on 3ukph.com/tours. While live is false, the public page shows 'coming soon' with a general inquiry form; the tour cards show only at /tours?preview=1. Replace the sample tours with TripHappy's real Top 5 Local and Top 5 International, then set live to true. price: number in pesos, or null for 'Price on request'. image: optional https URL. Real tours (no \"sample\": true) always show publicly; sample tours show only at /tours?preview=1. Optional detail fields: priceText, wasText, priceNote, departs, dates[], badges[], itinerary[{day,title,flights,items[],stay,meals}], inclusions[], exclusions[], childRates[], poster (image path). image/poster may be an https URL or a /tour-img/ path.",
+ "live": false,
+ "partner": "TripHappy.ph",
+ "tours": [
+  {
+   "id": "inner-mongolia",
+   "type": "International",
+   "rank": 1,
+   "name": "Inner Mongolia Winter Tour",
+   "destination": "Hohhot and Dalad Qi, Inner Mongolia (China)",
+   "duration": "6 days 5 nights",
+   "price": null,
+   "priceText": "US$799",
+   "priceNote": "All in, per person",
+   "departs": "Out of Manila · China Southern Airlines",
+   "blurb": "Snowy grasslands, the Whistling Dune Bay, Genghis Khan's Mausoleum and 3 hours of skiing at Mazongshan, with 5-star hotels and meals included.",
+   "image": "/tour-img/inner-mongolia.jpg",
+   "poster": "/tour-img/inner-mongolia-poster.jpg",
+   "badges": [
+    "No shopping stops",
+    "Upgrade: BBQ buffet"
+   ],
+   "dates": [
+    "Jan 4–9, 2027",
+    "Feb 25 – Mar 2, 2027 (+US$100/pax)"
+   ],
+   "itinerary": [
+    {
+     "day": 1,
+     "title": "Manila to Hohhot",
+     "flights": "CZ3092 Manila–Guangzhou 12:00–14:40 · CZ3181 Guangzhou–Hohhot 18:00–21:10",
+     "items": [
+      "Arrive in Hohhot and meet your English-speaking tour guide at the airport",
+      "Transfer to the hotel and check in"
+     ],
+     "stay": "Local 5-star hotel in Hohhot",
+     "meals": "No meals"
+    },
+    {
+     "day": 2,
+     "title": "Xilamuren Grassland",
+     "items": [
+      "Hotel breakfast",
+      "Transfer to Xilamuren Grassland",
+      "Option 1: Mongolian farm (milk tea, photos in Mongolian clothes, arrow shooting)",
+      "Option 2: horse riding",
+      "Visit the Heshuo Kejing Princess Mansion",
+      "Back to Hohhot"
+     ],
+     "stay": "Local 5-star hotel in Hohhot",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": 3,
+     "title": "Whistling Dune Bay",
+     "items": [
+      "Hotel breakfast and check-out",
+      "Visit the 5A Yinken Whistling Dune Bay (admission ticket and cable car included; other entertainment not included)",
+      "Option 3: Xiangshawan Port Entertainment",
+      "Chinese paper-cutting (Intangible Heritage experience)",
+      "Transfer to the hotel and check in"
+     ],
+     "stay": "Local 5-star hotel in Dalad Qi",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": 4,
+     "title": "Genghis Khan Mausoleum",
+     "items": [
+      "Hotel breakfast and check-out",
+      "Visit the Genghis Khan Mausoleum",
+      "Transfer to Hohhot and visit Mengliang Folkland",
+      "Transfer to the hotel and check in"
+     ],
+     "stay": "Local 5-star hotel in Hohhot",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": 5,
+     "title": "Skiing and Hohhot",
+     "items": [
+      "Hotel breakfast",
+      "Mazongshan Ski Resort: 3 hours of skiing with full ski gear rental included",
+      "Inner Mongolia Museum (closed Mondays; Baoerhan Pagoda instead)",
+      "Kuan Alley Food Street",
+      "Transfer to the hotel"
+     ],
+     "stay": "Local 5-star hotel in Hohhot",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": 6,
+     "title": "Fly home",
+     "flights": "CZ3182 Hohhot–Guangzhou 09:40–13:05 · CZ5051 Guangzhou–Manila 23:45–02:20 (+1 day)",
+     "items": [
+      "Hotel breakfast",
+      "Check out and transfer to the airport for your flight home"
+     ],
+     "stay": "Home sweet home",
+     "meals": "Breakfast"
+    }
+   ],
+   "inclusions": [
+    "Round-trip airfare via China Southern Airlines (1 piece 23 kg checked + 7 kg hand carry)",
+    "5 nights hotel, twin sharing, with daily breakfast (triple rooms not guaranteed; if none, we try to arrange suitable roommates)",
+    "Private coach with an English-speaking tour guide",
+    "Sightseeing as listed, including first entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Personal expenses (phone calls, minibar, etc.)",
+    "Philippine travel tax",
+    "Optional tours",
+    "Tips for driver and guide: US$30 per person",
+    "Single room supplement",
+    "Visa"
+   ],
+   "childRates": [
+    "Child with bed: same rate as adults",
+    "Child without bed (2–11 years): from US$689 per person"
+   ]
+  },
+  {
+   "id": "hanoi-sapa-halong",
+   "type": "International",
+   "rank": 2,
+   "name": "Hanoi, Sapa and Ha Long Bay",
+   "destination": "Northern Vietnam",
+   "duration": "5 days 3 nights",
+   "price": 36888,
+   "priceText": "₱36,888",
+   "wasText": "₱43,888",
+   "priceNote": "From, all in, per person",
+   "departs": "Out of Cebu · VietJet Air",
+   "blurb": "Hanoi's Train Street, the Muong Hoa mountain railway and cable car to Fansipan Peak, and a Ha Long Bay cruise with lunch buffet on board.",
+   "image": "/tour-img/hanoi-sapa-halong.jpg",
+   "poster": "/tour-img/hanoi-sapa-halong-poster.jpg",
+   "badges": [
+    "No shopping stops",
+    "Upgrade: 2 lunch buffets"
+   ],
+   "dates": [
+    "Dec 8–12, 2026",
+    "Dec 15–19, 2026",
+    "Dec 22–26, 2026 (+₱6,000/pax)",
+    "Dec 29, 2026 – Jan 2, 2027 (+₱6,000/pax)",
+    "Jan 5–9, 2027 (+₱6,000/pax)",
+    "Jan 12–16, 2027 (+₱3,000/pax)",
+    "Jan 19–23, 2027 (+₱3,000/pax)",
+    "Jan 26–30, 2027 (+₱3,000/pax)",
+    "Feb 2–6, 2027 (+₱3,000/pax)",
+    "Feb 9–13, 2027 (+₱4,000/pax)",
+    "Feb 16–20, 2027 (+₱4,000/pax)",
+    "Feb 23–27, 2027 (+₱2,000/pax)",
+    "Mar 2–6, 2027 (+₱2,000/pax)",
+    "Mar 9–13, 2027 (+₱2,000/pax)",
+    "Mar 16–20, 2027 (+₱2,000/pax)",
+    "Mar 23–27, 2027 (+₱2,000/pax)"
+   ],
+   "itinerary": [
+    {
+     "day": 1,
+     "title": "Hanoi to Sapa",
+     "flights": "VJ1957 Cebu–Hanoi 06:30–09:15",
+     "items": [
+      "Meet your tour guide at the airport",
+      "Explore Hoan Kiem Lake and the 36 Streets",
+      "Visit Ba Dinh Square and Hanoi Train Street",
+      "Transfer to Sapa: Sapa Tourist Street, Sapa Church and Love Square",
+      "After dinner, transfer to the hotel and check in"
+     ],
+     "stay": "Local 4-star hotel in Sapa",
+     "meals": "Lunch, dinner"
+    },
+    {
+     "day": 2,
+     "title": "Fansipan Peak",
+     "items": [
+      "Hotel breakfast",
+      "Visit Moana Coffee",
+      "Ride the Muong Hoa Mountain Railway, Vietnam's most modern mountain railway, from Sapa town to the Fansipan cable car station (round trip)",
+      "Take the cable car to the Fansipan Peak area (round trip) for panoramic mountain and valley views",
+      "Visit temples, Buddha statues and scenic viewpoints, and walk up to the summit at your own pace (summit funicular not included)",
+      "Lunch: mountain buffet at Van Sam restaurant",
+      "Transfer to Hanoi; after dinner, check in"
+     ],
+     "stay": "Local 4-star hotel in Hanoi",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": 3,
+     "title": "Ha Long Bay cruise",
+     "items": [
+      "Hotel breakfast",
+      "Transfer to Ha Long Bay",
+      "Ha Long Bay cruise with lunch buffet on board",
+      "Activities during the cruise: karaoke and Vietnamese afternoon tea",
+      "Stalactite Cave, Ti Top Island viewpoint and Fighting Cock Island",
+      "Transfer to the hotel and check in"
+     ],
+     "stay": "Local 4-star hotel in Ha Long Bay",
+     "meals": "Breakfast, lunch, dinner"
+    },
+    {
+     "day": "4–5",
+     "title": "Hanoi World and fly home",
+     "flights": "VJ1956 Hanoi–Cebu 01:00–05:30",
+     "items": [
+      "Hotel breakfast",
+      "Visit Hanoi World (gondola ride not included)",
+      "Transfer to the airport for your flight home"
+     ],
+     "stay": "Home sweet home",
+     "meals": "Breakfast, lunch"
+    }
+   ],
+   "inclusions": [
+    "Economy airfare and taxes via VietJet Air (round trip with 1 piece 20 kg checked baggage)",
+    "3 nights hotel, twin sharing, with daily breakfast",
+    "Private coach with an English-speaking tour guide",
+    "Sightseeing as listed, including main entrance tickets",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Personal expenses (phone calls, minibar, etc.)",
+    "Extra baggage",
+    "Travel insurance with COVID-19 coverage",
+    "Philippine travel tax",
+    "Visa",
+    "Tips for driver and guide: US$5 per person per day × 4 days = US$20 per person",
+    "Single room supplement: US$68 per person",
+    "Fuel surcharge: US$45 per person (subject to change)",
+    "Optional tours: high-speed boat + Vietnamese massage + royal hotpot dinner + show US$99; Vietnamese massage + royal hotpot dinner + show US$70; Rong May Glass Bridge US$35"
+   ],
+   "childRates": [
+    "Child with bed: same rate as adults",
+    "Child without bed (2–5 years): ₱36,388 per person"
+   ]
+  },
+  {
+   "id": "oslob-tumalog",
+   "type": "Local",
+   "rank": 1,
+   "name": "Oslob Whale Shark Watching and Tumalog Falls",
+   "destination": "Oslob, Cebu",
+   "duration": "Day tour",
+   "price": null,
+   "blurb": "Swim near gentle whale sharks in the morning, then cool off at the curtain-like Tumalog Falls.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "moalboal-kawasan",
+   "type": "Local",
+   "rank": 2,
+   "name": "Kawasan Falls Canyoneering and Moalboal Sardine Run",
+   "destination": "Badian and Moalboal, Cebu",
+   "duration": "Day tour",
+   "price": null,
+   "blurb": "Jump, slide and swim down turquoise canyons, then snorkel with a million sardines and sea turtles.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "bohol-countryside",
+   "type": "Local",
+   "rank": 3,
+   "name": "Bohol Countryside Day Tour",
+   "destination": "Bohol",
+   "duration": "Day tour",
+   "price": null,
+   "blurb": "Chocolate Hills, the tarsiers, the Loboc River cruise and old stone churches in one easy day.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "cebu-city",
+   "type": "Local",
+   "rank": 4,
+   "name": "Cebu City Heritage and Highlands Tour",
+   "destination": "Cebu City",
+   "duration": "Half or full day",
+   "price": null,
+   "blurb": "Magellan's Cross, Basilica del Santo Niño, Temple of Leah and the city lights from Tops.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "bantayan",
+   "type": "Local",
+   "rank": 5,
+   "name": "Bantayan Island Getaway",
+   "destination": "Bantayan Island, Cebu",
+   "duration": "2 to 3 days",
+   "price": null,
+   "blurb": "White sand, calm water and slow island days in the north of Cebu.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "japan",
+   "type": "International",
+   "rank": 1,
+   "name": "Japan: Tokyo, Kyoto and Osaka",
+   "destination": "Japan",
+   "duration": "5 to 7 days",
+   "price": null,
+   "blurb": "Shrines, food streets and the bullet train. Visa help and itinerary planned with you.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "korea",
+   "type": "International",
+   "rank": 2,
+   "name": "South Korea: Seoul and Nami Island",
+   "destination": "South Korea",
+   "duration": "4 to 6 days",
+   "price": null,
+   "blurb": "Palaces, K-culture, cafés and seasonal views on Nami Island.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "vietnam",
+   "type": "International",
+   "rank": 3,
+   "name": "Vietnam: Da Nang, Hoi An and Ba Na Hills",
+   "destination": "Vietnam",
+   "duration": "4 to 5 days",
+   "price": null,
+   "blurb": "Golden Bridge, lantern-lit Hoi An and beaches, short and easy from Manila or Cebu.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "thailand",
+   "type": "International",
+   "rank": 4,
+   "name": "Thailand: Bangkok and Pattaya",
+   "destination": "Thailand",
+   "duration": "4 to 5 days",
+   "price": null,
+   "blurb": "Temples, floating markets, street food and island hopping off Pattaya.",
+   "image": "",
+   "sample": true
+  },
+  {
+   "id": "singapore",
+   "type": "International",
+   "rank": 5,
+   "name": "Singapore City Escape",
+   "destination": "Singapore",
+   "duration": "3 to 4 days",
+   "price": null,
+   "blurb": "Gardens by the Bay, Sentosa and hawker food, perfect for families.",
+   "image": "",
+   "sample": true
+  }
+ ]
 }

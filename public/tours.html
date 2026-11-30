@@ -113,13 +113,30 @@ textarea{min-height:84px;resize:vertical}
 @media(min-width:800px){.esim .in{grid-template-columns:1.4fr auto}}
 .esim h2{font:700 24px/30px var(--font-sans);margin:6px 0 8px}
 
+.was{font:600 13px/16px var(--font-sans);color:var(--ink-muted);text-decoration:line-through;margin-right:6px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0}
+.badge{font:700 11px/14px var(--font-sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:var(--radius-sm);background:var(--surface-raised);color:var(--brand-navy)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btns .uk-btn{padding:10px 16px}
+.det h3{font:700 17px/24px var(--font-sans);margin:20px 0 8px}
+.det ul{margin:0;padding-left:20px;font-size:14px;line-height:21px}
+.det li{margin:3px 0}
+.day{border:1px solid var(--hairline);border-radius:var(--radius-md);padding:12px 14px;margin:8px 0}
+.day b.t{display:block;font:700 15px/21px var(--font-sans)}
+.day .fl{font-size:13px;line-height:18px;color:var(--brand-blue);margin:2px 0 4px}
+.day .st{font-size:13px;line-height:18px;color:var(--ink-muted);margin-top:6px}
+.dates{display:flex;flex-wrap:wrap;gap:6px}
+.dates span{font:600 13px/18px var(--font-sans);border:1px solid var(--hairline);border-radius:var(--radius-pill);padding:4px 10px}
+.poster{display:block;margin:14px 0 4px}
+.poster img{width:100%;border-radius:var(--radius-md);border:1px solid var(--hairline)}
+.sticky{position:sticky;bottom:-28px;background:var(--surface);padding:12px 0 4px;margin-top:16px;border-top:1px solid var(--hairline)}
 footer{background:#00166a;color:#dfe4f5;padding:32px 0;font-size:14px;line-height:22px}
 footer a{color:#fff}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
 </head>
 <body>
-<div class="preview hidden" id="previewBar">Preview only: these are sample tours. The public page shows "coming soon" until the real TripHappy list is added.</div>
+<div class="preview hidden" id="previewBar">Preview: sample tours are shown here. The public page shows only the real tours.</div>
 <header>
   <div class="wrap bar">
     <a class="brand" href="/"><img src="/logo.png" alt=""><span>3UK Philippines</span></a>
@@ -181,6 +198,10 @@ footer a{color:#fff}
 </footer>
 
 <div class="bg hidden" id="bg"></div>
+<div class="sheet hidden det" id="dsheet" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+  <button class="x" id="dclose" aria-label="Close">×</button>
+  <div id="dbody"></div>
+</div>
 <div class="sheet hidden" id="sheet" role="dialog" aria-modal="true" aria-labelledby="fTitle">
   <button class="x" id="close" aria-label="Close">×</button>
   <div id="formWrap">
@@ -196,8 +217,9 @@ footer a{color:#fff}
         <label class="f">Email <input name="email" type="email" autocomplete="email" required maxlength="120"></label>
         <label class="f">Mobile / WhatsApp <span class="opt">(optional)</span><input name="mobile" type="tel" autocomplete="tel" maxlength="30" placeholder="+63 9xx xxx xxxx"></label>
       </div>
+      <label class="f hidden" id="depWrap">Departure date <select name="departure" id="depSel"></select></label>
       <div class="two">
-        <label class="f">Preferred date <span class="opt">(optional)</span><input name="date" type="date" id="date"></label>
+        <label class="f" id="dateWrap">Preferred date <span class="opt">(optional)</span><input name="date" type="date" id="date"></label>
         <div class="two keep">
           <label class="f">Adults <input name="adults" type="number" min="1" max="50" value="2" inputmode="numeric"></label>
           <label class="f">Kids <input name="kids" type="number" min="0" max="50" value="0" inputmode="numeric"></label>
@@ -233,14 +255,39 @@ footer a{color:#fff}
     International:'<svg viewBox="0 0 64 64" fill="none" stroke="#f8c830" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 7 10 14 10 22s-3 15-10 22M32 10c-7 7-10 14-10 22s3 15 10 22"/></svg>'};
   var peso=function(n){return '₱'+Number(n).toLocaleString('en-PH')};
 
+  function priceHtml(t){
+    if(t.priceText)return '<div class="price"><small>'+esc(t.priceNote||'Per person')+'</small>'+(t.wasText?'<span class="was">'+esc(t.wasText)+'</span>':'')+esc(t.priceText)+'</div>';
+    return '<div class="price">'+(t.price!=null?'<small>From</small>'+peso(t.price):'<small>Price</small>On request')+'</div>';
+  }
+  function hasDetails(t){return (t.itinerary&&t.itinerary.length)||(t.inclusions&&t.inclusions.length)}
   function card(t){
-    return '<article class="card"><div class="pic">'+(t.image?'<img src="'+esc(t.image)+'" alt="" loading="lazy">':icon[t.type]||icon.Local)+
+    return '<article class="card"><div class="pic">'+(t.image?'<img src="'+esc(t.image)+'" alt="'+esc(t.name)+'" loading="lazy">':icon[t.type]||icon.Local)+
       '<span class="rank">Top '+esc(t.rank)+'</span><span class="kind">'+esc(t.type)+'</span></div>'+
       '<div class="body">'+(t.sample?'<span class="sample">Sample tour</span>':'')+'<h3>'+esc(t.name)+'</h3>'+
-      '<div class="meta"><span>📍 '+esc(t.destination)+'</span><span>🕒 '+esc(t.duration)+'</span></div>'+
-      '<p class="blurb">'+esc(t.blurb)+'</p><div class="row"><div class="price">'+(t.price!=null?'<small>From</small>'+peso(t.price):'<small>Price</small>On request')+'</div>'+
+      '<div class="meta"><span>📍 '+esc(t.destination)+'</span><span>🕒 '+esc(t.duration)+'</span>'+(t.departs?'<span>✈️ '+esc(t.departs)+'</span>':'')+'</div>'+
+      ((t.badges&&t.badges.length)?'<div class="badges">'+t.badges.map(function(b){return '<span class="badge">'+esc(b)+'</span>'}).join('')+'</div>':'')+
+      '<p class="blurb">'+esc(t.blurb)+'</p><div class="row">'+priceHtml(t)+'</div>'+
+      '<div class="btns" style="margin-top:12px">'+(hasDetails(t)?'<button class="uk-btn uk-btn-secondary" data-details="'+esc(t.id)+'">Itinerary</button>':'')+
       '<button class="uk-btn uk-btn-accent" data-open="'+esc(t.id)+'">Inquire</button></div></div></article>';
   }
+  function list(title,arr){return arr&&arr.length?'<h3>'+title+'</h3><ul>'+arr.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''}
+  function details(id){
+    var t=tours.filter(function(x){return x.id===id})[0];if(!t)return;
+    lastFocus=document.activeElement;
+    var h='<h2 id="dTitle">'+esc(t.name)+'</h2><p class="sub">📍 '+esc(t.destination)+' · 🕒 '+esc(t.duration)+(t.departs?' · ✈️ '+esc(t.departs):'')+'</p>'+priceHtml(t);
+    if(t.dates&&t.dates.length)h+='<h3>Travel dates</h3><div class="dates">'+t.dates.map(function(d){return '<span>'+esc(d)+'</span>'}).join('')+'</div>';
+    if(t.itinerary&&t.itinerary.length){h+='<h3>Itinerary</h3>'+t.itinerary.map(function(d){
+      return '<div class="day"><b class="t">Day '+esc(d.day)+': '+esc(d.title)+'</b>'+(d.flights?'<div class="fl">✈️ '+esc(d.flights)+'</div>':'')+
+        '<ul>'+d.items.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'+
+        ((d.stay||d.meals)?'<div class="st">'+(d.stay?'🏨 '+esc(d.stay):'')+(d.stay&&d.meals?' · ':'')+(d.meals?'🍽️ '+esc(d.meals):'')+'</div>':'')+'</div>'}).join('')}
+    h+=list('Inclusions',t.inclusions)+list('Exclusions',t.exclusions)+list('Child rates',t.childRates);
+    if(t.poster)h+='<h3>Tour poster</h3><a class="poster" href="'+esc(t.poster)+'" target="_blank" rel="noopener"><img src="'+esc(t.poster)+'" alt="'+esc(t.name)+' tour poster" loading="lazy"></a>';
+    h+='<p class="sub" style="margin-top:12px">Prices and dates are subject to availability. A TripHappy travel agent confirms everything before you pay.</p>';
+    h+='<div class="sticky"><button class="uk-btn uk-btn-accent" style="width:100%" data-open="'+esc(t.id)+'">Inquire about this tour</button></div>';
+    $('dbody').innerHTML=h;$('bg').classList.remove('hidden');$('dsheet').classList.remove('hidden');$('dsheet').scrollTop=0;
+    setTimeout(function(){$('dclose').focus()},50);
+  }
+  function closeDetails(){$('dsheet').classList.add('hidden')}
   function render(){
     var list=tours.filter(function(t){return t.type===filter}).sort(function(a,b){return a.rank-b.rank});
     $('grid').innerHTML=list.map(card).join('')||'<p class="lead">No tours here yet.</p>';
@@ -258,27 +305,33 @@ footer a{color:#fff}
     var t=tours.filter(function(x){return x.id===id})[0];
     $('fTitle').textContent=t?t.name:'Ask about a tour';
     $('fSub').textContent=(t?t.destination+' · '+t.duration+'. ':'')+'A travel agent will contact you to plan the details. No payment yet.';
-    fillSelect(t?t.id:'');
+    fillSelect(t?t.id:'');closeDetails();setDates(t);
     $('formWrap').classList.remove('hidden');$('done').classList.add('hidden');$('err').classList.add('hidden');
     $('bg').classList.remove('hidden');$('sheet').classList.remove('hidden');
     setTimeout(function(){var n=$('form').elements.name;n&&n.focus()},50);
   }
-  function close(){$('bg').classList.add('hidden');$('sheet').classList.add('hidden');if(lastFocus)lastFocus.focus()}
+  function setDates(t){
+    var has=!!(t&&t.dates&&t.dates.length);
+    $('depWrap').classList.toggle('hidden',!has);$('dateWrap').classList.toggle('hidden',has);
+    $('depSel').innerHTML=has?'<option value="">Choose a departure date</option>'+t.dates.map(function(d){return '<option>'+esc(d)+'</option>'}).join('')+'<option value="Other date">Other date (please suggest)</option>':'';
+  }
+  function close(){$('bg').classList.add('hidden');$('sheet').classList.add('hidden');closeDetails();if(lastFocus)lastFocus.focus()}
 
   document.addEventListener('click',function(e){
+    var dd=e.target.closest('[data-details]');if(dd){e.preventDefault();details(dd.getAttribute('data-details'));return}
     var b=e.target.closest('[data-open]');if(b){e.preventDefault();open(b.getAttribute('data-open'));return}
     var f=e.target.closest('[data-f]');if(f){filter=f.getAttribute('data-f');document.querySelectorAll('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x===f)});render()}
   });
-  $('close').onclick=close;$('bg').onclick=close;$('doneBtn').onclick=close;
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('sheet').classList.contains('hidden'))close()});
-  $('tourSel').onchange=function(){$('otherWrap').classList.toggle('hidden',!!this.value)};
+  $('close').onclick=close;$('dclose').onclick=close;$('bg').onclick=close;$('doneBtn').onclick=close;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&(!$('sheet').classList.contains('hidden')||!$('dsheet').classList.contains('hidden')))close()});
+  $('tourSel').onchange=function(){$('otherWrap').classList.toggle('hidden',!!this.value);setDates(tours.filter(function(x){return x.id===this.value},this)[0])};
   try{var d=new Date(Date.now()+86400000);$('date').min=d.toISOString().slice(0,10)}catch(e){}
 
   $('form').onsubmit=function(e){
     e.preventDefault();
     var f=this.elements,err=$('err');
     var body={tourId:f.tourId.value,tourOther:f.tourOther.value,name:f.name.value,email:f.email.value,mobile:f.mobile.value,date:f.date.value,
-      adults:f.adults.value,kids:f.kids.value,flexible:f.flexible.checked,notes:f.notes.value,consent:f.consent.checked,website:f.website.value,source:src};
+      departure:$('depWrap').classList.contains('hidden')?'':f.departure.value,adults:f.adults.value,kids:f.kids.value,flexible:f.flexible.checked,notes:f.notes.value,consent:f.consent.checked,website:f.website.value,source:src};
     var msg=!body.name.trim()?'Please enter your name.':!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(body.email.trim())?'Please enter a valid email address.':!body.consent?'Please tick the box so our partner can contact you.':'';
     if(msg){err.textContent=msg;err.classList.remove('hidden');return}
     err.classList.add('hidden');$('send').disabled=true;$('send').textContent='Sending…';
@@ -294,7 +347,11 @@ footer a{color:#fff}
     tours=j.tours||[];
     if(j.live){var r=$('robots');r&&r.parentNode.removeChild(r)}
     if(j.preview)$('previewBar').classList.remove('hidden');
-    if(tours.length){$('toursBlock').classList.remove('hidden');render();var want=qs.get('tour');if(want&&tours.some(function(t){return t.id===want}))open(want)}
+    if(tours.length){$('toursBlock').classList.remove('hidden');
+      var types=['Local','International'].filter(function(k){return tours.some(function(t){return t.type===k})});
+      document.querySelectorAll('[data-f]').forEach(function(x){var k=x.getAttribute('data-f');x.classList.toggle('hidden',types.indexOf(k)<0);x.setAttribute('aria-pressed',k===types[0])});
+      filter=types[0]||'Local';render();
+      var want=qs.get('tour');if(want&&tours.some(function(t){return t.id===want})){var w=tours.filter(function(t){return t.id===want})[0];if(w.type!==filter){filter=w.type;document.querySelectorAll('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===filter)});render()}hasDetails(w)?details(want):open(want)}}
     else $('soonBlock').classList.remove('hidden');
   }).catch(function(){$('soonBlock').classList.remove('hidden')});
 })();
