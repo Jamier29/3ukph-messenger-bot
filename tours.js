@@ -39,7 +39,7 @@ function publicTour(t) {
   return { id: t.id, type: t.type, rank: t.rank, region: t.region || "", name: t.name, destination: t.destination, duration: t.duration,
     price: typeof t.price === "number" ? t.price : null, blurb: t.blurb, image: okImg(t.image), sample: !!t.sample,
     priceText: t.priceText || "", wasText: t.wasText || "", priceNote: t.priceNote || "", departs: t.departs || "", poster: okImg(t.poster),
-    badges: strList(t.badges, 6), dates: strList(t.dates, 40), inclusions: strList(t.inclusions), exclusions: strList(t.exclusions), childRates: strList(t.childRates, 6),
+    badges: strList(t.badges, 6), gallery: strList(t.gallery, 8).map(okImg).filter(Boolean), dates: strList(t.dates, 40), inclusions: strList(t.inclusions), exclusions: strList(t.exclusions), childRates: strList(t.childRates, 6),
     itinerary: Array.isArray(t.itinerary) ? t.itinerary.slice(0, 20).map((d) => ({ day: String(d.day == null ? "" : d.day), title: d.title || "", flights: d.flights || "",
       items: strList(d.items, 20), stay: d.stay || "", meals: d.meals || "" })) : [] };
 }

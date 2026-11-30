@@ -120,7 +120,17 @@
     "Child with bed: same rate as adults",
     "Child without bed (2–11 years): from US$689 per person"
    ],
-   "region": "China"
+   "region": "China",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/Xilamuren-Grassland.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hohhot-Mongolia.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hot-Air-Balloon.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Mongolian-Tribes.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/LocalMongolianTent-2-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Inner-Mongolian-Museum.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Mongolian-Farm.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Inner-Mongolia-scaled.webp"
+   ]
   },
   {
    "id": "hanoi-sapa-halong",
@@ -238,7 +248,17 @@
     "Child with bed: same rate as adults",
     "Child without bed (2–5 years): ₱36,388 per person"
    ],
-   "region": "Vietnam"
+   "region": "Vietnam",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Halong-Bay-vietnam.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Kim-Son-Bao-Thang-Tu-Fansipan-Peak.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Fansipan-The-Highest-Mountain-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hanoi-Vietnam-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/fansipan-sapa-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Cat-Cat-Village-Waterfall-Tien-Sa-Waterfall.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Ti-Top-Island-%E2%80%93-Ha-Long-Bay.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Turtle-Tower-Thap-Rua.webp"
+   ]
   },
   {
    "id": "bohol-countryside-tour-shared-private",
@@ -250,7 +270,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2024/12/hills-park-min.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2024/12/hills-park-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-tarsier3_sleep.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/3-loboc_cruise2-copy-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-loboc_dance3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-bilar-manmade-forest.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/6-blood-compact-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-loboc_aerial1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/12-_bike-zip1a.jpg"
+   ]
   },
   {
    "id": "bohol-firefly-cruise-dinner",
@@ -262,7 +292,14 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2024/12/3-firefly2-min.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2024/12/3-firefly2-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-firefly_flashlight.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/2-firefly_dock2-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/6-firefly-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/5-firefly_landing-min.jpg"
+   ]
   },
   {
    "id": "bohol-dolphin-watching-island-hopping-balicasag-virgin",
@@ -274,7 +311,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-dolphins2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-balicasag2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-balicasag_turtle1-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9-virgin-island1A-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/10-virgin-island_disciples-boat-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/11-virgin-island3-edited-1.png"
+   ]
   },
   {
    "id": "bohol-dolphin-watching-pamilacan-island-shared-private",
@@ -286,7 +333,15 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-dolphins3a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-dolphins2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-pamilacan_aerial.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-pamilacan_boat-hand-fish.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-pamilacan_fish0d.png"
+   ]
   },
   {
    "id": "bohol-dolphin-watching-countryside-tour",
@@ -298,7 +353,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins3a.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-dolphins3a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-dolphins2-2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-pamilacan_fish0d.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-pamilacan_boat-hand-fish.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-chocolate-hills2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-tarsier3_sleep.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-loboc_cruise2-copy.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-loboc_dance3.jpg"
+   ]
   },
   {
    "id": "panglao-to-oslob-whale-shark-adventure-day-tour",
@@ -310,7 +375,14 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/03/1-oslob-whaleshark-water8-3.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/03/1-oslob-whaleshark-water8-3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/2-whaleshark2.png",
+    "https://triphappy.ph/wp-content/uploads/2025/03/5-whaleshark_boats-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/6-oslob-whaleshark-water-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/03/apekop-1-1.jpg"
+   ]
   },
   {
    "id": "bohol-whale-shark-adventure-half-day",
@@ -322,7 +394,14 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-LILA-BOHOL-WHALE-SHARKS.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-LILA-BOHOL-WHALE-SHARKS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-BOHOL-WHALE-SHARK-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-SWIM-WITH-WHALE-SHARKS-IN-LILA-BOHOL.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-LILA-BOHOL-WHALE-SHARK-BRIEFING.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-LILA-BOHOL-WHALE-SHARK-INTERACTION-BOAT-1.jpg"
+   ]
   },
   {
    "id": "bohol-whale-shark-countryside-combo-tour",
@@ -334,7 +413,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_lila1b.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_lila1b.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_-LILA-BOHOL-WHALE-SHARKS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_tarsier3_sleep_43d5abb0e0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_chocolate_hills_2_105b4396e4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_tarsier4a_fd3cb43d36.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_loboc_cruise2_4edbfa4222.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_loboc_dance3_9f3071ab0c.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_loboc_dance5_a03340eba3.jpg"
+   ]
   },
   {
    "id": "bohol-whale-shark-twin-falls-adventure",
@@ -346,7 +435,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/3-BOHOL-WHALE-SHARK-TOUR.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-BOHOL-WHALE-SHARK-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-WHALE-SHARK-INTERACTION-AT-LILA-BOHOL.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-LILA-BOHOL-WHALE-SHARKS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-PAHANGOG-FALLS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/1_20250404_114205.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/5_20250404_115554.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-LILA-BOHOL-WHALE-SHARK-BRIEFING.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-SWIM-WITH-WHALE-SHARKS-IN-LILA-BOHOL.jpg"
+   ]
   },
   {
    "id": "napaling-sardines-hinagdanan-cave-pahangog-twin-falls",
@@ -358,7 +457,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/04/3_20250402_103634.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/04/3_20250402_103634.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/3_Screenshot-2025-04-07-at-4.49.00-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/3_20250404_114111.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/2_20250404_113903.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/7_Screenshot-2025-04-07-at-5.01.27-PM.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/5_20250402_105147.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/6_20250402_104801.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/6_20250404_120333.jpg"
+   ]
   },
   {
    "id": "napaling-sardines-bohol-countryside-tour",
@@ -370,7 +479,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/1_Screenshot-2025-04-07-at-4.51.43-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/image2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2024/12/image4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/2_Screenshot-2025-04-07-at-4.53.11-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/6_Screenshot-2025-04-07-at-4.58.35-PM-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/5_20250402_105147.jpg"
+   ]
   },
   {
    "id": "napaling-sardine-run-hinagdanan-cave-adventure",
@@ -382,7 +501,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/04/1_20250402_103637.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/1_Screenshot-2025-04-07-at-4.51.43-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/2_Screenshot-2025-04-07-at-4.53.11-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/3_Screenshot-2025-04-07-at-4.49.00-PM_.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/2_20250402_103737.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/04/5_Screenshot-2025-04-07-at-4.52.26-PM.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/6_Screenshot-2025-04-07-at-4.58.35-PM-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/04/7_Screenshot-2025-04-07-at-5.01.27-PM.png"
+   ]
   },
   {
    "id": "panglao-island-eco-cultural-tour-napaling-sardine-run",
@@ -394,7 +523,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/4-napaling1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-napaling1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-_hinagdanan-cave1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-_south-farm1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-_church-copy-2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-_hinagdanan-cave2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-_hinagdanan-cave3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-_shell-museum.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-_south-farm2.jpg"
+   ]
   },
   {
    "id": "wonders-of-anda-bohol",
@@ -406,7 +545,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-banner.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-banner.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-rice-terraces_360_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-rice-terraces1_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-can-umantad1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-lamanoc-island2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-lamanoc_hermatite2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-lamanoc_boat-coffin.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9-lamanoc_footbridge.png"
+   ]
   },
   {
    "id": "cambuhat-river-cruise-oyster-farm-tour",
@@ -418,7 +567,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2024/12/cambuhat1-min.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2024/12/cambuhat1-min.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat6.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat7.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/cambuhat8.jpg"
+   ]
   },
   {
    "id": "cebu-island-hopping-premium-boat-private",
@@ -430,7 +589,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/10/viber_image_2026-10-16_12-01-46-028-1.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/10/viber_image_2026-10-16_12-01-46-028-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Caohagan-Island.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fish1-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/lunch-with-diclaimer-and-wm.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/drinks.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fruits_.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/lunch2_.webp"
+   ]
   },
   {
    "id": "cebu-island-hopping-regular-boat-private",
@@ -442,7 +611,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/caohagan2-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-hilutungan8_0-3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/2-_DSC05910_0-1-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/viber_image_2026-08-26_15-33-48-642.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/9-FILE252101-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/caohagan6-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/4-hilutungan4_0-1-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/caohagan5-scaled.webp"
+   ]
   },
   {
    "id": "cebu-island-hopping-premium-boat-joiner",
@@ -454,7 +633,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach_.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach_.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Atlantis3-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fish1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/drinks.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fruits_.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/nalusuan-beach-3a_.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/lunch2_.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/snorkeling.webp"
+   ]
   },
   {
    "id": "mactan-cebu-sunset-cruise-joiner",
@@ -466,7 +655,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Atlantis3-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fish1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/messageImage_1792558811398.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/drinks.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Atlantis4-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/rocky2-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/fish.webp"
+   ]
   },
   {
    "id": "cebu-luxury-sunset-yacht-cruise-with-dinner",
@@ -478,7 +677,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-5.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-3.jpg"
+   ]
   },
   {
    "id": "cebu-parasailing-jet-ski-island-escape",
@@ -490,7 +699,15 @@
    "duration": "Full day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_parasail2_0.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_parasail2_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_jet-ski_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_banana-boat_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_DSC05914_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_fish1_0.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_DSC05910_0.jpg"
+   ]
   },
   {
    "id": "cebu-parasailing-in-mactan-prices-packages",
@@ -502,7 +719,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_parasail2_0.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_parasail2_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_parasail1_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_helmet-diving2_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_banana-boat_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_jet-ski_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_parasail4_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_parasail3_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_helmet-diving1_0.jpg"
+   ]
   },
   {
    "id": "sardine-run-in-mactan-snorkeling-or-freediving",
@@ -514,7 +741,15 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/1_mactan-sardines.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/1_mactan-sardines.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/LINE_NOTE_260731_1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/LINE_NOTE_260731_2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/4_mactan-sardines.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/5_mactan-sardines.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/6_mactan-sardines.webp"
+   ]
   },
   {
    "id": "oslob-whale-sharks-waterfalls-sumilon-island",
@@ -526,7 +761,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Cebu-Whalesharks.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Tumalog-Waterfalls.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sumilon-Sanbar.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Wlaesharks-Boats.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-oslob-whaleshark-water.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-FILE264691-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-FILE264679-1.jpg"
+   ]
   },
   {
    "id": "oslob-whale-shark-waterfalls-sumilon-sandbar-via-dumaguete",
@@ -538,7 +783,16 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/Cebu-Whalesharks.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/Cebu-Whalesharks.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Wlaesharks-Boats.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sumilon-Sanbar.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Tumalog-Waterfalls.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Ferry-Liloan-to-Sibulan-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Ferry-Sibulan-to-Liloan-scaled.webp"
+   ]
   },
   {
    "id": "kawasan-falls-canyoneering-badian",
@@ -550,7 +804,16 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering-activity.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Turtle-Watching-Moalboal.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sardines-Run-Moalboal.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/toa-heftiba-LBMvueaBKT8-unsplash-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/mj-tangonan-jCIIInzOm-Y-unsplash-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering2b_2.webp"
+   ]
   },
   {
    "id": "kawasan-falls-canyoneering-moalboal-pickup",
@@ -562,7 +825,16 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering-activity.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering-activity.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/toa-heftiba-LBMvueaBKT8-unsplash-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/mj-tangonan-jCIIInzOm-Y-unsplash-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering6.44.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering13.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering10.webp"
+   ]
   },
   {
    "id": "cebu-grand-waterfalls-private-tour",
@@ -574,7 +846,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-31-082.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-31-082.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-07-321.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/0-binalayan-hidden-falls.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-42-05-401.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/mantayupan2017.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/dau_canyon4-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/DSC08971-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/DSC08978-scaled.webp"
+   ]
   },
   {
    "id": "bohol-highlights-day-tour-from-cebu",
@@ -586,7 +868,17 @@
    "duration": "Day tour",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-1.jpg"
+   ]
   },
   {
    "id": "aloguinsan-nature-escape-bojo-river-beach-waterfalls",
@@ -598,7 +890,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/13-bojo-river-meets-the-sea.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/13-bojo-river-meets-the-sea.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-hermit-s-cove-beach-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-cultural-song-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-mantayupan-waterfalls-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-naga-fountain-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-bojo-river-entrance.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-bojo-river-mangrove.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-snacks-and-food.jpg"
+   ]
   },
   {
    "id": "cebu-city-tour-heritage-tops-busay",
@@ -610,7 +912,17 @@
    "duration": "Whole day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/06/FINAL-feature-image.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/06/FINAL-feature-image.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/06/378745_0.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_20240219_182438.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/13-temple-of-leah3_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/17-yap-sandiego.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/26-national-museum-cebu.jpg"
+   ]
   },
   {
    "id": "cebu-city-full-day-tour-heritage-shopping-spa-option",
@@ -622,7 +934,17 @@
    "duration": "Full day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-ayala1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-ADD-ON-LUXURY-MASSAGE.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-yap-sandiego.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-meal_hd1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-meal_hd2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-fort-san-pedro2.jpg"
+   ]
   },
   {
    "id": "cebu-city-tour-heritage-highlights",
@@ -634,7 +956,17 @@
    "duration": "Half day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-yap-sandiego.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-palm-grass_boodle.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-fort-san-pedro2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-fort-san-pedro3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-fort-san-pedro4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-fort-san-pedro5.jpg"
+   ]
   },
   {
    "id": "cebu-highlands-tour-with-adlawon-farm-lakeview-le-jardin",
@@ -646,7 +978,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-lakeview-le-jardin1-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-lakeview-le-jardin1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-adlawon-farm1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-la-vie-in-the-sky1-3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-la-vie-in-the-sky2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/12_20240219_183254-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/13-_20240219_170139.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/16_DSC06390-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/17-adlawon-farm1a.jpg"
+   ]
   },
   {
    "id": "cebu-panoramic-highlands-tour-with-tops-lookout",
@@ -658,7 +1000,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/10/378745_0.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/10/378745_0.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/06/404526-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-la-vie-in-the-sky1-2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-la-vie-in-the-sky2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-temple-of-leah1-2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-temple-of-leah1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9-temple-of-leah1c-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/12_20240219_183254.jpg"
+   ]
   },
   {
    "id": "cebu-multi-day-tour-packages-3d2n-4d3n-more",
@@ -670,7 +1022,17 @@
    "duration": "Multi-day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-bluewater_beach2.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-bluewater_beach2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-bluewater-pool3-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Oslob-Whalesharks-Watching.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-31-082.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/caohagan1-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg"
+   ]
   },
   {
    "id": "puerto-princesa-city-tour",
@@ -682,7 +1044,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_baywalk4-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_baywalk4-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_crocodile-farm-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_baywalk1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_baywalk2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_baywalk3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_baywalk_father-son-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_croc-farm_holding-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_croc-farm2.jpg"
+   ]
   },
   {
    "id": "underground-river-tour",
@@ -694,7 +1066,16 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_underground-river-tour-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_underground-river-tour-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_UR_beach-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_UR_beach2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_UR_cave-1.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_UR_inside.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_UR_inside.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9_UR_monitor-lizard.jpg"
+   ]
   },
   {
    "id": "honda-bay-island-hopping",
@@ -706,7 +1087,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/3_luli-island_aerial1-copy.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_luli-island_aerial1-copy.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_luli-island_sandcastle.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_starfish-island_aerial4-copy.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_cowrie-island_aerial2-copy.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_luli-island_aerial-copy.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9_luli-island2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_luli-island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/10_starfish-island_aerial2-copy.jpg"
+   ]
   },
   {
    "id": "puerto-princesa-firefly-watching",
@@ -718,7 +1109,14 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-firefly-tour_0.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-firefly-tour_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-firefly-watching-tour_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-firefly_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-firefly-tour_river_0.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-firefly2_0.jpg"
+   ]
   },
   {
    "id": "coron-ultimate-island-tour-plus",
@@ -730,7 +1128,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/9_kayangan-lake_famous-view-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/9_kayangan-lake_famous-view-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_CORON-ISLAND-TOUR-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_KAYANGAN-LAKE-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_CORON-SNORKELING-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_CORON-ISLAND-TOUR-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_TWIN-LAGOONS-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_kayangan-lake.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_kayangan-lake.jpg"
+   ]
   },
   {
    "id": "coron-islands-escapade",
@@ -742,7 +1150,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_CORON-BEST-BEACHES.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/02/1_CORON-BEST-BEACHES.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/2_DITAYTAYAN-ISLAND.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/3_BULOG-DOS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/4_MALCAPUYA-ISLAND.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/5_CORON-ISLAND-ESCAPADE.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/6_BULOG-DOS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/7_BULOG-DOS.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/8_BULOG-DOS.jpg"
+   ]
   },
   {
    "id": "coron-reefs-and-wreck-tour",
@@ -754,7 +1172,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_wreck1-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_wreck1-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_boat-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_pass-island-corals2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_pass-island-giant-clams2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_wreck2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_wreck3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_wreck4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9_fish.jpg"
+   ]
   },
   {
    "id": "coron-town-tour",
@@ -766,7 +1194,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_VIEW-FROM-MOUNT-TAPYAS-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_VIEW-FROM-MOUNT-TAPYAS-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/9_CORON-TOWN-TOUR-OPTIONAL-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_GOING-UP-MOUNT-TAPYAS-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_MOUNT-TAPYAS-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_MAQUINIT-HOT-SPRING-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_CASHEW-FACTORY-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_san-agustin-church.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_lualhati-park-baywalk-1.jpg"
+   ]
   },
   {
    "id": "coron-firefly-watching",
@@ -778,7 +1216,15 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_coron-firefly-tour_0-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_coron-firefly-tour_0-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_KAYAKING-TO-MANGROVE-AREA_0-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-FIREFLY-WATCHING_0-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_BOARDWALK_0-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_FIREFLY-WATCHING-KAYAKS_0-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_KINGFISHER-PARK_0-1.jpg"
+   ]
   },
   {
    "id": "el-nido-island-hopping-tour-a",
@@ -790,7 +1236,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_big-and-small-lagoon-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_big-and-small-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_secret-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_secret-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_7-commandos-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_7-commandos-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_big-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_big-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_big-lagoon-1.jpg"
+   ]
   },
   {
    "id": "el-nido-island-hopping-tour-b",
@@ -802,7 +1258,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_pinagbuyutan-island.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_pinagbuyutan-island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_pinagbuyutan2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_snake-island-aerial2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_cathedral-cave-aerial2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_cudugnon-cave-entrance.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_pinagbuyutan3-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_pinagbuyutan4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_pinagbuyutan5.jpg"
+   ]
   },
   {
    "id": "el-nido-island-hopping-tour-c",
@@ -814,7 +1280,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_helicopter-island2-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_helicopter-island2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_matinloc6-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_secret-beach2_aerial-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_hidden-beach-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_hidden-beach2-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_matinloc.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_matinloc2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_matinloc3.jpg"
+   ]
   },
   {
    "id": "el-nido-island-hopping-tour-d",
@@ -826,7 +1302,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-SMALL-LAGOON_aerial-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-SMALL-LAGOON_aerial-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-small-lagoon_aerial.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-small-lagoon_aerial-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-small-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-small-lagoon-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-small-lagoon.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-small-lagoon.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-small-lagoon.jpg"
+   ]
   },
   {
    "id": "san-vicente-land-tour",
@@ -838,7 +1324,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/02/long-beach1a.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/02/long-beach1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/bato-ni-ningning4a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/sanvic-viewpoint5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/1111.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/22222.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/6_sanvic-viewpoint6b.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/7_sanvic-viewpoint6d.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/8_sanvic-viewpoint7b.jpg"
+   ]
   },
   {
    "id": "san-vicente-island-hopping",
@@ -850,7 +1346,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_SAN-VICENTE-ISLAND-HOPPING-SAND-BAR-2.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/02/1_SAN-VICENTE-ISLAND-HOPPING-SAND-BAR-2.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/2_MAXIMA-ISLAND.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGAN-S-BEACH-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/4_PORT-BARTON-ISLAND-SNORKELING.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/10_maxima-island_PAWIKAN.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/11_exotic-island-and-maxima-island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/17_paradise-island.png"
+   ]
   },
   {
    "id": "port-barton-island-hopping",
@@ -862,7 +1368,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/6_STARFISH-ISLAND.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/2_MAXIMA-ISLAND.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGAN-S-BEACH-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/4_PORT-BARTON-ISLAND-SNORKELING.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/5_LUNCH-FOR-REFERENCE-ONLY.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/7_STARFISH-ISLAND-SANDBAR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/8_STARFISH-ISLAND.png"
+   ]
   },
   {
    "id": "puerto-princesa-packages",
@@ -874,7 +1390,17 @@
    "duration": "Multi-day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-PUERTO-PRINCESA-UNDERGROUND-RIVER-TOUR.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-PUERTO-PRINCESA-UNDERGROUND-RIVER-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-UNDERGROUND-RIVER-TOUR.png",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-HONDA-BAY-ISLAND-HOPPING-TOUR-COWRIE-ISLAND.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-HONDA-BAY-ISLAND-HOPPING-TOUR-STARFISH-ISLAND.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-PUERTO-PRINCESA-HOTEL.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-Princesa-Garden-Island-Resort.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-PUERTO-PRINCESA-FIREFLY-WATCHING-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-PUERTO-PRINCESA-CITY-TOUR.jpg"
+   ]
   },
   {
    "id": "coron-packages",
@@ -886,7 +1412,17 @@
    "duration": "Multi-day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_CORON-PACKAGE-ALL-IN.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1_CORON-PACKAGE-ALL-IN.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2_-CORON-ULTIMATE-ISLAND-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3_-TWIN-LAGOONS-CORON.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4_SNORKELING-IN-CORON.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5_CORON-LUXURY-HOTEL.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6_CORON-PACKAGE-LUXURY.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7_CORON-ISLANDS-ESCAPADE-OPTIONAL-TOUR.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8_CORON-REEFS-AND-WRECK-OPTIONAL-TOUR.jpg"
+   ]
   },
   {
    "id": "el-nido-packages",
@@ -898,7 +1434,17 @@
    "duration": "Multi-day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-EL-NIDO-PACKAGES-ALL-IN.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/01/1-EL-NIDO-PACKAGES-ALL-IN.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/2-EL-NIDO-PACKAGE.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/3-EL-NIDO-ISLAND-HOPPING.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/4-SNAKE-ISLAND-EL-NIDO.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/5-LIO-BEACH-EL-NIDO.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/6-LAS-CABANAS-BEACH.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/7-ISLAND-HOPPING-EL-NIDO.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/01/8-LUXURY-EL-NIDO-HOTEL.jpg"
+   ]
   },
   {
    "id": "san-vicente-packages",
@@ -910,7 +1456,16 @@
    "duration": "Multi-day",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGANS-BEACH-1.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGANS-BEACH-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/20241203_171756-scaled.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/long-beach1a.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/2_MAXIMA-ISLAND.png",
+    "https://triphappy.ph/wp-content/uploads/2025/02/sanvic-viewpoint5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/02/6_STARFISH-ISLAND.png"
+   ]
   },
   {
    "id": "siargao-private-tri-island-hopping-naked-daku-guyam",
@@ -922,7 +1477,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/01_enhanced.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/01_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/03_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/05_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/07_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/06_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/02_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/04_enhanced.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/08_enhanced.webp"
+   ]
   },
   {
    "id": "sugba-lagoon-with-magpupungko-maasin-river",
@@ -934,7 +1499,14 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/Magpupungko-Rock-Pool.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/Magpupungko-Rock-Pool.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Maasin-River-2222.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Siargao-Cocunot-Trees.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/02_maasin_river_enhanced.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/magpupunko2.webp"
+   ]
   },
   {
    "id": "siargao-private-land-tour-south-island-highlights",
@@ -946,7 +1518,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/2_cloud9-surfer.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/2_cloud9-surfer.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Maasin-River-2222.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/01_pier_sunset_enhanced.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Siargao-Cocunot-Trees.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Magpupungko-Rock-Pool.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/02_maasin_river_enhanced.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/cloud-9_boardwalk.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/magpupunko2.webp"
+   ]
   },
   {
    "id": "sohoton-cove-bucas-grande-with-boodle-fight-lunch",
@@ -958,7 +1540,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_2.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_2.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_4.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_5.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/08/sohoton_cave.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/5_sohoton8.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/sohoton1.webp"
+   ]
   },
   {
    "id": "ilocos-tour-package-vigan-laoag-pagudpud",
@@ -970,7 +1562,17 @@
    "duration": "3D2N",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/03/6_vigan.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/03/6_vigan.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/1_bantay-abot-cave.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/2_Kapurpurawan.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/3_bangui-windmills.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/4_paoay-church.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/5_cape-bojeador.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/7_blue-lagoon.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/8_ilocos-countryside.jpg"
+   ]
   },
   {
    "id": "batanes-tour-package",
@@ -982,7 +1584,17 @@
    "duration": "4D3N or 3D2N",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/03/1_batanes.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/03/1_batanes.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/2_batanes-package.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/3_batanes-boulder-beach.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/4_batanes-sabtang-island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/5_batanes-marlboro-country.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/6_batanes-view.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/7_batanes-fishing-village.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/03/8_fundacion-pacita.jpg"
+   ]
   },
   {
    "id": "sox-adventure-from-gensan-lake-sebu-general",
@@ -994,8 +1606,15 @@
    "duration": "4D3N / 5D4N / 6D5N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of General Santos"
+   "image": "https://triphappy.ph/wp-content/uploads/2025/08/lake-sebu_banca.jpg",
+   "departs": "Out of General Santos",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/08/lake-sebu_banca.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/06/falls1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/06/fish-port3.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/06/la-palmera1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2025/06/pangadilan2.png"
+   ]
   },
   {
    "id": "yunnan-tour-package-from-cebu-cebu",
@@ -1007,8 +1626,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Cebu"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/10/Blue-Moon-Valley-Jade-Dragon-Snow-Mountain-Lijiang.webp",
+   "departs": "Out of Cebu",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/10/Blue-Moon-Valley-Jade-Dragon-Snow-Mountain-Lijiang.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Lijiang-Old-Town-Archway-in-Rain.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Dali-Ancient-Town-Gate.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Shilin-Stone-Forest-Kunming-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Blue-Moon-Valley-White-Water-River-Lijiang-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Bai-Village-Countryside-Dali.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Lijiang-Old-Town-Rooftops-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/Green-Lake-Park-Daguan-Park-Kunming-scaled.webp"
+   ]
   },
   {
    "id": "hainan-tour-manila",
@@ -1020,8 +1649,18 @@
    "duration": "6D5N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/09/Tropical-Beach-in-Hainan-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/09/Tropical-Beach-in-Hainan-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Hainan-Tropical-Coast-and-Beach-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Hainan-Beach-and-Lighthouse-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Sanya-Waterfront-at-Sunset-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Haikou-City-Street-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Traditional-Street-in-Hainan-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Haikou-City-Skyline-at-Sunset-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/09/Hainan-Resort-and-Tropical-Landscape-scaled.webp"
+   ]
   },
   {
    "id": "tibet-tour-2027-manila",
@@ -1033,8 +1672,18 @@
    "duration": "13D12N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Potala-Palace-Side-View-Lhasa-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Potala-Palace-Side-View-Lhasa-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Traditional-Tibetan-Street-Old-Town-Lhasa-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Midui-Glacier-%E7%B1%B3%E5%A0%86%E5%86%B0%E5%B7%9D-Bomi.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Basum-Tso-Basumtso-Lake-Tsozong-Island-Heart-Island.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Tibetan-Prayer-Flags-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Tsozong-Gongba-Monastery-%E6%8E%AA%E5%AE%97%E8%B4%A1%E5%B7%B4%E5%AF%BA-Basum-Tso-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Jokhang-Temple-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Lulang-Forest-Scenic-Area-%E9%B2%81%E6%9C%97%E6%9E%97%E6%B5%B7-Nyingchi.webp"
+   ]
   },
   {
    "id": "zhangjiajie-avatar-no-shopping-private-tour",
@@ -1046,7 +1695,17 @@
    "duration": "6D5N",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-Avatar-Scenic-Area.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-Avatar-Scenic-Area.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Avatar-Mountains-of-China-Zhangjiajie.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-National-Forest-Park-Avatar-Mountains.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/fenghuang-phoenix-town.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hallelujah-Mountains-Zhangjiajie.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Zhangjiajie-National-Forest-Park.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Tianmen-Mountain-Zhangjiajie-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Fenghuang-Ancient-Town-scaled.webp"
+   ]
   },
   {
    "id": "avatar-zhangjiajie-shared-tour-packages",
@@ -1058,7 +1717,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/Avatar-Mountains-of-China-Zhangjiajie.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Avatar-Mountains-of-China-Zhangjiajie.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-Avatar-Scenic-Area.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hallelujah-Mountains-Zhangjiajie.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/fenghuang-phoenix-town.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-National-Forest-Park-Avatar-Mountains.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Zhangjiajie-National-Forest-Park.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Fenghuang-Ancient-Town-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Tianmen-Mountain-Zhangjiajie-scaled.webp"
+   ]
   },
   {
    "id": "qingdao-tours-packages-manila",
@@ -1070,8 +1739,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-City-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-City-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/Badaguan-Scenic-Area.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/YuejishanZangmashan-Ski-Resort-Snow-Fun.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/Bright-Moon-Mountains-Sea-Sleepless-City.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/St.Michael-sCathedral.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-Food.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-Night-View-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/04/Taidong-Pedestrian-Street.webp"
+   ]
   },
   {
    "id": "guilin-tour-packages",
@@ -1083,7 +1762,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/Tourist-riverboats-on-the-Li-River-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Tourist-riverboats-on-the-Li-River-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Guilin-Guangxi-China-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/guilin_2mb.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Guilin-traditional-houses-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/sugar_factory_2mb.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/sun-and-moon-pagodas-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/rice-fields-of-Longsheng-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/guilin-scaled.webp"
+   ]
   },
   {
    "id": "xinjiang-winter-silk-road-tour-manila",
@@ -1095,8 +1784,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/Kanas-Lake-View-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/Kanas-Lake-View-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Gurbantunggut-Deser.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hemi-Scenic-Area.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Gurbantunggut-desert-2.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Sayram-Lake.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Kanas-Scenic-Area.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/S21-Desert-Highway.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Gurbantunggut-desert.webp"
+   ]
   },
   {
    "id": "hong-kong-macau-tours",
@@ -1108,7 +1807,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/hongkong_skyline_sunset-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/hongkong_skyline_sunset-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/hongkong-disneyland.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/avenue-of-stars.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/hongkong_victoria_peak-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/macau_grand_lisboa-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/flower-sea-corridor.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/macau_ruins_of_st_paul-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/chen-clan-temple.webp"
+   ]
   },
   {
    "id": "chengdu-tours-pandas-jiuzhaigou-chongqing",
@@ -1120,7 +1829,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Panda.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Liziba-station.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Riverside-town-in-Chongqing-China.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/guotai-art-center.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Jiuzhai-valley-national-park.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Modern-sculpture-outside-skyscraper-in-Chongqing-China-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/zhegu-mountain-skii-resort.webp"
+   ]
   },
   {
    "id": "chongqing-tours-yangtze-river-cruise",
@@ -1132,7 +1851,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/Riverside-town-in-Chongqing-China.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/Riverside-town-in-Chongqing-China.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/chajing-tower.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Traditional-bridge-in-Chongqing-China.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/yangtze-river.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Modern-sculpture-outside-skyscraper-in-Chongqing-China-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/1.-ChongqingChengdu-5D4N-Out-Manila-2026-2027-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/10/5.-Manila-ChongqingYangtze-RiverVista-Aurora-Cruise-scaled.webp"
+   ]
   },
   {
    "id": "yunnan-tour-packages-from-manila-manila",
@@ -1144,8 +1873,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/Lijiang-Old-Town-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/Lijiang-Old-Town-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/kunming-old-street.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/dali-santorini.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/songzanlin-monastery.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Chongsheng-Temple-Three-Pagodas.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Yuanyang-Rice-Terraces-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Ganden-Sumtseling-Monastery-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/Erhai-Lake-scaled.webp"
+   ]
   },
   {
    "id": "xiamen-tours-manila",
@@ -1157,8 +1896,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/Xiamen-gulanyo-island.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Xiamen-gulanyo-island.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/nanputuo-temple-xiamen-entrance.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/xiamen-historic-tower-landmark-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/xiamen-lake-park-scenic-view-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/xiamen-old-street-night-scene-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/xiamen-traditional-temple-courtyard-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Xiamen-Jimei-Village.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Xiamen-4D3N-Tour-Out-Manila-scaled.webp"
+   ]
   },
   {
    "id": "harbin-ice-snow-world-tours",
@@ -1170,7 +1919,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/harbin-ice-snow-world-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/harbin-ice-snow-world-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/songhua-river-ferris-wheel-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/saint-sophia-cathedral-harbin-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/02/harbin-central-street-night-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/harbin-city-night-view.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Harbin-5D4N-Out-Manila-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/08/Mohe-Harbin-Winter-Tour-6D5N-Out-Manila-scaled.webp"
+   ]
   },
   {
    "id": "shanghai-tour-packages",
@@ -1182,7 +1941,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-bund-skyline-daytime-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-bund-skyline-daytime-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/1111.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-pudong-skyline-tourists-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-huangpu-river-sunset-skyline.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-yuyuan-garden-night-lights.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/33.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-huangpu-river-bridge-aerial-view-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-water-town-night-reflections-scaled.webp"
+   ]
   },
   {
    "id": "beijing-tour-packages",
@@ -1194,7 +1963,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/02/great-wall-of-china-beijing-section-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/02/great-wall-of-china-beijing-section-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/temple-of-heaven-beijing-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/The-Summer-Palace.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Juyungguan-Great-Wall.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/The-temple-of-Heaven.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/beijing-cbd-cityscape-night-1-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/02/beijing-skyline-cbd_2mb-1.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/02/modern-architecture-beijing-galaxy-soho_2mb.jpg"
+   ]
   },
   {
    "id": "mongolia-nomadic-culture-ulaanbaatar-city-manila",
@@ -1206,8 +1985,18 @@
    "duration": "5D4N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/alexander-popovkin-cuE4T3hpT_c-unsplash-scaled.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Panoramic-View-of-Ulaanbaatar-City-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sunset-Over-the-Mongolian-Steppe-and-Mountain-Landscape-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Genghis-Khan-Statue-at-the-National-Museum-Ulaanbaatar-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
+   ]
   },
   {
    "id": "mongolia-nomadic-journey-manila",
@@ -1219,8 +2008,18 @@
    "duration": "7D5N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/alexander-popovkin-cuE4T3hpT_c-unsplash-scaled.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Panoramic-View-of-Ulaanbaatar-City-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sunset-Over-the-Mongolian-Steppe-and-Mountain-Landscape-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Genghis-Khan-Statue-at-the-National-Museum-Ulaanbaatar-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
+   ]
   },
   {
    "id": "mongolia-winter-thrill-manila",
@@ -1232,12 +2031,22 @@
    "duration": "6D4N",
    "price": null,
    "blurb": "",
-   "image": "",
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
    "departs": "Out of Manila",
    "priceText": "From US$1,599",
    "priceNote": "Per person",
    "dates": [
     "Late Dec 2026 to early Jan 2027 (ask for exact dates)"
+   ],
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/alexander-popovkin-cuE4T3hpT_c-unsplash-scaled.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Panoramic-View-of-Ulaanbaatar-City-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sunset-Over-the-Mongolian-Steppe-and-Mountain-Landscape-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Genghis-Khan-Statue-at-the-National-Museum-Ulaanbaatar-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
    ]
   },
   {
@@ -1250,8 +2059,18 @@
    "duration": "5D4N to 7D4N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/N-Seoul-Tower.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/N-Seoul-Tower.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Nami-Island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Eobi-Ice-valley.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Ginseng-Gallery.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/National-Folk-Museum.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hyundai-Premium-Outlet.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Yeouido-Park.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hongdae-Shopping-Street.png"
+   ]
   },
   {
    "id": "korea-tour-packages-cebu",
@@ -1263,8 +2082,18 @@
    "duration": "5D4N to 7D4N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Cebu"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Gyeongbokgung-Palace-Seoul-South-Korea-scaled.webp",
+   "departs": "Out of Cebu",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Gyeongbokgung-Palace-Seoul-South-Korea-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Nami-Island-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-City-Skyline-at-Sunset-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Gyeongbokgung-Palace-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-Night-View-from-Namsan-Tower-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Nami-Island-Winter-Scenery-South-Korea-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hyundai-Premium-Outlet.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/National-Folk-Museum.webp"
+   ]
   },
   {
    "id": "korea-tour-packages-davao",
@@ -1276,8 +2105,17 @@
    "duration": "5D4N to 7D4N",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Davao"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/Gyeongbokgung-Palace.png",
+   "departs": "Out of Davao",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/Gyeongbokgung-Palace.png",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Nami-Island.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Yeouido-Park.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Hongdae-Shopping-Street.png",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-City-Skyline-at-Sunset-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-Night-View-from-Namsan-Tower-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/N-Seoul-Tower.webp"
+   ]
   },
   {
    "id": "tokyo-private-car-charter-10-hours",
@@ -1289,7 +2127,10 @@
    "duration": "10 hours",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-10-hrs.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-10-hrs.png"
+   ]
   },
   {
    "id": "tokyo-disney-resort-transfers-private-car",
@@ -1301,7 +2142,10 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-dddddd.jpg",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-dddddd.jpg"
+   ]
   },
   {
    "id": "haneda-to-tokyo-private-airport-transfer",
@@ -1313,7 +2157,10 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/09/haneda-airport-to_from-tokyo-transfers.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/09/haneda-airport-to_from-tokyo-transfers.png"
+   ]
   },
   {
    "id": "narita-to-tokyo-private-airport-transfers",
@@ -1325,7 +2172,10 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2025/09/narita-to_from-tokyo-private-transfers-1.png",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2025/09/narita-to_from-tokyo-private-transfers-1.png"
+   ]
   },
   {
    "id": "taiwan-tour-packages-2026-manila",
@@ -1337,8 +2187,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila, Cebu or Clark"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/taipei-101.webp",
+   "departs": "Out of Manila, Cebu or Clark",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/taipei-101.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/yehliu1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/cks3.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/night-market.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/shifen-waterfalls.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/yehliu7.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/yehliu6.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/yehliu5.webp"
+   ]
   },
   {
    "id": "danang-private-tours-hoi-an-ba-na-hills-golden-bridge-hue",
@@ -1350,7 +2210,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/05/golden-bridge-at-morning.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/05/golden-bridge-at-morning.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/Ba-Na-Hills.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/Hoi-An-Ancient-Town.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/coconut-boat.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/Linh-Ung-Pagoda.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/Love-Bridge.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/Ba-Na-Hills-SunWorld.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/marble-mountain-danang.webp"
+   ]
   },
   {
    "id": "hanoi-private-tours-sapa-ha-long-bay-ninh-binh",
@@ -1362,7 +2232,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay1.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay2.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/ninh-binh1-2-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/sapa-fansipan1-2.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/sapa-fansipan3.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/sapa-catcat1-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/sapa-catcat2-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay3-room.webp"
+   ]
   },
   {
    "id": "southern-vietnam-saigon-tour-packages",
@@ -1374,7 +2254,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/central-post-office-vietnam-scaled.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/central-post-office-vietnam-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/VinWonders-Nha-Trang-%E2%80%93-Nha-Trang.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/red-sand-dunes-vietnam-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Nha-Trang-Khanh-Hoa-Vietnam-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Ho-Chi-Minh-City-Hall-Peoples-Committee-Building-%E2%80%93-Ho-Chi-Minh-City.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/fairy-stream-vietnam.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/ho-min-city-hall.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Red-Sand-Dunes-%E2%80%93-Mui-Ne.webp"
+   ]
   },
   {
    "id": "danang-shared-tour-packages",
@@ -1386,7 +2276,17 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": ""
+   "image": "https://triphappy.ph/wp-content/uploads/2026/01/danang-bana-hills.webp",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/01/danang-bana-hills.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Lantern-Boats-on-Hoai-River-%E2%80%93-Hoi-An.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Linh-Phong-Zen-Temple-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Dragon-Bridge-scaled.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/cable-car-to-Baha-hills-1.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Dragon-Bridge-Cau-Rong-%E2%80%93-Da-Nang.jpg",
+    "https://triphappy.ph/wp-content/uploads/2026/01/French-Village-at-Sun-World-Ba-Na-Hills-%E2%80%93-Da-Nang.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/01/Da-Nang-Vietnam-scaled.webp"
+   ]
   },
   {
    "id": "manila-to-japan-cruise-adora-manila",
@@ -1398,8 +2298,18 @@
    "duration": "Ask for details",
    "price": null,
    "blurb": "",
-   "image": "",
-   "departs": "Out of Manila"
+   "image": "https://triphappy.ph/wp-content/uploads/2026/07/Cruise-Ship-Exterior-at-Sea.webp",
+   "departs": "Out of Manila",
+   "gallery": [
+    "https://triphappy.ph/wp-content/uploads/2026/07/Cruise-Ship-Exterior-at-Sea.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Main-Pool-Deck-Jacuzzi.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/gran-balcony-suite.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Grand-Dining-Room.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Pool-Deck-Waterslides.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/interior-cabin.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/oceanview-cabin.webp",
+    "https://triphappy.ph/wp-content/uploads/2026/07/Main-Dining-Hall.webp"
+   ]
   }
  ]
 }

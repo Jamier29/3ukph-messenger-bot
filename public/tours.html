@@ -131,6 +131,12 @@ textarea{min-height:84px;resize:vertical}
 .day .st{font-size:13px;line-height:18px;color:var(--ink-muted);margin-top:6px}
 .dates{display:flex;flex-wrap:wrap;gap:6px}
 .dates span{font:600 13px/18px var(--font-sans);border:1px solid var(--hairline);border-radius:var(--radius-pill);padding:4px 10px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0 4px}
+@media(min-width:560px){.gal{grid-template-columns:repeat(3,1fr)}}
+.gal a{display:block;aspect-ratio:4/3;border-radius:var(--radius-sm);overflow:hidden;background:var(--surface-raised)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal .first{grid-column:1/-1;aspect-ratio:16/9}
+.credit{font-size:12px;color:var(--ink-muted);margin:4px 0 0}
 .poster{display:block;margin:14px 0 4px}
 .poster img{width:100%;border-radius:var(--radius-md);border:1px solid var(--hairline)}
 .sticky{position:sticky;bottom:-28px;background:var(--surface);padding:12px 0 4px;margin-top:16px;border-top:1px solid var(--hairline)}
@@ -266,15 +272,16 @@ footer a{color:#fff}
     if(t.priceText)return '<div class="price"><small>'+esc(t.priceNote||'Per person')+'</small>'+(t.wasText?'<span class="was">'+esc(t.wasText)+'</span>':'')+esc(t.priceText)+'</div>';
     return '<div class="price">'+(t.price!=null?'<small>From</small>'+peso(t.price):'<small>Price</small>On request')+'</div>';
   }
-  function hasDetails(t){return (t.itinerary&&t.itinerary.length)||(t.inclusions&&t.inclusions.length)}
+  function hasDetails(t){return (t.itinerary&&t.itinerary.length)||(t.inclusions&&t.inclusions.length)||(t.gallery&&t.gallery.length)}
+  function hasItin(t){return (t.itinerary&&t.itinerary.length)||(t.inclusions&&t.inclusions.length)}
   function card(t){
-    return '<article class="card"><div class="pic">'+(t.image?'<img src="'+esc(t.image)+'" alt="'+esc(t.name)+'" loading="lazy">':icon[t.type]||icon.Local)+
+    return '<article class="card"><div class="pic">'+(t.image?'<img src="'+esc(t.image)+'" alt="'+esc(t.name)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':icon[t.type]||icon.Local)+
       (t.rank<=10?'<span class="rank">Top '+esc(t.rank)+'</span>':'')+'<span class="kind">'+esc(t.type)+'</span></div>'+
       '<div class="body">'+(t.sample?'<span class="sample">Sample tour</span>':'')+'<h3>'+esc(t.name)+'</h3>'+
       '<div class="meta"><span>📍 '+esc(t.destination)+'</span>'+(t.duration?'<span>🕒 '+esc(t.duration)+'</span>':'')+(t.departs?'<span>✈️ '+esc(t.departs)+'</span>':'')+'</div>'+
       ((t.badges&&t.badges.length)?'<div class="badges">'+t.badges.map(function(b){return '<span class="badge">'+esc(b)+'</span>'}).join('')+'</div>':'')+
       '<p class="blurb">'+esc(t.blurb||'Tell us your dates and group size, and TripHappy will send you the itinerary and best price.')+'</p><div class="row">'+priceHtml(t)+'</div>'+
-      '<div class="btns" style="margin-top:12px">'+(hasDetails(t)?'<button class="uk-btn uk-btn-secondary" data-details="'+esc(t.id)+'">Itinerary</button>':'')+
+      '<div class="btns" style="margin-top:12px">'+(hasDetails(t)?'<button class="uk-btn uk-btn-secondary" data-details="'+esc(t.id)+'">'+(hasItin(t)?'Itinerary':'Photos')+'</button>':'')+
       '<button class="uk-btn uk-btn-accent" data-open="'+esc(t.id)+'">Inquire</button></div></div></article>';
   }
   function list(title,arr){return arr&&arr.length?'<h3>'+title+'</h3><ul>'+arr.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':''}
@@ -282,6 +289,8 @@ footer a{color:#fff}
     var t=tours.filter(function(x){return x.id===id})[0];if(!t)return;
     lastFocus=document.activeElement;
     var h='<h2 id="dTitle">'+esc(t.name)+'</h2><p class="sub">📍 '+esc(t.destination)+' · 🕒 '+esc(t.duration)+(t.departs?' · ✈️ '+esc(t.departs):'')+'</p>'+priceHtml(t);
+    if(t.gallery&&t.gallery.length)h+='<div class="gal">'+t.gallery.map(function(u,i){return '<a href="'+esc(u)+'" target="_blank" rel="noopener"'+(i===0?' class="first"':'')+'><img src="'+esc(u)+'" alt="'+esc(t.name)+' photo '+(i+1)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></a>'}).join('')+'</div><p class="credit">Photos: TripHappy.ph</p>';
+    if(!hasItin(t))h+='<p class="lead" style="margin-top:12px">'+esc(t.blurb||'Tell us your dates and group size, and TripHappy will send you the itinerary and best price.')+'</p>';
     if(t.dates&&t.dates.length)h+='<h3>Travel dates</h3><div class="dates">'+t.dates.map(function(d){return '<span>'+esc(d)+'</span>'}).join('')+'</div>';
     if(t.itinerary&&t.itinerary.length){h+='<h3>Itinerary</h3>'+t.itinerary.map(function(d){
       return '<div class="day"><b class="t">Day '+esc(d.day)+': '+esc(d.title)+'</b>'+(d.flights?'<div class="fl">✈️ '+esc(d.flights)+'</div>':'')+
