@@ -3468,9 +3468,9 @@
    "rank": 60,
    "name": "San Vicente Land Tour",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "7 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Covers San Vicente highlights including Bato ni Ningning, Sanvic Viewpoint, Secret Beach, and Long Beach. Hilltop coastal views plus time on the long white-sand shoreline.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/02/long-beach1a.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/02/long-beach1a.jpg",
@@ -3481,7 +3481,43 @@
     "https://triphappy.ph/wp-content/uploads/2025/02/6_sanvic-viewpoint6b.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/7_sanvic-viewpoint6d.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/8_sanvic-viewpoint7b.jpg"
-   ]
+   ],
+   "steps": [
+    "9:00 AM: hotel pickup",
+    "9:15 AM: SanVic Viewpoint",
+    "9:45 AM: Bato ni Ningning",
+    "10:30 AM: Secret Beach",
+    "11:30 AM: Hundred Steps",
+    "12:30 PM: Lunch",
+    "2:00 PM: Long Beach (14.7 km of white sand)",
+    "4:00 PM: return to accommodation"
+   ],
+   "info": [
+    "Duration: 7 hours",
+    "Pickup: San Vicente Poblacion hotels; surcharge elsewhere",
+    "Type: shared join-in tour, minimum 2 guests",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "Destinations may change based on conditions",
+    "Optional Inandeng River add-on available",
+    "Private tour rates available on request"
+   ],
+   "inclusions": [
+    "Licensed tour guide",
+    "Jeepney or tricycle transportation",
+    "Lunch at Amihan Beach Hostel",
+    "Entrance fees",
+    "Free pickup within San Vicente Poblacion proper"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Shared tour: PHP 1,660 per person",
+    "Inandeng River add-on: PHP 300 per person"
+   ],
+   "priceText": "₱1,660",
+   "priceNote": "From, per person"
   },
   {
    "id": "san-vicente-island-hopping",
@@ -3490,9 +3526,9 @@
    "rank": 61,
    "name": "San Vicente Island Hopping",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "About 7 hours, 9AM to 4PM",
    "price": null,
-   "blurb": "",
+   "blurb": "A day trip from Long Beach across Port Barton Bay to beaches, snorkel reefs, a sandbar, and waterfalls. Five shared island-hopping options are offered, with Island 3 the most popular.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_SAN-VICENTE-ISLAND-HOPPING-SAND-BAR-2.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/02/1_SAN-VICENTE-ISLAND-HOPPING-SAND-BAR-2.png",
@@ -3503,7 +3539,48 @@
     "https://triphappy.ph/wp-content/uploads/2025/02/10_maxima-island_PAWIKAN.png",
     "https://triphappy.ph/wp-content/uploads/2025/02/11_exotic-island-and-maxima-island.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/17_paradise-island.png"
-   ]
+   ],
+   "steps": [
+    "9:00 AM: Hotel pickup and boat departure",
+    "9:30 AM: Snorkeling at Twin Reef",
+    "11:00 AM: Palawan Camping stop",
+    "12:00 PM: Picnic lunch on an island",
+    "1:30 PM: Beach time at Exotic Island",
+    "2:30 PM: Sandbar photo stop",
+    "3:00 PM: Turtle sanctuary",
+    "4:00 PM: Return to port and drop-off"
+   ],
+   "info": [
+    "Duration: About 7 hours, 9AM to 4PM",
+    "Pickup: Hotels in San Vicente Poblacion proper, surcharge elsewhere",
+    "Type: Shared join-in tour; private on request",
+    "Group size: At least 1 person",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Destinations may change based on conditions",
+    "Pickups outside San Vicente Poblacion proper carry a surcharge",
+    "Environmental fee is paid on site",
+    "Dry bags are available to borrow"
+   ],
+   "inclusions": [
+    "Entrance fees",
+    "Lunch",
+    "Water bottle and towel per person",
+    "Life vest",
+    "Licensed guide, boat, captain, and crew",
+    "Boat insurance and optional drone shots"
+   ],
+   "exclusions": [
+    "Environmental fee (pay on site)",
+    "Snorkeling gear: PHP 100 per set",
+    "Aqua shoes: PHP 100 per pair"
+   ],
+   "rates": [
+    "Shared join-in tour: PHP 1,660 per person, subject to availability"
+   ],
+   "priceText": "₱1,660",
+   "priceNote": "From, per person"
   },
   {
    "id": "port-barton-island-hopping",
@@ -3512,9 +3589,9 @@
    "rank": 62,
    "name": "Port Barton Island Hopping",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Port Barton is a laid-back base for island hopping, with many nearby islands and snorkeling spots. Tours visit reefs, beaches, sandbars, and a turtle sanctuary; stops may change with conditions.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/02/1_PORT-BARTON-ISLAND-HOPPING.png",
@@ -3525,7 +3602,48 @@
     "https://triphappy.ph/wp-content/uploads/2025/02/5_LUNCH-FOR-REFERENCE-ONLY.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/7_STARFISH-ISLAND-SANDBAR.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/8_STARFISH-ISLAND.png"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: Pickup within Port Barton town",
+    "8:30 AM: Meet at Port Barton wharf for other guests",
+    "Island hopping: reefs, beaches, sandbars and turtle sanctuary (Tours A, B or C)",
+    "Island lunch",
+    "4:00 PM: Drop-off at the wharf or hotel"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: free within Port Barton town only",
+    "Type: shared or private",
+    "Group size: at least 1"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "Destinations may change based on conditions",
+    "Children 0-2 ride free; age 3 and up pay adult rate",
+    "Hotel pickup outside Port Barton town is not included"
+   ],
+   "inclusions": [
+    "Boat fee and crew",
+    "Tour guide",
+    "Life jacket",
+    "Snorkeling mask",
+    "Island entrance fees",
+    "Lunch"
+   ],
+   "exclusions": [
+    "Eco tourism development fee: PHP 200 per person",
+    "Gratuities",
+    "Pickup or drop-off outside Port Barton town"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,800 per person (Tours A, B, C)",
+    "Private 2 pax: PHP 5,400 per person",
+    "Private 3-4 pax: PHP 4,750 per person",
+    "Private 5-6 pax: PHP 3,500 per person",
+    "Private 7-10 pax: PHP 2,150 per person"
+   ],
+   "priceText": "₱1,800",
+   "priceNote": "From, per person"
   },
   {
    "id": "puerto-princesa-packages",
@@ -3536,7 +3654,7 @@
    "destination": "Palawan",
    "duration": "Multi-day",
    "price": null,
-   "blurb": "",
+   "blurb": "A 3D2N Puerto Princesa package with hotel, the Underground River Tour and airport transfers. Extend it to 4D3N with island hopping, a city tour and firefly watching, or combine it with Port Barton, San Vicente or El Nido.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-PUERTO-PRINCESA-UNDERGROUND-RIVER-TOUR.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-PUERTO-PRINCESA-UNDERGROUND-RIVER-TOUR.jpg",
@@ -3547,7 +3665,44 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-Princesa-Garden-Island-Resort.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-PUERTO-PRINCESA-FIREFLY-WATCHING-TOUR.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-PUERTO-PRINCESA-CITY-TOUR.jpg"
-   ]
+   ],
+   "steps": [
+    "Day 1: arrive at Puerto Princesa; optional half-day city tour or evening firefly watching",
+    "Day 2: Underground River Tour",
+    "Day 3: departure",
+    "4D3N option: add Honda Bay Island Hopping"
+   ],
+   "info": [
+    "Duration: 3 days 2 nights, extendable",
+    "Pickup: roundtrip airport transfers included",
+    "Type: hotel package in budget, mid-priced and luxury tiers",
+    "Group minimum: 2 pax (budget, mid-priced), 4 pax (luxury)",
+    "Combos: Port Barton or El Nido, rate on request"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "Rates are per person",
+    "Additional night costs PHP 1,400/pax",
+    "Combo package rates are by request"
+   ],
+   "inclusions": [
+    "Underground River Tour (shared for budget and mid-priced, private for luxury)",
+    "2 nights hotel",
+    "Roundtrip airport transfers"
+   ],
+   "exclusions": [
+    "Firefly watching tour (optional)",
+    "Half-day city tour (optional)",
+    "Honda Bay Island Hopping (optional)"
+   ],
+   "rates": [
+    "Budget: from PHP 5,300/pax, minimum 2 pax (Palawan Uno Hotel or similar)",
+    "Mid-priced: from PHP 7,850/pax, minimum 2 pax (Hue Hotel or similar)",
+    "Luxury: from PHP 12,150/pax, minimum 4 pax (Princesa Garden or similar)",
+    "Additional night: PHP 1,400/pax"
+   ],
+   "priceText": "₱5,300",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-packages",
@@ -3558,7 +3713,7 @@
    "destination": "Palawan",
    "duration": "Multi-day",
    "price": null,
-   "blurb": "",
+   "blurb": "An all-in Coron package combining island hopping, beaches and marine life with curated tours and comfortable stays. Covers hotel and airport transfers, with budget, mid-priced, and luxury hotel options.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_CORON-PACKAGE-ALL-IN.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_CORON-PACKAGE-ALL-IN.jpg",
@@ -3569,7 +3724,45 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_CORON-PACKAGE-LUXURY.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_CORON-ISLANDS-ESCAPADE-OPTIONAL-TOUR.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_CORON-REEFS-AND-WRECK-OPTIONAL-TOUR.jpg"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive at Busuanga Airport; optional half-day Coron Town Tour",
+    "Day 2: Coron Island Ultimate Tour Plus",
+    "Day 3: Departure",
+    "4D3N option: add Reefs and Wreck Tour or Best Beaches Tour"
+   ],
+   "info": [
+    "Duration: 3 days 2 nights, extendable",
+    "Group size: minimum 2 people",
+    "Pickup: shared Busuanga airport transfers plus hotel pickups",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Bring a waterproof bag, reef-safe sunscreen, rash guard, and water shoes",
+    "Carry cash for environmental fees",
+    "A 5% system charge is non-refundable",
+    "Hotel pickup outside town proper costs PHP 100/pax per way"
+   ],
+   "inclusions": [
+    "2 nights hotel",
+    "Shared roundtrip Busuanga airport transfers",
+    "Coron Island Ultimate Tour Plus (joiner)",
+    "Hotel transfers within town proper by air-conditioned van"
+   ],
+   "exclusions": [
+    "Mask, snorkel gear, and aqua shoes",
+    "Kayaks",
+    "Busuanga environmental fees",
+    "Pickups outside town proper"
+   ],
+   "rates": [
+    "Budget: from PHP 5,200/pax, minimum 2 pax",
+    "Mid-priced: from PHP 6,700/pax, minimum 2 pax",
+    "Luxury: from PHP 12,000/pax, minimum 2 pax",
+    "Custom group or family quotes on request"
+   ],
+   "priceText": "₱5,200",
+   "priceNote": "From, per person"
   },
   {
    "id": "el-nido-packages",
@@ -3580,7 +3773,7 @@
    "destination": "Palawan",
    "duration": "Multi-day",
    "price": null,
-   "blurb": "",
+   "blurb": "All-in El Nido package with island hopping, beaches, hotel stay, and guided tours. Built around Tour A highlights like Big Lagoon, Secret Lagoon, and Shimizu Island, with airport transfers included.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-EL-NIDO-PACKAGES-ALL-IN.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-EL-NIDO-PACKAGES-ALL-IN.jpg",
@@ -3591,7 +3784,46 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-LAS-CABANAS-BEACH.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-ISLAND-HOPPING-EL-NIDO.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-LUXURY-EL-NIDO-HOTEL.jpg"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrival at Lio Airport",
+    "Day 2: El Nido Island Hopping Tour A",
+    "Day 3: Departure from Lio",
+    "4D3N option: add Island Hopping Tour B, C, or D"
+   ],
+   "info": [
+    "Duration: 3 days 2 nights, extendable",
+    "Group: minimum 2 pax",
+    "Pickup: complimentary within town proper",
+    "Tour hours: about 9AM to 4PM",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Shared tours depend on availability (10-pax minimum)",
+    "Rates may change without notice",
+    "Bring reef-safe sunscreen, water shoes, and a waterproof bag",
+    "Carry cash for environmental fees"
+   ],
+   "inclusions": [
+    "2 nights hotel with breakfast for two",
+    "Private roundtrip transfers to and from Lio Airport",
+    "Tour A (joiner) with semi-buffet lunch",
+    "Boat, life vest, guide and drinking water",
+    "Pickup within town proper"
+   ],
+   "exclusions": [
+    "Eco fee: PHP 400/pax, valid 5 days",
+    "Small and Big Lagoon fees: PHP 200/pax each",
+    "Kayak rental: PHP 300 for 2 pax",
+    "Pickup outside town proper: PHP 100/pax/way"
+   ],
+   "rates": [
+    "Budget 3D2N: from PHP 5,450/pax (J Boutique Hotel or similar)",
+    "Mid-priced 3D2N: from PHP 8,150/pax (Lime Resort or similar)",
+    "Luxury 3D2N: from PHP 14,150/pax (Funny Lion or similar)"
+   ],
+   "priceText": "₱5,450",
+   "priceNote": "From, per person"
   },
   {
    "id": "san-vicente-packages",
@@ -3602,7 +3834,7 @@
    "destination": "Palawan",
    "duration": "Multi-day",
    "price": null,
-   "blurb": "",
+   "blurb": "A San Vicente and Port Barton getaway with white-sand beaches, clear water, and island hopping. Packages include Long Beach and marine sanctuary visits, built for a relaxed escape.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGANS-BEACH-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/02/3_GILLIGANS-BEACH-1.jpg",
@@ -3612,7 +3844,26 @@
     "https://triphappy.ph/wp-content/uploads/2025/02/2_MAXIMA-ISLAND.png",
     "https://triphappy.ph/wp-content/uploads/2025/02/sanvic-viewpoint5.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/6_STARFISH-ISLAND.png"
-   ]
+   ],
+   "steps": [
+    "Port Barton 3D2N: hotel, airport transfers, and island hopping",
+    "San Vicente package: beaches, scenic viewpoints, and local culture"
+   ],
+   "info": [
+    "Duration: 3 days 2 nights (Port Barton package)",
+    "Transfers: airport transfers included",
+    "Type: beach getaway package"
+   ],
+   "know": [
+    "Ask for the day-by-day plan and current rates"
+   ],
+   "inclusions": [
+    "Hotel",
+    "Airport transfers",
+    "Island hopping"
+   ],
+   "exclusions": [],
+   "rates": []
   },
   {
    "id": "siargao-private-tri-island-hopping-naked-daku-guyam",
@@ -3621,9 +3872,9 @@
    "rank": 67,
    "name": "Siargao Private Tri-Island Hopping: Naked, Daku & Guyam",
    "destination": "Siargao",
-   "duration": "Ask for details",
+   "duration": "4-9 hours, including hotel transfers",
    "price": null,
-   "blurb": "",
+   "blurb": "A private boat tour with a local guide to Guyam, Daku, and Naked Islands in Siargao, with swimming and beach time. Lunch on Daku Island and an optional Secret Island stop (tide permitting), with add-ons for Corregidor or Mam-on Island.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/01_enhanced.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/01_enhanced.webp",
@@ -3634,7 +3885,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/02_enhanced.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/04_enhanced.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/08_enhanced.webp"
-   ]
+   ],
+   "steps": [
+    "7:00-7:30 AM: Hotel pickup in General Luna",
+    "Guyam Island: beach time and swimming",
+    "Daku Island: free time to swim and relax",
+    "Lunch on Daku Island with local seafood and Filipino dishes",
+    "Naked Island: sandbar stop for swimming and photos",
+    "Optional Secret Island, Corregidor, or Mam-on, depending on sea and tide",
+    "About 5:00 PM: Hotel drop-off"
+   ],
+   "info": [
+    "Duration: 4-9 hours, including hotel transfers",
+    "Pickup and drop-off: hotels in General Luna",
+    "Type: Private boat tour for groups of at least 2"
+   ],
+   "know": [
+    "Cancellation 6+ days before: 50% refund",
+    "Cancellation 5 days or less before: no refund",
+    "Force majeure cases may get a full refund minus a 20% admin fee",
+    "Rebooking depends on availability and may cost more"
+   ],
+   "inclusions": [
+    "Hotel pickup and drop-off by van or tricycle",
+    "Private boat and transfers within General Luna",
+    "Local tour guide",
+    "All entrance and environmental fees",
+    "Life vest",
+    "Set lunch with one soft drink and bottled water"
+   ],
+   "exclusions": [
+    "Transfers outside General Luna (surcharge)",
+    "Optional add-ons (Corregidor, Mam-on, Secret Island)",
+    "Snorkel set rental"
+   ],
+   "rates": [
+    "2 persons: PHP 3,675 per person (with lunch)",
+    "3 persons: PHP 2,720 per person",
+    "4 persons: PHP 2,240 per person",
+    "5 persons: PHP 2,080 per person",
+    "6 persons: PHP 2,025 per person",
+    "8 or more persons: PHP 1,650 per person"
+   ],
+   "priceText": "₱1,650",
+   "priceNote": "From, per person"
   },
   {
    "id": "sugba-lagoon-with-magpupungko-maasin-river",
@@ -3643,9 +3937,9 @@
    "rank": 68,
    "name": "Sugba Lagoon with Magpupungko & Maasin River",
    "destination": "Siargao",
-   "duration": "Ask for details",
+   "duration": "7-9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private Sugba Lagoon tour with swimming, optional kayaking and paddleboarding, Magpupungko tidal pools, a Maasin River boat ride, and Coconut Mountain View. Hotel transfers, lunch, and entrance fees are included; the tour runs about 7-9 hours.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/Magpupungko-Rock-Pool.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/Magpupungko-Rock-Pool.webp",
@@ -3653,7 +3947,48 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/Siargao-Cocunot-Trees.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/02_maasin_river_enhanced.jpg",
     "https://triphappy.ph/wp-content/uploads/2026/08/magpupunko2.webp"
-   ]
+   ],
+   "steps": [
+    "About 8:00 AM hotel pickup in General Luna",
+    "Sugba Lagoon: swim, with optional kayaking, paddleboarding and ledge jumping",
+    "Magpupungko Rock Pools: natural tidal pools, best at low tide",
+    "Maasin River boat ride and the bent coconut palm",
+    "Coconut Mountain View stop",
+    "Maasin Coconut Road photo stop",
+    "Lunch (included)",
+    "About 5:00 PM hotel drop-off in General Luna"
+   ],
+   "info": [
+    "Duration: 7-9 hours",
+    "Pickup: About 8:00 AM, General Luna hotels",
+    "Type: Private tour with air-conditioned van and boat transfers",
+    "Group size: At least 2 people"
+   ],
+   "know": [
+    "Cancel 6 days before for a 50% refund",
+    "Cancel 5 days or less before: no refund",
+    "Force majeure cancellations may get a full refund minus a 20% admin fee",
+    "Rebooking depends on availability and may cost more",
+    "Bring swimwear, towel, sunscreen, and cash for optional activities"
+   ],
+   "inclusions": [
+    "Entrance and environmental fees",
+    "Private van and boat transfers",
+    "Local tour guide",
+    "Maasin River boat ride",
+    "Lunch"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 persons: PHP 6,090 per person",
+    "3 persons: PHP 4,355 per person",
+    "4 persons: PHP 3,650 per person",
+    "5-6 persons: PHP 3,395 per person",
+    "7-8 persons: PHP 3,100 per person",
+    "9+ persons: PHP 2,790 per person"
+   ],
+   "priceText": "₱2,790",
+   "priceNote": "From, per person"
   },
   {
    "id": "siargao-private-land-tour-south-island-highlights",
@@ -3662,9 +3997,9 @@
    "rank": 69,
    "name": "Siargao Private Land Tour: South Island Highlights",
    "destination": "Siargao",
-   "duration": "Ask for details",
+   "duration": "6-9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private 6-9 hour south Siargao land tour covering Cloud 9, Coconut Mountain View, Maasin River, Secret Beach and Magpupungko Rock Pools. An optional Tayangban Cave Pool visit is available, with hotel transfers in General Luna.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/2_cloud9-surfer.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/2_cloud9-surfer.webp",
@@ -3675,7 +4010,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/02_maasin_river_enhanced.jpg",
     "https://triphappy.ph/wp-content/uploads/2026/08/cloud-9_boardwalk.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/magpupunko2.webp"
-   ]
+   ],
+   "steps": [
+    "8:00-8:15 AM: hotel pickup in General Luna",
+    "Magpupungko Rock Pools: swim in tidal pools",
+    "Cloud 9: surf spot and boardwalk",
+    "Secret Beach",
+    "Coconut Mountain View",
+    "Maasin Coconut Road photo stop",
+    "Maasin River boat ride through mangroves",
+    "Optional Tayangban Cave Pool; about 5 PM hotel drop-off"
+   ],
+   "info": [
+    "Duration: 6-9 hours",
+    "Pickup: General Luna hotels, 8 AM recommended",
+    "Type: private air-conditioned van with local guide",
+    "Group size: at least 2 people"
+   ],
+   "know": [
+    "Cancel 6+ days before for a 50% refund",
+    "Cancel 5 days or less before: no refund",
+    "Force majeure: full refund minus 20% admin fee",
+    "Bring cash for lunch, snacks and personal expenses"
+   ],
+   "inclusions": [
+    "Hotel pickup and drop-off in General Luna",
+    "All entrance and environmental fees",
+    "Private van",
+    "Local tour guide",
+    "Maasin River boat ride",
+    "Optional Tayangban Cave"
+   ],
+   "exclusions": [
+    "Lunch (own expense)"
+   ],
+   "rates": [
+    "2 persons: PHP 4,470 per person",
+    "3 persons: PHP 3,285 per person",
+    "4 persons: PHP 2,860 per person",
+    "5 persons: PHP 2,505 per person",
+    "6-7 persons: PHP 2,360 per person",
+    "8+ persons: PHP 2,100 per person"
+   ],
+   "priceText": "₱2,100",
+   "priceNote": "From, per person"
   },
   {
    "id": "sohoton-cove-bucas-grande-with-boodle-fight-lunch",
@@ -3684,9 +4062,9 @@
    "rank": 70,
    "name": "Sohoton Cove & Bucas Grande with Boodle Fight Lunch",
    "destination": "Siargao",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A full-day trip from Siargao to Bucas Grande Island covering Sohoton Cove, Hagukan Cave, a stingless jellyfish lagoon, and Dagatan Bay Resort. Lunch is a boodle fight of local Filipino dishes; hotel and boat transfers, a DOT-accredited guide and fees are included.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_2.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/Sohoton_Enhanced_2.jpg",
@@ -3697,7 +4075,48 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/sohoton_cave.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/5_sohoton8.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/sohoton1.webp"
-   ]
+   ],
+   "steps": [
+    "Around 7:30 AM: hotel pickup in General Luna",
+    "Sohoton Cove: limestone cliffs, emerald lagoons and caves",
+    "Hagukan (Snoring) Cave",
+    "Diving Cave: optional cliff dive with local guides",
+    "Stingless jellyfish lagoon swim",
+    "Dagatan Bay Resort: slides, overwater swing and diving platform",
+    "Dagatan Viewing Lagoon photo stop",
+    "Around 4:30 PM: hotel drop-off in General Luna"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: General Luna hotels, about 7:30 AM",
+    "Type: Shared tour",
+    "Group size: at least 2 people"
+   ],
+   "know": [
+    "Cancel 6+ days before for a 50% refund",
+    "Cancel 5 days or less before: no refund",
+    "Force majeure: full refund minus 20% admin fee",
+    "Bring swimwear, sunscreen, towel, and cash for extras"
+   ],
+   "inclusions": [
+    "Hotel pickup and drop-off in General Luna",
+    "Boat transfers between Siargao and Bucas Grande",
+    "Van transfer from Socorro to Dagatan Bay",
+    "DOT-accredited community guide",
+    "Boodle fight lunch",
+    "Entrance and environmental fees"
+   ],
+   "exclusions": [],
+   "rates": [
+    "2 persons: PHP 8,590 per person",
+    "3 persons: PHP 6,440 per person",
+    "4 persons: PHP 5,370 per person",
+    "5–6 persons: PHP 4,190 per person",
+    "7–8 persons: PHP 3,865 per person",
+    "9+ persons: PHP 3,435 per person"
+   ],
+   "priceText": "₱3,435",
+   "priceNote": "From, per person"
   },
   {
    "id": "ilocos-tour-package-vigan-laoag-pagudpud",
@@ -3708,7 +4127,7 @@
    "destination": "Ilocos (Luzon)",
    "duration": "3D2N",
    "price": null,
-   "blurb": "",
+   "blurb": "Flexible Ilocos tour covering Vigan, Pagudpud and Laoag, by van from Manila or starting at Laoag Airport. Private or joiner options; the standard 3D2N package can be extended on request.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/03/6_vigan.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/03/6_vigan.jpg",
@@ -3719,7 +4138,49 @@
     "https://triphappy.ph/wp-content/uploads/2025/03/5_cape-bojeador.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/03/7_blue-lagoon.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/03/8_ilocos-countryside.jpg"
-   ]
+   ],
+   "steps": [
+    "Day 1: Laoag: Paoay Church, Paoay Sand Dunes, Malacañang of the North, Paoay Lake, Laoag Bell Tower",
+    "Day 2: Pagudpud: Cape Bojeador, Kapurpurawan, Bangui Windmills, Patapat Viaduct, Bantay Abot Cave, Blue Lagoon swim",
+    "Day 3: Vigan: Juan Luna Shrine, pottery, Calle Crisologo, Plaza Salcedo, St. Paul Cathedral, then departure"
+   ],
+   "info": [
+    "Duration: 3 days, 2 nights",
+    "Pickup: Manila (van) or Laoag Airport/Bus Terminal",
+    "Type: Private or joiner tour",
+    "Itinerary: customizable on request"
+   ],
+   "know": [
+    "A 5% system charge is non-refundable",
+    "Itinerary may change based on conditions",
+    "Rates valid until June 2026, subject to availability",
+    "Joiner tours seat up to 14 per van and leave Manila on Thursday nights",
+    "Holiday surcharges apply to joiner tours"
+   ],
+   "inclusions": [
+    "Van transfers Manila–Ilocos–Manila (Manila option)",
+    "2 nights hotel",
+    "Daily breakfast (private tours)",
+    "3-day tour of Laoag, Pagudpud and Vigan",
+    "Gas and toll fees",
+    "Driver/coordinator"
+   ],
+   "exclusions": [
+    "Other meals",
+    "Entrance fees: PHP 350 per head",
+    "4x4 ride and sandboarding: PHP 2,500 per vehicle",
+    "Vigan kalesa ride: PHP 200 per hour"
+   ],
+   "rates": [
+    "From Manila, joiner, 3 pax: PHP 3,960/pax",
+    "From Manila, joiner, 2 pax: PHP 4,200/pax",
+    "From Manila, private, 2 pax, Sarita Hotel: PHP 16,500/pax",
+    "From Manila, private, 2 pax, Sola Hotel: PHP 18,650/pax",
+    "From Manila, private, 2 pax, Fort Ilocandia: PHP 19,400/pax",
+    "From Laoag, private, 2 pax, Sarita Hotel: PHP 10,800/pax"
+   ],
+   "priceText": "₱3,960",
+   "priceNote": "From, per person"
   },
   {
    "id": "batanes-tour-package",
@@ -3730,7 +4191,7 @@
    "destination": "Batanes (Luzon)",
    "duration": "4D3N or 3D2N",
    "price": null,
-   "blurb": "",
+   "blurb": "All-in guided Batanes tour with hotel, sightseeing and full-board meals. The recommended package is 4 days 3 nights; a shorter 3D2N option is available on request.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/03/1_batanes.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/03/1_batanes.jpg",
@@ -3741,7 +4202,48 @@
     "https://triphappy.ph/wp-content/uploads/2025/03/6_batanes-view.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/03/7_batanes-fishing-village.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/03/8_fundacion-pacita.jpg"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrival, check-in, North Batan tour of Basco sites, dinner",
+    "Day 2: Sabtang Island via Ivana port: island tour, lunch, boat back, dinner",
+    "Day 3: South Batan tour: Mahatao, Uyugan and Ivana, lunch and dinner",
+    "Day 4: Breakfast, check-out and airport transfer"
+   ],
+   "info": [
+    "Duration: 4D3N; 3D2N on request",
+    "Pickup: airport transfers included",
+    "Type: all-in guided tour with private North and South Batan tours",
+    "Guide: DOT-accredited tour guide"
+   ],
+   "know": [
+    "Airfare is not included",
+    "Be at the airport at least 2 hours before departure",
+    "Day 1 breakfast is on your own account",
+    "Ask for groups of 7+ or for 3D2N/5D4N packages",
+    "Municipal, eco-tourism fees and taxes are covered"
+   ],
+   "inclusions": [
+    "3 nights hotel",
+    "DOT-accredited tour guide",
+    "Airport, land and boat transfers",
+    "North and South Batan private tours plus Sabtang joiner tour",
+    "Full-board meals (3 breakfasts, 3 lunches, 3 dinners)",
+    "Municipal fees, taxes and eco-tourism fees"
+   ],
+   "exclusions": [
+    "Airfare",
+    "Day 1 breakfast"
+   ],
+   "rates": [
+    "Midtown Inn, Casa Feliciano or similar, 3-6 pax: PHP 17,300/pax",
+    "Midtown Inn, Casa Feliciano or similar, 2 pax: PHP 20,900/pax",
+    "Amboy's Hometel, Pension Ivatan or similar, 3-6 pax: PHP 19,750/pax",
+    "Amboy's Hometel, Pension Ivatan or similar, 2 pax: PHP 22,850/pax",
+    "Residencia Du Basco, 3-6 pax: PHP 24,100/pax",
+    "Residencia Du Basco, 2 pax: PHP 26,300/pax"
+   ],
+   "priceText": "₱17,300",
+   "priceNote": "From, per person"
   },
   {
    "id": "sox-adventure-from-gensan-lake-sebu-general",
@@ -3752,7 +4254,7 @@
    "destination": "SOCCSKSARGEN (Mindanao)",
    "duration": "4D3N / 5D4N / 6D5N",
    "price": null,
-   "blurb": "",
+   "blurb": "A tour of General Santos City, Lake Sebu, Sultan Kudarat and Sarangani in the SOCCSKSARGEN region. Offered as 4D3N, 5D4N or 6D5N packages focused on culture, nature and fresh seafood.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/08/lake-sebu_banca.jpg",
    "departs": "Out of General Santos",
    "gallery": [
@@ -3761,7 +4263,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/06/fish-port3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/06/la-palmera1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/06/pangadilan2.png"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrival, buffet lunch at SG Farm, city sights, dinner, overnight in Gensan",
+    "Day 2: Gensan tuna fish port, drive to Lake Sebu, lunch at Dream Weaver's Hill, waterfalls, optional zipline",
+    "Day 3: Banca ride at Lotus Garden, T'boli museum, weaving center, optional water tubing, return to Gensan",
+    "Day 4: Optional tuna and seafood shopping, then departure",
+    "5D4N adds Sultan Kudarat: capitol, La Palmera ridges, Pangadilan Falls",
+    "6D5N adds Sarangani: bay view deck, Isla Jardin del Mar, Acacia Lane, Gumasa Beach"
+   ],
+   "info": [
+    "Duration: 4D3N, 5D4N or 6D5N",
+    "Pickup: General Santos City",
+    "Type: Group tour with private transport and licensed guide"
+   ],
+   "know": [
+    "A 5% system charge is non-refundable",
+    "Deluxe adds the Lemsnolon cultural show and an upgraded hotel",
+    "Water tubing is optional and needs advance reservation",
+    "Prices are per person and vary by group size"
+   ],
+   "inclusions": [
+    "Licensed tour guide",
+    "Private transport (Innova up to 4, van up to 6)",
+    "Hotel nights in Gensan and Lake Sebu",
+    "All entrance and ecological fees",
+    "Hotel breakfast plus stated lunches",
+    "Boat and T'boli attire rental at Lotus Garden"
+   ],
+   "exclusions": [
+    "Airfare",
+    "Meals not listed",
+    "Optional activities",
+    "Gratuities"
+   ],
+   "rates": [
+    "4D3N Regular (4-5 pax): PHP 17,475/pax",
+    "4D3N Deluxe (4 pax): PHP 20,875/pax",
+    "5D4N Regular (4 pax): PHP 21,560/pax",
+    "5D4N Deluxe (4 pax): PHP 26,165/pax",
+    "6D5N Regular (4 pax): PHP 25,430/pax",
+    "6D5N Deluxe (4 pax): PHP 28,430/pax"
+   ],
+   "priceText": "₱17,475",
+   "priceNote": "From, per person"
   },
   {
    "id": "yunnan-tour-package-from-cebu-cebu",
@@ -3770,9 +4315,9 @@
    "rank": 74,
    "name": "Yunnan Tour Package from Cebu",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "8 days 7 nights",
    "price": null,
-   "blurb": "",
+   "blurb": "An 8-day, 7-night group tour from Cebu through Jinjiang, Kunming, Dali and Lijiang in southwest China. Includes economy flights, 4-star hotels, private bus, an English-speaking guide and 8 meals.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/10/Blue-Moon-Valley-Jade-Dragon-Snow-Mountain-Lijiang.webp",
    "departs": "Out of Cebu",
    "gallery": [
@@ -3784,7 +4329,54 @@
     "https://triphappy.ph/wp-content/uploads/2026/10/Bai-Village-Countryside-Dali.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/Lijiang-Old-Town-Rooftops-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/Green-Lake-Park-Daguan-Park-Kunming-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Fly Cebu to Jinjiang, meet guide, hotel check-in",
+    "Day 2: Fly to Kunming, drive to Dali; Dali Ideal City and Dali Old Town",
+    "Day 3: Xizhou Ancient Town, Bai culture, Lijiang Ancient City",
+    "Day 4: Jade Dragon Snow Mountain cable car, Impression Lijiang show, Blue Moon Valley",
+    "Day 5: Chuxiong Yi Ancient Town, Kunming Old Street, Jinma-Biji Archways",
+    "Day 6: Naigu Stone Forest, Haigeng Dam, Park 1903",
+    "Day 7: Kaiyuan Temple, West Street, Bell Tower, transfer to Jinjiang",
+    "Day 8: Free time, fly Jinjiang to Cebu"
+   ],
+   "info": [
+    "Duration: 8 days 7 nights",
+    "Departs: Cebu",
+    "Airline: Xiamen Airlines, round-trip economy",
+    "Dates: 7 departures, Nov 24, 2026 to Mar 20, 2027"
+   ],
+   "know": [
+    "USD 200 per person deposit within 3 days of confirmation, non-refundable",
+    "Full balance due at least 45 days before departure",
+    "Itinerary, flights and hotels may change due to weather or crowds",
+    "No refunds for unused services once the trip starts",
+    "High altitude: move slowly, stay hydrated, pack warm layers"
+   ],
+   "inclusions": [
+    "Round-trip economy airfare and taxes (Xiamen Airlines)",
+    "23kg checked and 7kg carry-on baggage",
+    "7 nights twin-sharing in 4-star hotels",
+    "Private bus and English-speaking guide",
+    "Entrance fees listed in the itinerary",
+    "Breakfast and 8 meals"
+   ],
+   "exclusions": [
+    "Travel insurance",
+    "China group visa USD 40 and PH travel tax USD 30",
+    "Tips USD 48 and single supplement USD 160",
+    "Fuel surcharge and optional tours"
+   ],
+   "rates": [
+    "Adult: USD 999-1,199 per person",
+    "Child 2-10, no bed: USD 949-1,149 per person",
+    "Single supplement: USD 160",
+    "Tips: USD 48 per person",
+    "China group visa: USD 40",
+    "PH travel tax: USD 30"
+   ],
+   "priceText": "US$999",
+   "priceNote": "From, per person"
   },
   {
    "id": "hainan-tour-manila",
@@ -3795,7 +4387,7 @@
    "destination": "China",
    "duration": "6D5N",
    "price": null,
-   "blurb": "",
+   "blurb": "A 6-day, 5-night Hainan tour from Manila covering Haikou, Lingshui, Sanya and Danzhou. Includes flights, 5-star hotels, daily breakfast, a private bus, a guide and selected meals.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/09/Tropical-Beach-in-Hainan-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -3807,7 +4399,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/09/Traditional-Street-in-Hainan-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/09/Haikou-City-Skyline-at-Sunset-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/09/Hainan-Resort-and-Tropical-Landscape-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive in Haikou; Qilou Old Street and Dongpo Old Wharf",
+    "Day 2: Hainan Provincial Museum and Boundary Island (ferry included)",
+    "Day 3: Phoenix Ridge, Luhuitou Mountain and Dadonghai; optional Sanya Bay yacht night",
+    "Day 4: Binglang Valley Li and Miao area and Yalong Bay Rose Valley",
+    "Day 5: Riyue Bay and Danzhou Ocean Flower Island with parade and light show",
+    "Day 6: Danzhou Ancient Salt Fields and Yangpu Port, then fly to Manila"
+   ],
+   "info": [
+    "Duration: 6 days 5 nights",
+    "Departs: Manila, via Hong Kong to Haikou",
+    "Airline: Cathay Pacific, round-trip economy",
+    "Dates: Dec 3-8 2026, Dec 21-26 2026, Jan 21-26 2027, Mar 25-30 2027 (some sold out)"
+   ],
+   "know": [
+    "Attraction order may change for weather or traffic",
+    "No refunds for mid-trip cancellations",
+    "Hotels may be swapped for similar ones",
+    "Philippine passport holders get 30-day visa-free entry",
+    "Shop stops are included in the itinerary"
+   ],
+   "inclusions": [
+    "Round-trip economy airfare and taxes (Cathay Pacific)",
+    "23kg checked baggage",
+    "5 nights twin-sharing in 5-star hotels with breakfast",
+    "Private bus and English-speaking guide",
+    "Sightseeing entrance fees",
+    "8 meals"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "PH travel tax: USD 30",
+    "Tips: USD 60",
+    "Fuel surcharge: USD 95 (subject to change)"
+   ],
+   "rates": [
+    "From USD 549 per person",
+    "Surcharges on selected dates",
+    "Single supplement: USD 190",
+    "Optional yacht night, show and seafood buffet: USD 150"
+   ],
+   "priceText": "US$549",
+   "priceNote": "From, per person"
   },
   {
    "id": "tibet-tour-2027-manila",
