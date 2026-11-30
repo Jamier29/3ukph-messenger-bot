@@ -1901,9 +1901,9 @@
    "rank": 36,
    "name": "Kawasan Falls Canyoneering (Badian)",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private day trip in Badian where you trek jungles, cross rivers, climb rocks, and jump from cliffs up to 20 feet on the way to Kawasan Falls. Afterward you swim at Kawasan Falls and eat lunch, with an optional upgrade to Moalboal's sardine run and turtle point.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/badian-canyoneeering.webp",
@@ -1913,7 +1913,52 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/toa-heftiba-LBMvueaBKT8-unsplash-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/mj-tangonan-jCIIInzOm-Y-unsplash-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering2b_2.webp"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: hotel pickup",
+    "10:00 AM: estimated arrival in Badian",
+    "10:00 AM to 1:00 PM: canyoneering adventure",
+    "1:00 to 2:00 PM: lunch and rest",
+    "2:00 PM: depart Badian",
+    "5:00 to 6:00 PM: estimated return to Cebu City"
+   ],
+   "info": [
+    "Duration: about 10 hours",
+    "Pickup: hotels in Cebu City, Mandaue, and Mactan Island",
+    "Type: private tour, minimum group of 2",
+    "Guide: one local guide per person",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Physically demanding; guests should be fit",
+    "No alcohol the day before the tour",
+    "A participation waiver must be signed before the tour",
+    "Badian and Alegria canyoneering is closed every third Wednesday of the month",
+    "A 5% system charge applies and is non-refundable"
+   ],
+   "inclusions": [
+    "Private air-conditioned transport",
+    "One local guide per person",
+    "Canyoneering gear, helmet, and life vest",
+    "Motorbike ride to the starting point",
+    "All activity and entrance fees",
+    "Family-style lunch"
+   ],
+   "exclusions": [
+    "Tips or gratuities",
+    "Shoe rental: PHP 50",
+    "Optional zipline add-on: PHP 850 per person"
+   ],
+   "rates": [
+    "2 pax: PHP 5,850 per person",
+    "3 pax: PHP 4,950 per person",
+    "4 to 5 pax: PHP 4,400 per person",
+    "6 pax: PHP 3,990 per person",
+    "7 to 8 pax: PHP 3,800 per person",
+    "9+ pax: PHP 3,600 per person"
+   ],
+   "priceText": "₱3,600",
+   "priceNote": "From, per person"
   },
   {
    "id": "kawasan-falls-canyoneering-moalboal-pickup",
@@ -1922,9 +1967,9 @@
    "rank": 37,
    "name": "Kawasan Falls Canyoneering – Moalboal Pickup",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "6-7 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Guided canyoneering day trip from Moalboal to Badian, Cebu, with hotel pickup and drop-off. Hike, swim, climb, and slide through canyons with optional cliff jumps, then relax at Kawasan Falls and eat lunch.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering-activity.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering-activity.webp",
@@ -1934,7 +1979,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering6.44.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering13.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/canyoneering10.webp"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: Hotel pickup in Moalboal",
+    "8:30 AM: Registration, guide meeting, safety briefing, helmet and life vest",
+    "9:00 AM: Canyon trek with swims, rock climbs, water chutes, and optional jumps",
+    "12:00 PM: Kawasan Falls to swim and take photos",
+    "1:00 PM: Lunch at a nearby restaurant",
+    "2:00 PM: Depart Badian for Moalboal",
+    "2:30 PM: Drop-off at your hotel"
+   ],
+   "info": [
+    "Duration: 6-7 hours",
+    "Pickup: Moalboal hotels, with matching drop-off",
+    "Type: Private tour, minimum 2 guests"
+   ],
+   "know": [
+    "Closed every third Wednesday of the month in Badian and Alegria; choose another date",
+    "Zipline shortcut (PHP 850 per person) skips the 45-minute uphill walk to the first jump",
+    "Minimum age and fitness required; not suitable when pregnant or with serious medical conditions",
+    "Cancel 4+ days ahead for full refund; 0-3 days or no-shows get no refund",
+    "Wear water shoes and bring a dry bag"
+   ],
+   "inclusions": [
+    "Private round-trip hotel transfers from Moalboal",
+    "Air-conditioned vehicle with driver",
+    "Local guide per participant (1:1)",
+    "Family-style local lunch",
+    "Helmet, life vest, activity fee, and entrance fees",
+    "Free GoPro use, subject to availability"
+   ],
+   "exclusions": [
+    "Hiking shoe rental: PHP 50 per person",
+    "Optional zipline: PHP 850 per person"
+   ],
+   "rates": [
+    "Standard, 2 pax: PHP 4,390 per person",
+    "Standard, 3-4 pax: PHP 3,835 per person",
+    "Standard, 5-7 pax: PHP 3,680 per person",
+    "Standard, 8+ pax: PHP 3,325 per person",
+    "Zipline package, 2 pax: PHP 5,240 per person",
+    "Zipline package, 3-4 pax: PHP 4,685 per person"
+   ],
+   "priceText": "₱3,325",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-grand-waterfalls-private-tour",
@@ -1943,9 +2031,9 @@
    "rank": 38,
    "name": "Cebu Grand Waterfalls Private Tour",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "up to 14 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private full-day southern Cebu tour covering Dao Falls, Binalayan Hidden Falls, Kawasan Falls, and Mantayupan Falls. Stops may be adjusted for time, weather, accessibility, or conditions on the day.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-31-082.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/07/viber_image_2026-07-10_15-27-31-082.webp",
@@ -1956,7 +2044,49 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/dau_canyon4-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/DSC08971-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/DSC08978-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "5:30 AM: hotel pickup in Cebu City (30 min earlier from Mactan)",
+    "9:30 AM: Binalayan Falls, about 45 min",
+    "10:30 AM: Dao Falls, about 1.5 to 2 hours",
+    "12 NN: drive to Badian for lunch",
+    "1 PM: family-style lunch",
+    "2 PM: drive to Mantayupan Falls",
+    "3:30 PM: Mantayupan Falls, about 30 min",
+    "4 PM: depart for Cebu City; hotel arrival around 7:30 PM"
+   ],
+   "info": [
+    "Duration: up to 14 hours",
+    "Pickup and dropoff: hotels in Cebu City, Mandaue, and Mactan Island",
+    "Type: private tour, minimum group of 2",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Itinerary may change due to traffic, weather, closures, or conditions",
+    "Kawasan Falls last entry is 3:00 PM; Mantayupan closes at 5:00 PM",
+    "Dao Falls has the hardest jungle hike; Tumalog Falls can replace it",
+    "Kawasan canyoneering is not included",
+    "Extra vehicle time costs PHP 600 per hour"
+   ],
+   "inclusions": [
+    "Private air-conditioned vehicle",
+    "All entrance fees",
+    "Local guide at Dao, Binalayan, and Kawasan Falls",
+    "Family-style lunch in Badian"
+   ],
+   "exclusions": [
+    "Tips/gratuities (optional, appreciated)"
+   ],
+   "rates": [
+    "2 pax: PHP 6,305 per person",
+    "3 pax: PHP 4,770 per person",
+    "4 pax: PHP 4,145 per person",
+    "5 pax: PHP 3,865 per person",
+    "6 pax: PHP 3,610 per person",
+    "9+ pax: PHP 2,975 per person"
+   ],
+   "priceText": "₱2,975",
+   "priceNote": "From, per person"
   },
   {
    "id": "bohol-highlights-day-tour-from-cebu",
@@ -1967,7 +2097,7 @@
    "destination": "Cebu",
    "duration": "Day tour",
    "price": null,
-   "blurb": "",
+   "blurb": "Full-day Bohol tour from Cebu by fast ferry, covering the Chocolate Hills, tarsiers, a Loboc River cruise, and Baclayon Church. A DOT-accredited guide joins the group, and the day ends with a ferry back to Cebu City in the evening.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1.jpg",
@@ -1978,7 +2108,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/4-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/6-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-1.jpg"
-   ]
+   ],
+   "steps": [
+    "6:00 AM: Pickup at Mactan hotels",
+    "6:45 AM: Pickup at Cebu City hotels",
+    "8:20 AM: Ferry departs Cebu for Tagbilaran",
+    "10:20 AM: Arrive Tagbilaran, start countryside tour",
+    "4:30-5:00 PM: Drop off at Tagbilaran Port",
+    "5:40 PM: Ferry departs Tagbilaran for Cebu",
+    "7:40 PM: Arrive Cebu port, then drop off at hotel"
+   ],
+   "info": [
+    "Duration: 13-14 hours",
+    "Pickup and dropoff: Cebu City, Mandaue, and Mactan hotels",
+    "Group size: from 2 pax",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Cancellation 2 days or less before: 100% fee",
+    "5% system charge is non-refundable, even if the provider cancels",
+    "Chocolate Hills viewdeck has 200+ steps",
+    "Wear comfortable clothing and shoes; bring sun protection",
+    "Itinerary may change at the guide's discretion"
+   ],
+   "inclusions": [
+    "Roundtrip Cebu hotel-to-pier transfers",
+    "Roundtrip tourist-class ferry tickets",
+    "Private transfers within Bohol",
+    "DOT-accredited professional tour guide",
+    "Shared Loboc River cruise with lunch",
+    "Tour entrance fees"
+   ],
+   "exclusions": [
+    "Tips: suggested PHP 100-200 per person",
+    "Cebu port fee: PHP 25 per pax",
+    "Bohol port fee: PHP 30 per pax"
+   ],
+   "rates": [
+    "2 pax: PHP 9,895 per person",
+    "3 pax: PHP 9,375 per person",
+    "4-6 pax: PHP 8,320 per person",
+    "7-10 pax: PHP 7,630 per person"
+   ],
+   "priceText": "₱7,630",
+   "priceNote": "From, per person"
   },
   {
    "id": "aloguinsan-nature-escape-bojo-river-beach-waterfalls",
@@ -1987,9 +2160,9 @@
    "rank": 40,
    "name": "Aloguinsan Nature Escape: Bojo River, Beach & Waterfalls",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "10-12 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "A full-day trip from Cebu combining a paddle-boat cruise on Bojo River, a community-prepared lunch, Hermit's Cove beach, Mantayupan Falls, and the Naga Boardwalk. Local folk songs and a handicraft demo are included, and the day ends with sunset views in Naga.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/13-bojo-river-meets-the-sea.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/13-bojo-river-meets-the-sea.jpg",
@@ -2000,7 +2173,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-bojo-river-entrance.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-bojo-river-mangrove.png",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-snacks-and-food.jpg"
-   ]
+   ],
+   "steps": [
+    "7:00 AM: Hotel pickup",
+    "9:15 AM: Aloguinsan snacks, Bojo River paddle-boat cruise and lunch",
+    "Hermit's Cove visit (order may swap with the cruise depending on tide)",
+    "12:30 PM: Depart for Mantayupan Falls",
+    "1:10 PM: Mantayupan Falls; optional Milk Station stop",
+    "2:15 PM: Depart for Naga",
+    "3:30 PM: Naga Boardwalk and Pasilong sa Naga",
+    "5:00 PM: Depart for Cebu City, hotel arrival around 6:00 to 6:30 PM"
+   ],
+   "info": [
+    "Duration: 10-12 hours",
+    "Pickup: Hotels in Cebu City, Mandaue, and Mactan Island",
+    "Type: Group tour for 2 to 10 guests",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Cancelling 2 days or less before the tour incurs a 100% fee",
+    "A 5% system charge applies and is non-refundable",
+    "Tips are not mandatory but appreciated",
+    "Child rates: ages 0-2 free, ages 3-6 half price, ages 7+ adult rate"
+   ],
+   "inclusions": [
+    "Air-conditioned transport with driver",
+    "Welcome drinks and snacks",
+    "Bojo River paddle-boat cruise",
+    "Lunch with folk song serenade",
+    "Entrance fees for Bojo River, Hermit's Cove, Baluarte Park, and Mantayupan Falls",
+    "Community guide at Bojo River"
+   ],
+   "exclusions": [
+    "Tips and gratuities",
+    "Glass-bottom boat ride (extra charge)"
+   ],
+   "rates": [
+    "2 pax: PHP 6,920 per person",
+    "3 pax: PHP 4,750 per person",
+    "4 pax: PHP 3,750 per person",
+    "5 pax: PHP 3,300 per person",
+    "6+ pax: PHP 2,790 per person"
+   ],
+   "priceText": "₱2,790",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-city-tour-heritage-tops-busay",
@@ -2011,7 +2227,7 @@
    "destination": "Cebu",
    "duration": "Whole day",
    "price": null,
-   "blurb": "",
+   "blurb": "Combines Cebu's historic old city with the scenic Busay highlands in one whole-day outing. Includes a DOT-accredited guide, private air-conditioned transport, entrance fees, and a meal with a view.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/06/FINAL-feature-image.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/06/FINAL-feature-image.webp",
@@ -2022,7 +2238,54 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/13-temple-of-leah3_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/17-yap-sandiego.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/26-national-museum-cebu.jpg"
-   ]
+   ],
+   "steps": [
+    "1:00 PM: Hotel pickup",
+    "1:20 PM: Fort San Pedro, then Magellan's Cross",
+    "2:15 PM: Basilica del Santo Niño",
+    "3:00 PM: Museo Sugbo",
+    "4:10 PM: Heritage of Cebu Monument",
+    "4:40 PM: Yap-Sandiego Ancestral House",
+    "5:20 PM: Dinner at Tops, then Temple of Leah (optional)",
+    "7:30 PM: TOPS Cebu, then hotel drop-off at 9:00 PM"
+   ],
+   "info": [
+    "Duration: about 8 hours",
+    "Pickup: Cebu City or Mactan hotels",
+    "Type: private guided tour",
+    "Group: minimum 2 people",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Two schedules: 8AM-4PM or 1PM-9PM; the night view needs the 1PM option",
+    "Temple of Leah and Sirao Flower Farm are optional; guests pay those entrance fees",
+    "Cancelling 2 days or less before the tour incurs a 100% fee",
+    "A 5% system charge is non-refundable",
+    "Stops may change based on traffic and opening hours"
+   ],
+   "inclusions": [
+    "Professional DOT-accredited tour guide",
+    "Private air-conditioned transportation",
+    "Lunch or dinner with a scenic view",
+    "Entrance fees to heritage sites like Fort San Pedro and Santo Niño Church",
+    "TOPS Lookout entrance fee",
+    "Visits to Magellan's Cross and Yap-Sandiego House"
+   ],
+   "exclusions": [
+    "Tips and gratuities (optional)",
+    "Temple of Leah entrance fee",
+    "Sirao Flower Farm entrance fee"
+   ],
+   "rates": [
+    "2 pax: PHP 6,615 per person",
+    "3 pax: PHP 4,950 per person",
+    "4 pax: PHP 4,425 per person",
+    "6 pax: PHP 3,620 per person",
+    "8 pax: PHP 3,220 per person",
+    "10 pax: PHP 2,915 per person"
+   ],
+   "priceText": "₱2,915",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-city-full-day-tour-heritage-shopping-spa-option",
@@ -2033,7 +2296,7 @@
    "destination": "Cebu",
    "duration": "Full day",
    "price": null,
-   "blurb": "",
+   "blurb": "A full-day Cebu City tour covering heritage landmarks such as Fort San Pedro, Magellan's Cross, and Basilica del Santo Niño, plus a mall shopping stop. Add an optional spa or Filipino hilot massage, and choose a guided tour or a cheaper non-guided private transfer.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg",
@@ -2044,7 +2307,55 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-meal_hd1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-meal_hd2.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-fort-san-pedro2.jpg"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: hotel pickup in Cebu City or Mactan",
+    "8:30 AM: Fort San Pedro",
+    "9:15 AM: Magellan's Cross and Basilica del Santo Niño",
+    "10:15 AM: Yap-Sandiego Ancestral House, then Heritage of Cebu Monument",
+    "11:45 AM: Museo Sugbo",
+    "12:45 PM: lunch break",
+    "2:00 PM: Casa Gorordo Museum, then Cebu Taoist Temple",
+    "4:00 PM: Ayala Mall shopping, then drop-off"
+   ],
+   "info": [
+    "Duration: 8 hours",
+    "Pickup and dropoff: Cebu City or Mactan hotels",
+    "Type: private guided or non-guided (DIY) tour",
+    "Group size: at least 2 people",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Itinerary may shift based on traffic, opening hours, and guide discretion",
+    "Extra vehicle time is billed hourly in cash, subject to availability",
+    "Spa or massage is an optional add-on",
+    "A 5% system charge is non-refundable; cancelling 2 days or less before incurs a 100% fee",
+    "Rates may change without notice"
+   ],
+   "inclusions": [
+    "DOT-accredited tour guide (guided option)",
+    "Air-conditioned private transportation with driver",
+    "Heritage site entrance fees (guided option)",
+    "Local Cebuano lunch (guided option)",
+    "Mall shopping stop",
+    "Hotel pickup and drop-off within Cebu City, Mandaue, and Mactan"
+   ],
+   "exclusions": [
+    "Tips or gratuities",
+    "Optional massages, PHP 2,800 to 3,500 per person",
+    "Lunch and entrance fees on non-guided tours",
+    "Vehicle use beyond 8 hours"
+   ],
+   "rates": [
+    "Guided, 2 pax: PHP 5,500 per person",
+    "Guided, 5 pax: PHP 3,215 per person",
+    "Guided, 10 pax: PHP 2,315 per person",
+    "Non-guided (DIY), 2 pax: PHP 2,195 per person",
+    "Non-guided (DIY), 5 pax: PHP 1,120 per person",
+    "Non-guided (DIY), 10 pax: PHP 560 per person"
+   ],
+   "priceText": "₱560",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-city-tour-heritage-highlights",
@@ -2055,7 +2366,7 @@
    "destination": "Cebu",
    "duration": "Half day",
    "price": null,
-   "blurb": "",
+   "blurb": "A half-day heritage tour exploring Cebu City's colonial history and landmarks like Fort San Pedro and Magellan's Cross. Choose a guided version with a DOT-accredited guide, meal and entrance fees, or a budget DIY version with transport and driver.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/2-sto-nino-church.jpg",
@@ -2066,7 +2377,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-fort-san-pedro3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-fort-san-pedro4.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-fort-san-pedro5.jpg"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: Hotel pickup in Cebu City or Mactan",
+    "8:30 AM: Fort San Pedro",
+    "9:15 AM: Magellan's Cross and Basilica del Santo Niño",
+    "10:30 AM: Museo Sugbo (weekdays only)",
+    "11:30 AM: Heritage of Cebu Monument and Parian Area",
+    "12:15 PM: Lunch or snack stop",
+    "1:00 PM: Return to hotel; tour ends around 1:30 PM"
+   ],
+   "info": [
+    "Duration: up to 6 hours",
+    "Pickup: Hotels in Cebu City, Mandaue, or Mactan",
+    "Type: Half-day heritage city tour, guided or DIY",
+    "Group: Minimum of 2 people",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Cancellations 2 days or less before the tour incur a 100% fee",
+    "5% system charge is non-refundable",
+    "Extra hours cost PHP 400 per hour, paid in cash to the driver",
+    "Morning (8AM–2PM) or afternoon (2PM–7PM) slots",
+    "Stops may change at the guide's discretion or due to traffic"
+   ],
+   "inclusions": [
+    "DOT-accredited guide (guided option)",
+    "Hotel pickup and drop-off",
+    "Air-conditioned transport",
+    "Entrance fees (guided option)",
+    "Family-style Cebuano meal (guided option)"
+   ],
+   "exclusions": [
+    "Tips or gratuities",
+    "Entrance fees and meals for the DIY option"
+   ],
+   "rates": [
+    "Guided, 2 pax: PHP 4,425 per person",
+    "Guided, 6 pax: PHP 2,555 per person",
+    "Guided, 10 pax: PHP 2,115 per person",
+    "DIY, 2 pax: PHP 1,855 per person",
+    "DIY, 6 pax: PHP 805 per person",
+    "DIY, 10 pax: PHP 485 per person"
+   ],
+   "priceText": "₱805",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-highlands-tour-with-adlawon-farm-lakeview-le-jardin",
@@ -2075,9 +2430,9 @@
    "rank": 44,
    "name": "Cebu Highlands Tour with Adlawon Farm & Lakeview Le Jardin",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private highlands tour through the Busay and Transcentral areas, with flexible stops at Adlawon Farm, Lakeview Le Jardin, and TOPS Lookout. The usual route starts at Adlawon Farm and returns toward Busay for city views, with an optional mountain-view dinner.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-lakeview-le-jardin1-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-lakeview-le-jardin1-1.jpg",
@@ -2088,7 +2443,54 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/13-_20240219_170139.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/16_DSC06390-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/17-adlawon-farm1a.jpg"
-   ]
+   ],
+   "steps": [
+    "3PM hotel pickup (2PM for Mactan hotels)",
+    "4PM Adlawon Farm tour and snacks",
+    "5:00-5:40PM drive to Top of Cebu Restaurant",
+    "Visit TOPS Lookout",
+    "Dinner (optional add-on)",
+    "Optional La Vie in the Sky dessert stop",
+    "8PM depart",
+    "9PM back at hotel"
+   ],
+   "info": [
+    "Duration: about 6 hours",
+    "Pickup: about 3PM (2PM for Mactan hotels)",
+    "Type: private tour for groups of at least 2",
+    "Coverage: Cebu City, Mandaue, and Mactan",
+    "Languages: English, Filipino, Cebuano"
+   ],
+   "know": [
+    "Plan on about 2-3 highland stops, depending on time at each",
+    "Agree on the route with the driver at the start",
+    "Extra time after 9PM costs PHP 400/hour, paid to the driver",
+    "Dinner is an add-on, subject to availability",
+    "Cancelling 2 days or less before incurs a 100% fee plus a non-refundable 5% system charge"
+   ],
+   "inclusions": [
+    "Fuel surcharge",
+    "Roundtrip air-conditioned transfers in Cebu City, Mandaue, and Mactan",
+    "Driver and fuel",
+    "Driver's meal allowance",
+    "TOPS Lookout entrance fee"
+   ],
+   "exclusions": [
+    "Tips or gratuities",
+    "Meals unless the dinner add-on is booked",
+    "Entrance fees to other highland stops",
+    "Parking fees"
+   ],
+   "rates": [
+    "2 pax: PHP 2,290 per person",
+    "3 pax: PHP 1,650 per person",
+    "4 pax: PHP 1,350 per person",
+    "5 pax: PHP 1,250 per person",
+    "6 pax: PHP 1,070 per person",
+    "7+ pax: PHP 960 per person"
+   ],
+   "priceText": "₱960",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-panoramic-highlands-tour-with-tops-lookout",
@@ -2097,9 +2499,9 @@
    "rank": 45,
    "name": "Cebu Panoramic Highlands Tour (with TOPS Lookout)",
    "destination": "Cebu",
-   "duration": "Ask for details",
+   "duration": "about 6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private afternoon-to-evening Cebu tour with 180-degree city and coast views from the renovated TOPS Lookout. The route is flexible: choose 2-3 Busay stops with your driver, plus an optional dinner with city views.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/10/378745_0.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/10/378745_0.webp",
@@ -2110,7 +2512,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/8-temple-of-leah1a.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/9-temple-of-leah1c-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/12_20240219_183254.jpg"
-   ]
+   ],
+   "steps": [
+    "3-4PM hotel pickup",
+    "Drive to Busay, about 20-30 minutes",
+    "Free time at chosen stops such as Temple of Leah, TOPS, Top of Cebu, or La Vie in the Sky",
+    "8PM depart Busay",
+    "9PM return to hotel"
+   ],
+   "info": [
+    "Duration: about 6 hours",
+    "Pickup: hotel, usually 3-4PM",
+    "Type: private tour with your own vehicle and driver",
+    "Coverage: Cebu City, Mandaue, Mactan",
+    "Stops: 2-3 Busay destinations"
+   ],
+   "know": [
+    "Route is agreed with the driver at the start",
+    "Extra hour past 9PM costs PHP 600/hour, paid to driver",
+    "Dinner add-on is PHP 1,050/pax at Top of Cebu and includes TOPS entrance",
+    "Cancelling 2 days or less before: 100% fee, plus 5% non-refundable system charge",
+    "Children 0-2 free; age 3 and up pay adult rate"
+   ],
+   "inclusions": [
+    "Roundtrip air-conditioned transfers in Cebu City, Mandaue, Mactan",
+    "Driver and fuel",
+    "TOPS entrance fee",
+    "Driver's meal allowance"
+   ],
+   "exclusions": [
+    "Tips or gratuity",
+    "Meals, unless dinner add-on is booked",
+    "Other entrance fees",
+    "Parking fees"
+   ],
+   "rates": [
+    "2 pax: PHP 1,650/pax",
+    "3 pax: PHP 1,220/pax",
+    "4 pax: PHP 1,050/pax",
+    "5 pax: PHP 1,050/pax",
+    "6 pax: PHP 950/pax",
+    "8 pax: PHP 850/pax"
+   ],
+   "priceText": "₱850",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-multi-day-tour-packages-3d2n-4d3n-more",
@@ -2121,7 +2566,7 @@
    "destination": "Cebu",
    "duration": "Multi-day",
    "price": null,
-   "blurb": "",
+   "blurb": "Free and easy Cebu packages with pre-booked hotels, tours, and private transport. Options range from 2D1N and 3D2N to 4D3N, Cebu-Bohol 5D4N combos, and custom group trips.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-bluewater_beach2.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-bluewater_beach2.jpg",
@@ -2132,7 +2577,44 @@
     "https://triphappy.ph/wp-content/uploads/2026/08/caohagan1-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/bluewave-sunset1.webp",
     "https://triphappy.ph/wp-content/uploads/2025/01/1-fort-san-pedro1-1.jpg"
-   ]
+   ],
+   "steps": [
+    "3D2N: airport pickup on Day 1, optional tour on Day 2, airport drop-off on Day 3",
+    "4D3N: airport pickup on Day 1, optional tours on Days 2-3, airport drop-off on Day 4",
+    "5D4N Cebu-Bohol: Cebu arrival, fast ferry to Bohol on Day 2, Bohol tour on Day 3, back to Cebu on Day 4, departure on Day 5",
+    "2D1N Cebu South or North escapades with coastal sightseeing and adventure activities"
+   ],
+   "info": [
+    "Duration: 2D1N to 5D4N, plus custom lengths",
+    "Pickup: airport and seaport transfers",
+    "Type: free and easy, private vehicle",
+    "Hotels: city hotels or Mactan resorts"
+   ],
+   "know": [
+    "Rates are per person and vary by group size",
+    "Day tours are chosen from TripHappy's Cebu tours",
+    "Bohol combo includes ferry tickets and seaport transfers",
+    "Resort and luxury tiers cost more than city hotels"
+   ],
+   "inclusions": [
+    "Round-trip airport transfers by private vehicle",
+    "2 or 3 nights hotel in 3D2N and 4D3N packages",
+    "Travel insurance",
+    "Round-trip Cebu-Bohol-Cebu ferry tickets (5D4N)",
+    "Seaport transfers in Cebu and Bohol (5D4N)",
+    "Hotels in both Cebu and Bohol (5D4N)"
+   ],
+   "exclusions": [],
+   "rates": [
+    "3D2N Budget City Hotel: PHP 3,110/pax (2 pax) to 2,185/pax (4 pax)",
+    "3D2N Deluxe City Hotel: PHP 5,110/pax (2 pax) to 4,160/pax (3 pax)",
+    "4D3N Budget City Hotel: PHP 3,910/pax (2 pax) to 2,835/pax (4 pax)",
+    "4D3N Deluxe City Hotel: PHP 6,910/pax (2 pax) to 5,695/pax (3 pax)",
+    "5D4N Cebu-Bohol Deluxe City Hotel: PHP 16,796/pax (2 pax) to 13,665/pax (3 pax)",
+    "5D4N Luxury Mactan Resort: PHP 32,375/pax (2 pax) to 26,645/pax (3 pax)"
+   ],
+   "priceText": "₱3,110",
+   "priceNote": "From, per person"
   },
   {
    "id": "puerto-princesa-city-tour",
@@ -2141,9 +2623,9 @@
    "rank": 47,
    "name": "Puerto Princesa City Tour",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "4 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Half-day Puerto Princesa city tour, available as a shared seat-in-coach or private group tour, in the morning or afternoon. Visits top sites such as the crocodile farm, Baker's Hill, the cathedral, and the baywalk.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_baywalk4-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/2_baywalk4-1.jpg",
@@ -2154,7 +2636,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_baywalk_father-son-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_croc-farm_holding-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_croc-farm2.jpg"
-   ]
+   ],
+   "steps": [
+    "Hotel pickup at about 1:00 PM",
+    "Crocodile Farm at about 1:30 PM",
+    "Mitra's Ranch at about 2:10 PM",
+    "Baker's Hill at about 2:40 PM",
+    "Immaculate Conception Cathedral at about 3:20 PM",
+    "Plaza Cuartel at about 3:40 PM",
+    "Baywalk at about 4:00 PM, then souvenir shop",
+    "Hotel drop-off at about 5:00 PM"
+   ],
+   "info": [
+    "Duration: 4 hours",
+    "Pickup: hotels within Puerto Princesa City proper",
+    "Type: shared (seat-in-coach) or private",
+    "Schedule: morning 8 AM to 12 NN or afternoon 1 PM to 5 PM",
+    "Group size: at least 2 people"
+   ],
+   "know": [
+    "Sites may change at the tour guide's discretion",
+    "Rates may change without prior notice",
+    "A 5% system charge is non-refundable",
+    "Keep the PHP 150/pax environmental fee receipt; it covers all your tours during your stay"
+   ],
+   "inclusions": [
+    "DOT-accredited tour guide",
+    "Air-conditioned transfers",
+    "Hotel pickup within city proper",
+    "Entrance fees",
+    "Light snacks"
+   ],
+   "exclusions": [
+    "Environmental fee of PHP 150/pax"
+   ],
+   "rates": [
+    "Shared tour: PHP 850/pax",
+    "Private, 2 pax: PHP 3,240/pax",
+    "Private, 3 pax: PHP 2,180/pax",
+    "Private, 4 pax: PHP 1,650/pax",
+    "Private, 5 pax: PHP 1,300/pax",
+    "Private, 6 pax: PHP 1,120/pax"
+   ],
+   "priceText": "₱850",
+   "priceNote": "From, per person"
   },
   {
    "id": "underground-river-tour",
@@ -2163,9 +2688,9 @@
    "rank": 48,
    "name": "Underground River Tour",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Explore the Puerto Princesa Underground River, a UNESCO World Heritage Site and one of the New 7 Wonders of Nature. A paddle boat takes you through limestone caves with striking rock formations and a rich ecosystem.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_underground-river-tour-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_underground-river-tour-1.jpg",
@@ -2175,7 +2700,50 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/5_UR_inside.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_UR_inside.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/9_UR_monitor-lizard.jpg"
-   ]
+   ],
+   "steps": [
+    "7:30-8:00am: hotel pickup",
+    "Drive to Sabang Wharf, about 1.5 hours",
+    "10:00am: underground river boat tour",
+    "12:00pm: buffet lunch",
+    "2:00pm: travel back",
+    "3:30pm: hotel drop-off"
+   ],
+   "info": [
+    "Duration: 10 hours",
+    "Pickup: hotel, 7:30-8:00am",
+    "Type: shared or private",
+    "Group size: at least 2",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Permits are limited daily, so book early",
+    "In peak summer season, book more than a month ahead",
+    "A 5% system charge is non-refundable",
+    "Rates may change without notice due to city charges",
+    "A boatman with searchlight and an audio guide lead the cave ride"
+   ],
+   "inclusions": [
+    "Tour permit",
+    "DOT-accredited tour guide",
+    "Roundtrip hotel transfers within Puerto Princesa City",
+    "Entrance and boat fees",
+    "Buffet lunch",
+    "Audio device"
+   ],
+   "exclusions": [
+    "Environmental fee of PHP 150/pax, covering all tours during your stay"
+   ],
+   "rates": [
+    "Shared: PHP 2,500/pax",
+    "Private, 2 persons: PHP 9,065/person",
+    "Private, 3 persons: PHP 6,240/person",
+    "Private, 4 persons: PHP 4,830/person",
+    "Private, 6 persons: PHP 3,415/person",
+    "Private, 10 persons: PHP 2,360/person"
+   ],
+   "priceText": "₱2,360",
+   "priceNote": "From, per person"
   },
   {
    "id": "honda-bay-island-hopping",
@@ -2184,9 +2752,9 @@
    "rank": 49,
    "name": "Honda Bay Island Hopping",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "9 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Island-hopping trip around Honda Bay near Puerto Princesa, with clear waters, beaches, and marine life. Visits Cowrie, Luli, and Starfish Islands, with stops subject to the guide's discretion.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/3_luli-island_aerial1-copy.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/3_luli-island_aerial1-copy.jpg",
@@ -2197,7 +2765,51 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/9_luli-island2.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_luli-island.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/10_starfish-island_aerial2-copy.jpg"
-   ]
+   ],
+   "steps": [
+    "Hotel pickup around 6:30–7:00 AM",
+    "Meet the tour guide",
+    "Register at Honda Bay Wharf around 8:00 AM",
+    "Cowrie Island",
+    "Luli Island",
+    "Starfish Island",
+    "Return to hotel around 3:00 PM"
+   ],
+   "info": [
+    "Duration: 9 hours",
+    "Pickup: hotel, 6:30–7:00 AM",
+    "Type: shared or private tour",
+    "Group size: at least 2",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Rates may change without notice",
+    "5% system charge is non-refundable",
+    "Island stops may change at the guide's discretion",
+    "Snorkel masks can be rented",
+    "Keep the environmental fee receipt; it covers all your Puerto Princesa tours"
+   ],
+   "inclusions": [
+    "Air-conditioned transfers",
+    "DOT-accredited tour guide",
+    "Tourist boat with life vests",
+    "Picnic lunch",
+    "Boat fees",
+    "Terminal and entrance fees"
+   ],
+   "exclusions": [
+    "Environmental fee of PHP 150/pax"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,950/pax",
+    "Private, 2 pax: PHP 7,065/pax",
+    "Private, 3 pax: PHP 4,710/pax",
+    "Private, 4 pax: PHP 3,535/pax",
+    "Private, 5 pax: PHP 2,945/pax",
+    "Private, 10 pax: PHP 1,770/pax"
+   ],
+   "priceText": "₱1,770",
+   "priceNote": "From, per person"
   },
   {
    "id": "puerto-princesa-firefly-watching",
@@ -2206,9 +2818,9 @@
    "rank": 50,
    "name": "Puerto Princesa Firefly Watching",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "about 4 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Cruise quiet mangrove-lined rivers to watch thousands of fireflies light up the night. The evening outing runs about four hours and includes dinner.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-firefly-tour_0.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-firefly-tour_0.jpg",
@@ -2216,7 +2828,45 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/3-firefly_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/4-firefly-tour_river_0.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/5-firefly2_0.jpg"
-   ]
+   ],
+   "steps": [
+    "6 PM: hotel pickup",
+    "Meet the tour guide",
+    "Firefly watching with dinner",
+    "9 PM: return to hotel"
+   ],
+   "info": [
+    "Duration: about 4 hours",
+    "Pickup: hotel, from 6 PM",
+    "Type: shared or private",
+    "Group size: minimum 1",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Itinerary times are approximate",
+    "A 5% system charge is non-refundable",
+    "Rates may change without notice",
+    "The environmental fee covers all tours during your stay; keep the receipt"
+   ],
+   "inclusions": [
+    "Air-conditioned transfers",
+    "Tourist boat with life vest",
+    "Dinner",
+    "Entrance fees"
+   ],
+   "exclusions": [
+    "Environmental fee PHP 150/pax"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,750/pax",
+    "Private, 2 persons: PHP 5,650/person",
+    "Private, 3 persons: PHP 4,240/person",
+    "Private, 4 persons: PHP 3,535/person",
+    "Private, 5 persons: PHP 3,180/person",
+    "Private, 6 persons: PHP 3,060/person"
+   ],
+   "priceText": "₱1,750",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-ultimate-island-tour-plus",
@@ -2225,9 +2875,9 @@
    "rank": 51,
    "name": "Coron Ultimate Island Tour Plus",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "9 hours (about 8:00 AM to 5:00 PM)",
    "price": null,
-   "blurb": "",
+   "blurb": "Covers Coron Island's highlights: Kayangan Lake, Twin Lagoons, Green Lagoon, a CYC Beach lunch, and snorkeling at Balinsasayaw Reef, Skeleton Wreck, and Siete Picados. Kayangan Lake is often called the cleanest lake in the Philippines.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/9_kayangan-lake_famous-view-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/9_kayangan-lake_famous-view-1.jpg",
@@ -2238,7 +2888,53 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/5_TWIN-LAGOONS-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/6_kayangan-lake.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_kayangan-lake.jpg"
-   ]
+   ],
+   "steps": [
+    "8:00 AM: hotel pickup, town proper only",
+    "9:00 AM: boat leaves the wharf",
+    "Kayangan Lake and Twin Lagoons",
+    "Balinsasayaw reef and Skeleton Wreck snorkeling",
+    "Beach 91 and Malwawey reef",
+    "Picnic lunch at CYC Beach",
+    "5:00 PM: drop-off at your hotel"
+   ],
+   "info": [
+    "Duration: 9 hours (about 8:00 AM to 5:00 PM)",
+    "Pickup: hotels within town proper only",
+    "Type: shared or private tour",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Destinations may change based on the guide's discretion or weather",
+    "A 5% system charge is non-refundable",
+    "Barracuda Lake and Siete Picados add PHP 300 per person",
+    "Infants 0-2 ride free; age 3 and up pay the adult rate",
+    "Rates may change without notice"
+   ],
+   "inclusions": [
+    "Hotel transfers within town proper to the wharf and back",
+    "Boat transfer",
+    "Life vest",
+    "All entrance fees and permits",
+    "Tour guide",
+    "Picnic lunch with fruit and one round of drinks"
+   ],
+   "exclusions": [
+    "Mask and snorkeling gear",
+    "Aqua shoes",
+    "Kayak rental",
+    "Mosquito repellent"
+   ],
+   "rates": [
+    "Shared tour: PHP 2,100/person (subject to availability)",
+    "Private, 2-3 persons: PHP 4,400/person",
+    "Private, 4-5 persons: PHP 3,100/person",
+    "Private, 6-8 persons: PHP 2,650/person",
+    "Private, 9-10 persons: PHP 2,120/person",
+    "Barracuda Lake and Siete Picados add-on: PHP 300/pax"
+   ],
+   "priceText": "₱2,100",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-islands-escapade",
@@ -2247,9 +2943,9 @@
    "rank": 52,
    "name": "Coron Islands Escapade",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Covers Coron's top beaches: Malcapuya Island for swimming and snorkeling, Bulog Dos for white sand and coral gardens, and Ditaytayan Island with its sandbar. A calm beach day with clear water, marine life, and island views.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/02/1_CORON-BEST-BEACHES.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/02/1_CORON-BEST-BEACHES.jpg",
@@ -2260,7 +2956,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/02/6_BULOG-DOS.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/7_BULOG-DOS.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/02/8_BULOG-DOS.jpg"
-   ]
+   ],
+   "steps": [
+    "7:30 AM: hotel pickup, town proper only",
+    "9:30 AM: boat leaves the wharf",
+    "Malcapuya Island",
+    "Bulog Dos",
+    "Ditaytayan Island sandbar",
+    "5:00 PM: drop-off at hotel"
+   ],
+   "info": [
+    "Duration: 10 hours",
+    "Pickup: hotels within Coron town proper",
+    "Type: shared (subject to availability) or private",
+    "Group size: at least 1",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "Rates subject to change",
+    "Children 0-2 free; age 3 and up pay adult rate",
+    "Busuanga environmental fee of PHP 200 is paid at the airport",
+    "Mask, snorkel, and aqua shoes are not included"
+   ],
+   "inclusions": [
+    "Licensed tour guide",
+    "Tourist boat with life vest",
+    "Picnic lunch, bottled water, and snacks",
+    "Air-conditioned van for hotel transfers within Coron town",
+    "All permits and entrance fees",
+    "Beach cottages"
+   ],
+   "exclusions": [
+    "Mask, snorkel, and aqua shoes",
+    "Kayak rental",
+    "Beach towel",
+    "Insect repellent"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,800/person",
+    "Private 2-3 persons: PHP 5,245/person",
+    "Private 4-5 persons: PHP 3,320/person",
+    "Private 6-8 persons: PHP 2,730/person",
+    "Private 9-10 persons: PHP 2,090/person"
+   ],
+   "priceText": "₱1,800",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-reefs-and-wreck-tour",
@@ -2269,9 +3010,9 @@
    "rank": 53,
    "name": "Coron Reefs and Wreck Tour",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "about 9 hours (8:30 AM to 5:00 PM)",
    "price": null,
-   "blurb": "",
+   "blurb": "Relaxed day trip combining a historic shipwreck, Coron's coral gardens, and Pass Island. Pass Island has powdery white sand, colorful corals, and live giant clams.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_wreck1-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_wreck1-1.jpg",
@@ -2282,7 +3023,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/7_wreck3.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_wreck4.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/9_fish.jpg"
-   ]
+   ],
+   "steps": [
+    "8:30 AM: hotel pickup, town proper only",
+    "9:30 AM: boat leaves the wharf",
+    "Historic wreck snorkeling",
+    "Coron coral gardens",
+    "Pass Island: white sand, corals, and giant clams",
+    "5:00 PM: drop-off at your hotel"
+   ],
+   "info": [
+    "Duration: about 9 hours (8:30 AM to 5:00 PM)",
+    "Pickup: hotels in town proper",
+    "Type: shared or private",
+    "Group size: at least 2 people",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "Rates subject to change without notice",
+    "Destinations may change at the guide's discretion or due to weather",
+    "Shared tours depend on availability",
+    "Infants 0-2 free; age 3 and up pays adult rate"
+   ],
+   "inclusions": [
+    "Hotel transfers within town proper to wharf and back",
+    "Boat transfer",
+    "Life vest",
+    "All entrance fees and permits",
+    "Tour guide",
+    "Picnic lunch with fruit and one round of drinks"
+   ],
+   "exclusions": [
+    "Mask and snorkeling gear",
+    "Aqua shoes",
+    "Kayak rental",
+    "Mosquito repellent"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,900/person (subject to availability)",
+    "Private, 2-3 persons: PHP 5,250/person",
+    "Private, 4-5 persons: PHP 3,190/person",
+    "Private, 6-8 persons: PHP 2,650/person",
+    "Private, 9-12 persons: PHP 1,875/person"
+   ],
+   "priceText": "₱1,875",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-town-tour",
@@ -2291,9 +3077,9 @@
    "rank": 54,
    "name": "Coron Town Tour",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "about 4 hours (3:30-7:30 PM)",
    "price": null,
-   "blurb": "",
+   "blurb": "Explore Coron town landmarks such as the Town Plaza and Baywalk, plus a sunset hike up Mount Tapyas for views over Coron Bay. Ends with a relaxing soak at Maquinit Hot Springs.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/2_VIEW-FROM-MOUNT-TAPYAS-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/2_VIEW-FROM-MOUNT-TAPYAS-1.jpg",
@@ -2304,7 +3090,46 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/5_CASHEW-FACTORY-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/6_san-agustin-church.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_lualhati-park-baywalk-1.jpg"
-   ]
+   ],
+   "steps": [
+    "3:30 PM: hotel pickup (town proper only)",
+    "4:00 PM: tour starts",
+    "Town Plaza, Baywalk and local stops",
+    "Sunset hike up Mount Tapyas",
+    "Maquinit Hot Springs",
+    "7:30 PM: drop-off at hotel"
+   ],
+   "info": [
+    "Duration: about 4 hours (3:30-7:30 PM)",
+    "Pickup: hotels within town proper only",
+    "Type: shared or private tour",
+    "Group size: at least 2",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Rates may change without notice",
+    "Destinations may change at the guide's discretion or due to weather",
+    "A 5% system charge is non-refundable",
+    "Infants 0-2 ride free; age 3 and up pay the adult rate",
+    "Times are approximate"
+   ],
+   "inclusions": [
+    "Hotel transfers within town proper",
+    "All entrance fees",
+    "Tour guide",
+    "Drinks and snacks",
+    "Cottage fee"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Shared tour: PHP 850/person (subject to availability)",
+    "Private, 2-3 persons: PHP 2,100/person",
+    "Private, 4-5 persons: PHP 1,560/person",
+    "Private, 6-8 persons: PHP 1,180/person",
+    "Private, 9-10 persons: PHP 950/person"
+   ],
+   "priceText": "₱850",
+   "priceNote": "From, per person"
   },
   {
    "id": "coron-firefly-watching",
@@ -2313,9 +3138,9 @@
    "rank": 55,
    "name": "Coron Firefly Watching",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "4 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Late-afternoon to evening eco-tour at Kingfisher Park, a biodiversity haven in Coron. Kayak through mangroves to see fireflies, glowing plankton, and the stars.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_coron-firefly-tour_0-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_coron-firefly-tour_0-1.jpg",
@@ -2324,7 +3149,45 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/4_BOARDWALK_0-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/5_FIREFLY-WATCHING-KAYAKS_0-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/6_KINGFISHER-PARK_0-1.jpg"
-   ]
+   ],
+   "steps": [
+    "5PM: pickup in Coron Town",
+    "5:30PM: mangrove kayaking",
+    "Bioluminescent plankton viewing",
+    "Firefly watching",
+    "Stargazing",
+    "8:30PM: tour ends"
+   ],
+   "info": [
+    "Duration: 4 hours",
+    "Pickup: Coron Town Proper hotels; extra charge outside town",
+    "Type: shared or private",
+    "Group size: at least 1",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "5% system charge is non-refundable",
+    "You may get wet or splashed while kayaking",
+    "The guide can paddle for you on request",
+    "Rates may change without notice",
+    "Infants 0-2 free; age 3 and up pay adult rate"
+   ],
+   "inclusions": [
+    "Land transfers within Coron Town Proper",
+    "Tour guide",
+    "Snacks",
+    "Entrance fee",
+    "Kayak use"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Shared: PHP 1,605/person (subject to availability)",
+    "Private 2-3 persons: PHP 2,675/person",
+    "Private 4-5 persons: PHP 1,875/person",
+    "Private 6+ persons: PHP 1,605/person"
+   ],
+   "priceText": "₱1,605",
+   "priceNote": "From, per person"
   },
   {
    "id": "el-nido-island-hopping-tour-a",
@@ -2333,9 +3196,9 @@
    "rank": 56,
    "name": "El Nido Island Hopping Tour A",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Island hopping to Big Lagoon, Secret Lagoon, Shimizu Island, and Seven Commandos Beach. Limestone-walled turquoise lagoons and quiet white-sand beaches, El Nido's most famous tour.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_big-and-small-lagoon-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_big-and-small-lagoon-1.jpg",
@@ -2346,7 +3209,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_big-lagoon-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_big-lagoon-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_big-lagoon-1.jpg"
-   ]
+   ],
+   "steps": [
+    "Free pickup 8:30-9 AM within El Nido town proper",
+    "Other guests meet in town proper at 8:45 AM",
+    "Big Lagoon and Secret Lagoon",
+    "Shimizu Island and Payong Payong Beach",
+    "Seven Commandos Beach",
+    "Drop-off in El Nido town proper around 4:00 PM"
+   ],
+   "info": [
+    "Duration: 6 hours",
+    "Pickup: town proper only, free 8:30-9 AM",
+    "Type: shared or private tour",
+    "Group size: at least 1 guest",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Single-use plastics (bottles, bags) are banned during island activities",
+    "A 5% system charge is non-refundable",
+    "Shared tours need at least 10 guests and depend on availability",
+    "Destinations may change due to weather or availability",
+    "Children 0-2 ride free; age 3 and up pay adult rate"
+   ],
+   "inclusions": [
+    "Outrigger boat transportation",
+    "Life vest",
+    "Accredited tour guide",
+    "Purified drinking water",
+    "Semi-buffet lunch"
+   ],
+   "exclusions": [
+    "Eco Tourism Development Fee: PHP 400/person, valid 5 days",
+    "Small and Big Lagoon fees: PHP 200/person each",
+    "Kayak rental: PHP 300 for 2 persons",
+    "Beach towels and snorkeling gear"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,200 per person (minimum 10 guests)",
+    "Private 2 pax: PHP 6,420 per person",
+    "Private 3 pax: PHP 4,710 per person",
+    "Private 4 pax: PHP 3,855 per person",
+    "Private 5 pax: PHP 3,340 per person",
+    "Private 6 pax: PHP 3,000 per person"
+   ],
+   "priceText": "₱1,200",
+   "priceNote": "From, per person"
   },
   {
    "id": "el-nido-island-hopping-tour-b",
@@ -2355,9 +3263,9 @@
    "rank": 57,
    "name": "El Nido Island Hopping Tour B",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Island Hopping Tour B covers caves, secluded beaches, and rock formations around El Nido. Stops include Snake Island, Cudugnon Cave, Cathedral Cave, and Entalula Beach.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_pinagbuyutan-island.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_pinagbuyutan-island.jpg",
@@ -2368,7 +3276,52 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_pinagbuyutan3-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_pinagbuyutan4.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_pinagbuyutan5.jpg"
-   ]
+   ],
+   "steps": [
+    "Pickup 8:30-9 AM for guests in El Nido town proper",
+    "8:45 AM meet-up for other guests",
+    "9:00 AM tour starts",
+    "Snake Island",
+    "Pinagbuyutan Island, Cathedral Cave and Cudugnon Cave",
+    "Entalula Beach",
+    "Drop-off in El Nido town proper around 4:00 PM"
+   ],
+   "info": [
+    "Duration: 6 hours",
+    "Pickup: El Nido town proper only",
+    "Type: Shared or private",
+    "Group size: At least 1",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Single-use plastics are banned on island activities",
+    "A 5% system charge is non-refundable",
+    "Destinations may change based on conditions",
+    "Children 0-2 ride free; age 3 and up pay the adult rate"
+   ],
+   "inclusions": [
+    "Outrigger boat transportation",
+    "Life vest",
+    "Accredited tour guide",
+    "Purified drinking water",
+    "Semi-buffet lunch"
+   ],
+   "exclusions": [
+    "Eco Tourism Development Fee: PHP 400/person (valid 5 days)",
+    "Beach towels",
+    "Kayak rental: PHP 300 for 2",
+    "Snorkeling gear"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,300 per person",
+    "Private, 2 people: PHP 6,420 per person",
+    "Private, 3 people: PHP 4,745 per person",
+    "Private, 4 people: PHP 3,910 per person",
+    "Private, 5 people: PHP 3,405 per person",
+    "Private, 6 people: PHP 3,070 per person"
+   ],
+   "priceText": "₱1,300",
+   "priceNote": "From, per person"
   },
   {
    "id": "el-nido-island-hopping-tour-c",
@@ -2377,9 +3330,9 @@
    "rank": 58,
    "name": "El Nido Island Hopping Tour C",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Island hopping among El Nido's limestone cliffs and beaches, including Helicopter Island, Hidden Beach, Secret Beach and Matinloc Shrine. Snorkeling, a picnic lunch and scenic viewpoints over a roughly 6-hour day.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1_helicopter-island2-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1_helicopter-island2-1.jpg",
@@ -2390,7 +3343,54 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6_matinloc.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7_matinloc2.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8_matinloc3.jpg"
-   ]
+   ],
+   "steps": [
+    "8:30-9 AM: pickup for guests in El Nido town proper",
+    "8:45 AM: meet-up for other guests",
+    "9 AM: island hopping starts",
+    "Helicopter Island",
+    "Hidden Beach and Secret Beach",
+    "Matinloc Shrine",
+    "Talisay Beach",
+    "4 PM: drop-off in El Nido town proper"
+   ],
+   "info": [
+    "Duration: 6 hours",
+    "Pickup: El Nido town proper only",
+    "Type: shared or private",
+    "Group size: at least 2",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Single-use plastics are banned on island activities",
+    "A 5% system charge is non-refundable",
+    "Stops may change based on conditions",
+    "Private tours can add an optional Star Beach stop",
+    "Children 0-2 ride free; age 3 and up pay adult rate"
+   ],
+   "inclusions": [
+    "Outrigger boat transportation",
+    "Life vest",
+    "Accredited tour guide",
+    "Purified drinking water",
+    "Semi-buffet lunch"
+   ],
+   "exclusions": [
+    "Eco fee: PHP 400/pax (valid 5 days)",
+    "Kayak: PHP 300 for 2 pax",
+    "Snorkeling gear",
+    "Matinloc Shrine entrance: PHP 200/pax (optional)"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,400/pax",
+    "Private, 2 pax: PHP 6,420/pax",
+    "Private, 3 pax: PHP 4,780/pax",
+    "Private, 4 pax: PHP 3,960/pax",
+    "Private, 5 pax: PHP 3,470/pax",
+    "Private, 6 pax: PHP 3,140/pax"
+   ],
+   "priceText": "₱1,400",
+   "priceNote": "From, per person"
   },
   {
    "id": "el-nido-island-hopping-tour-d",
@@ -2399,9 +3399,9 @@
    "rank": 59,
    "name": "El Nido Island Hopping Tour D",
    "destination": "Palawan",
-   "duration": "Ask for details",
+   "duration": "6 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Explore quieter El Nido beaches and snorkeling spots on Tour D, including Cadlao Lagoon and Paradise Beach. A less crowded alternative to Tours A, B and C.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/01/1-SMALL-LAGOON_aerial-1.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/01/1-SMALL-LAGOON_aerial-1.jpg",
@@ -2412,7 +3412,54 @@
     "https://triphappy.ph/wp-content/uploads/2025/01/6-small-lagoon.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/7-small-lagoon.jpg",
     "https://triphappy.ph/wp-content/uploads/2025/01/8-small-lagoon.jpg"
-   ]
+   ],
+   "steps": [
+    "8:30-9 AM: pickup for guests in El Nido town proper",
+    "8:45 AM: meet-up for other guests",
+    "9:00 AM: tour starts",
+    "Small Lagoon",
+    "Natnat and Pasandigan beaches",
+    "Paradise Beach",
+    "Cadlao Lagoon",
+    "4:00 PM: drop-off in El Nido town proper"
+   ],
+   "info": [
+    "Duration: 6 hours",
+    "Pickup: El Nido town proper only",
+    "Type: Shared or private",
+    "Group size: At least 1",
+    "Languages: English, Filipino"
+   ],
+   "know": [
+    "Single-use plastics are banned on island activities",
+    "A 5% system charge is non-refundable",
+    "Destinations may change based on conditions",
+    "Children 0-2 ride free; 3 and up pay adult rate",
+    "Eco fee and lagoon fees are extra"
+   ],
+   "inclusions": [
+    "Outrigger boat transportation",
+    "Life vest",
+    "Accredited tour guide",
+    "Purified drinking water",
+    "Semi-buffet lunch"
+   ],
+   "exclusions": [
+    "Eco Tourism Development Fee: PHP 400/pax (valid 5 days)",
+    "Lagoon fees: PHP 200/pax per lagoon",
+    "Beach towels and snorkeling gear",
+    "Kayak rental: PHP 300 for 2 pax"
+   ],
+   "rates": [
+    "Shared tour: PHP 1,200/pax",
+    "Private 2 pax: PHP 6,420/pax",
+    "Private 3 pax: PHP 4,710/pax",
+    "Private 4 pax: PHP 3,855/pax",
+    "Private 5 pax: PHP 3,340/pax",
+    "Private 6 pax: PHP 3,000/pax"
+   ],
+   "priceText": "₱1,200",
+   "priceNote": "From, per person"
   },
   {
    "id": "san-vicente-land-tour",
