@@ -1318,7 +1318,9 @@
     "Deluxe Option 3, 10-15 pax: PHP 4,999/pax with Cebu City transfers",
     "Deluxe Option 3, 10-15 pax: PHP 4,290/pax without transfers",
     "2-9 pax and 16-26 pax: rate on request"
-   ]
+   ],
+   "priceText": "₱2,500",
+   "priceNote": "From, per person"
   },
   {
    "id": "cebu-island-hopping-regular-boat-private",
@@ -4453,7 +4455,7 @@
    "destination": "China",
    "duration": "13D12N",
    "price": null,
-   "blurb": "",
+   "blurb": "A 13-day, 12-night rail and sightseeing tour from Manila for 2027, riding the Beautiful Sky Road luxury train across the Qinghai-Tibet Plateau. Covers Lhasa, Nyingchi, Shigatse, Everest Base Camp and Beijing, then flies home to Manila.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Potala-Palace-Side-View-Lhasa-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4465,7 +4467,52 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Tsozong-Gongba-Monastery-%E6%8E%AA%E5%AE%97%E8%B4%A1%E5%B7%B4%E5%AF%BA-Basum-Tso-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Jokhang-Temple-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Lulang-Forest-Scenic-Area-%E9%B2%81%E6%9C%97%E6%9E%97%E6%B5%B7-Nyingchi.webp"
-   ]
+   ],
+   "steps": [
+    "Days 1-2: Fly to Xining, board the train; Qarhan Salt Lake and Golmud",
+    "Day 3: Rail to Lhasa past the Kunlun and Tanggula mountains and Cuona Lake",
+    "Days 4-5: Lhasa: Potala Palace, Jokhang Temple, Barkhor Street, thangka or incense workshop; overnight train to Nyingchi",
+    "Days 6-7: Nyingchi: Basongcuo Lake, Sejila Mountain, Lulang Forest, Yani Wetland; train to Shigatse",
+    "Days 8-9: Everest Base Camp via Gyawula Pass, stargazing at Everest Basong Village",
+    "Day 10: Shigatse to Lhasa via Karola Glacier and Yamdrok Lake",
+    "Day 11: Scenic train from Lhasa to Xining across Hoh Xil",
+    "Days 12-13: Fly to Beijing, Tiananmen Square and Forbidden City, fly home"
+   ],
+   "info": [
+    "Duration: 13 days 12 nights",
+    "Departs: Manila",
+    "Airline: Air China, round-trip economy",
+    "Dates: 2027 departures in Mar, Apr, May, Jun, Sep and Oct (may change)"
+   ],
+   "know": [
+    "No compulsory shopping",
+    "Filipinos use a China group visa: scanned passport and ID photo, no personal appearance",
+    "Itinerary may change for weather or road access",
+    "Dress warmly; high altitude and cold at the lakes",
+    "Booking depends on slots and final payment"
+   ],
+   "inclusions": [
+    "Round-trip economy airfare and taxes (Air China)",
+    "One 23 kg checked bag and 5 kg carry-on",
+    "12 nights twin-sharing, including train and listed hotels",
+    "Daily breakfast plus listed meals",
+    "Private coach with English-speaking guide",
+    "Listed sightseeing with entrance fees"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Travel insurance",
+    "PH travel tax",
+    "Fuel and tax surcharges per airline policy"
+   ],
+   "rates": [
+    "From USD 7,599 per person",
+    "Single supplement: USD 3,100",
+    "China group visa: USD 40",
+    "Tips: USD 65 per person"
+   ],
+   "priceText": "US$7,599",
+   "priceNote": "From, per person"
   },
   {
    "id": "zhangjiajie-avatar-no-shopping-private-tour",
@@ -4476,7 +4523,7 @@
    "destination": "China",
    "duration": "6D5N",
    "price": null,
-   "blurb": "",
+   "blurb": "Private no-shopping 6-day Zhangjiajie tour from Manila featuring the Avatar Mountains, Glass Bridge, Tianmen Mountain and Fenghuang. Covers airfare, 5-star hotels, meals, transfers and attraction tickets, with China visa help for Filipinos.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-Avatar-Scenic-Area.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/01/Zhangjiajie-Avatar-Scenic-Area.webp",
@@ -4487,7 +4534,52 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/Zhangjiajie-National-Forest-Park.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Tianmen-Mountain-Zhangjiajie-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Fenghuang-Ancient-Town-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Fly Manila to Zhangjiajie via Guangzhou; hotel check-in",
+    "Day 2: Zhangjiajie National Forest Park, Bailong Elevator, Avatar Hallelujah Mountain, Tianzi Cable Car",
+    "Day 3: Grand Canyon Glass Bridge and Huanglong Cave",
+    "Day 4: Tianmen Mountain, then Fenghuang Ancient Town and Tuo River boat ride",
+    "Day 5: Fenghuang sights, then to Guangzhou",
+    "Day 6: Fly Guangzhou to Manila"
+   ],
+   "info": [
+    "Duration: 6 days 5 nights",
+    "Departs: Manila via Guangzhou",
+    "Airline: China Southern Airlines",
+    "Dates: custom dates on request, subject to flights",
+    "Group: private, minimum 4 persons for listed rates"
+   ],
+   "know": [
+    "Pure sightseeing, no shopping stops",
+    "China visa fee USD 50; personal appearance usually not required",
+    "Best seasons: spring (Mar–May) and autumn (Sep–Nov)",
+    "Itinerary and flights may change due to weather",
+    "Some hotels no longer give toiletries; bring your own"
+   ],
+   "inclusions": [
+    "Roundtrip economy airfare (China Southern)",
+    "23 kg checked bag plus 7 kg carry-on",
+    "4 nights 5-star hotels and 1 night 4-star airport hotel",
+    "5 breakfasts and 7 main meals",
+    "Attraction tickets and VIP pass service",
+    "Air-conditioned transport and guide"
+   ],
+   "exclusions": [
+    "China visa USD 50",
+    "PH travel tax PHP 1,620",
+    "Tips USD 10 per person per day",
+    "Optional extras (VIP no-waiting USD 140, shows USD 60)"
+   ],
+   "rates": [
+    "Adult: USD 1,218 per person",
+    "Child without bed (2–12): USD 1,058",
+    "Single room surcharge: USD 160",
+    "Oct 27–Nov 1, 2026 surcharge: USD 100",
+    "Dec 22–27, 2026 surcharge: USD 200"
+   ],
+   "priceText": "US$1,218",
+   "priceNote": "From, per person"
   },
   {
    "id": "avatar-zhangjiajie-shared-tour-packages",
@@ -4496,9 +4588,9 @@
    "rank": 78,
    "name": "Avatar (Zhangjiajie) Shared Tour Packages",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "5D4N, 6D5N, 7D6N or 8D7N",
    "price": null,
-   "blurb": "",
+   "blurb": "Shared Avatar (Zhangjiajie) tours from Manila and Cebu featuring sandstone pillars, glass bridges and Avatar-style mountain scenery. Packages can add Beijing, Shanghai, Furong, Phoenix Town or a winter skiing option.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/Avatar-Mountains-of-China-Zhangjiajie.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/01/Avatar-Mountains-of-China-Zhangjiajie.webp",
@@ -4509,7 +4601,51 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/Zhangjiajie-National-Forest-Park.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Fenghuang-Ancient-Town-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Tianmen-Mountain-Zhangjiajie-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Sample 7D6N Day 1: Fly via Guangzhou to Changsha",
+    "Day 2: Furong ancient town beside a waterfall",
+    "Day 3: Drive to Zhangjiajie; sandstone painting museum",
+    "Day 4: Avatar Scenic Area by Bailong Lift or Tianzishan cable car",
+    "Day 5: Golden Whip Stream; tea tasting or silk shop",
+    "Day 6: Grand Canyon Glass Bridge, transfer to Changsha",
+    "Day 7: Fly home via Guangzhou"
+   ],
+   "info": [
+    "Duration: 5D4N, 6D5N, 7D6N or 8D7N",
+    "Departs: Manila or Cebu",
+    "Dates: 2026-2027 departures, some sold out",
+    "Visa: Filipino group visa, no personal appearance"
+   ],
+   "know": [
+    "Moderate walking, stairs and uneven paths; bring a jacket",
+    "Glass bridge and cable car depend on weather and crowds",
+    "Non-refundable reservation fee; balance due 45 days before travel",
+    "Starting prices; taxes, visa, tips and optional tours may be extra"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Manila or Cebu",
+    "Hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "PH travel tax",
+    "Visa fees",
+    "Tips and optional tours",
+    "Personal expenses"
+   ],
+   "rates": [
+    "Avatar–Furong 5D4N charter: USD 379",
+    "Avatar–Furong 6D5N from Manila: USD 459",
+    "Avatar–Furong 7D6N from Manila: USD 499-699",
+    "Avatar + Shanghai 5D4N from Cebu: USD 599",
+    "Avatar + Furong + Chongqing + Shanghai 8D7N from Cebu: USD 659"
+   ],
+   "priceText": "US$379",
+   "priceNote": "From, per person"
   },
   {
    "id": "qingdao-tours-packages-manila",
@@ -4518,9 +4654,9 @@
    "rank": 79,
    "name": "Qingdao Tours & Packages",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "5 days 4 nights",
    "price": null,
-   "blurb": "",
+   "blurb": "Qingdao is a coastal Chinese city with European-style buildings, sea views and seafood along the Yellow Sea. A 5-day group tour with flights, 5-star hotel, meals, transfers and guided sightseeing, with no shopping stops.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-City-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4532,7 +4668,51 @@
     "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-Food.webp",
     "https://triphappy.ph/wp-content/uploads/2026/04/Qingdao-Night-View-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/04/Taidong-Pedestrian-Street.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Fly Manila via Hong Kong to Qingdao; Wetland Park, Confucius Statue, Sundial Square",
+    "Day 2: Zhanqiao Pier, St. Michael's Cathedral, Taidong Street; hot pot dinner; optional Tsingtao Beer Museum",
+    "Day 3: Cross-Sea Bridge, Tangdao Bay; snow at Yuejishan ski resort (late Dec to Feb)",
+    "Day 4: Expo garden train, Badaguan, May Fourth Square, Olympic Sailing Center; seafood barbecue dinner",
+    "Day 5: Airport transfer and flight home"
+   ],
+   "info": [
+    "Duration: 5 days 4 nights",
+    "Departs: Manila via Hong Kong",
+    "Airline: Cathay Pacific",
+    "Dates: Jan 7–11, Jan 14–18, Feb 18–22, Feb 24–28, 2027"
+   ],
+   "know": [
+    "China group visa for Philippine passports; no personal appearance if eligible",
+    "Non-refundable deposit secures your slot; full payment about 30 days before",
+    "Itinerary may change due to weather or traffic",
+    "No refunds for unused services",
+    "Be at the airport 3 hours early"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Manila",
+    "1 checked bag (23 kg) plus 7 kg hand carry",
+    "4 nights 5-star hotel, twin sharing",
+    "Daily breakfast and selected meals",
+    "Private coach transfers",
+    "English-speaking guide and entrance fees"
+   ],
+   "exclusions": [
+    "Optional tours",
+    "Single supplement USD 140–150",
+    "Tips USD 40",
+    "China visa USD 40 and PH travel tax USD 30"
+   ],
+   "rates": [
+    "Adult: USD 999 per person",
+    "Child 2–6, no bed: USD 929",
+    "Single supplement: USD 140–150",
+    "Tips: USD 40",
+    "China group visa: USD 40",
+    "PH travel tax: USD 30"
+   ],
+   "priceText": "US$999",
+   "priceNote": "From, per person"
   },
   {
    "id": "guilin-tour-packages",
@@ -4541,9 +4721,9 @@
    "rank": 80,
    "name": "Guilin Tour Packages",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "6D5N (other lengths available)",
    "price": null,
-   "blurb": "",
+   "blurb": "Guilin is a scenic, good-value China destination known for karst mountains, the Li River and towns like Yangshuo. Great for first-time visitors who want landscapes and culture on a shared group tour.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/Tourist-riverboats-on-the-Li-River-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/01/Tourist-riverboats-on-the-Li-River-scaled.webp",
@@ -4554,7 +4734,49 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/sun-and-moon-pagodas-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/rice-fields-of-Longsheng-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/guilin-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive in Guilin from Manila, hotel transfer, dinner",
+    "Day 2: Yangshuo, hot air balloon tethering (weather permitting), Li River cruise, Gold Water Cave, West Street",
+    "Day 3: Ethnic minority village, Shili Gallery, tea culture hall, back to Guilin",
+    "Day 4: Guilin city tour: museums, historic buildings and East-West Street",
+    "Days 5-6: Final sightseeing and flight home"
+   ],
+   "info": [
+    "Duration: 6D5N (other lengths available)",
+    "Type: shared group tour",
+    "Departs: Manila",
+    "Dates: Nov 29-Dec 3, 2026; May 21-27, 2027; Jun 18-24, 2027"
+   ],
+   "know": [
+    "China group visa with scanned passport and ID photo, no personal appearance",
+    "Passport must be valid for 6+ months",
+    "Shared tours have scheduled shopping stops; buying is optional",
+    "Hotels may be swapped for the same category"
+   ],
+   "inclusions": [
+    "Round-trip airfare and airport taxes",
+    "Twin-sharing hotel with daily breakfast",
+    "Meals as listed",
+    "Private coach",
+    "English-speaking guide",
+    "Entrance tickets to listed attractions"
+   ],
+   "exclusions": [
+    "Travel insurance",
+    "PH travel tax",
+    "Tips and personal expenses",
+    "Group visa and single supplement"
+   ],
+   "rates": [
+    "From USD 459 per person (varies by date)",
+    "Guilin & Nanning-Yangshuo, no shopping: from USD 799",
+    "Guangzhou-Guilin-Yangshuo 7D6N (2027): from USD 799",
+    "Optional Shangri-La Scenic Area: USD 100",
+    "Optional Impression Liusanjie Show: USD 60"
+   ],
+   "priceText": "US$459",
+   "priceNote": "From, per person"
   },
   {
    "id": "xinjiang-winter-silk-road-tour-manila",
@@ -4563,9 +4785,9 @@
    "rank": 81,
    "name": "Xinjiang Winter Silk Road Tour",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "9D8N (Package 1) or 10D9N (Package 2)",
    "price": null,
-   "blurb": "",
+   "blurb": "Group Xinjiang tours from Manila to snowy northern sights like Kanas Lake, Hemu Village, Sayram Lake and Urumqi, with a Beijing stop. Includes airfare, 5-star hotels, a private bus with guide, and group visa help, with no compulsory shopping.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/Kanas-Lake-View-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4577,7 +4799,51 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/Kanas-Scenic-Area.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/S21-Desert-Highway.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Gurbantunggut-desert.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Fly Manila to Urumqi, International Grand Bazaar",
+    "Day 2: Tianchi Lake in the Tianshan Mountains, drive to Altay",
+    "Day 3: Hemu Village, Hemu Bridge and viewing platform",
+    "Day 4: Kanas Lake park and Colorful Beach",
+    "Day 5: Urho Devil City and Karamay",
+    "Day 6: Sayram Lake, Guozigou Valley, Six Star Street",
+    "Days 7-8: Swan Spring and Nalati grasslands, fly to Beijing",
+    "Day 9: Beijing outlet shopping, fly home"
+   ],
+   "info": [
+    "Duration: 9D8N (Package 1) or 10D9N (Package 2)",
+    "Departs: Manila",
+    "Airline: Air China, round-trip economy",
+    "Dates: Nov 25-Dec 3 and Dec 9-17, 2026; Package 2 Dec 2026 to Mar 2027"
+   ],
+   "know": [
+    "English-speaking guide and private coach",
+    "No compulsory shopping",
+    "China group visa: scanned passport and ID photo only",
+    "Subject to availability and flight confirmation",
+    "Bring warm clothes; winter roads can be icy"
+   ],
+   "inclusions": [
+    "Round-trip economy airfare and taxes (Air China)",
+    "One 23 kg checked bag",
+    "Twin-sharing 5-star hotels with breakfast",
+    "Private bus with English-speaking guide",
+    "Listed entrance fees",
+    "16 meals and water daily"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Travel insurance",
+    "China group visa",
+    "Single supplement"
+   ],
+   "rates": [
+    "Package 1 Xinjiang + Beijing 9D8N: from USD 1,999 per person",
+    "Package 2 Southern Xinjiang 10D9N: from USD 2,099 per person",
+    "Single supplement Oct-Dec: USD 460"
+   ],
+   "priceText": "US$1,999",
+   "priceNote": "From, per person"
   },
   {
    "id": "hong-kong-macau-tours",
@@ -4586,9 +4852,9 @@
    "rank": 82,
    "name": "Hong Kong & Macau Tours",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "4D3N and 5D4N options",
    "price": null,
-   "blurb": "",
+   "blurb": "Shared group tours of Hong Kong and Macau, with Shenzhen, Zhuhai or Disneyland in some packages. Departures from Manila, Cebu and Davao for 2026-2027 with airfare, hotels and guided sightseeing.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/hongkong_skyline_sunset-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/hongkong_skyline_sunset-scaled.webp",
@@ -4599,7 +4865,46 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/flower-sea-corridor.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/macau_ruins_of_st_paul-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/chen-clan-temple.webp"
-   ]
+   ],
+   "steps": [
+    "Sample HK + Macau 4D3N, Day 1: Golden Bauhinia Square, Repulse Bay, Victoria Peak, Avenue of Stars",
+    "Day 2: Free day; optional Hong Kong Disneyland",
+    "Day 3: Shopping stops, then cross the HK-Zhuhai-Macau Bridge",
+    "Day 4: Macau: St. Paul's Ruins, Monte Fort, A-Ma Temple, Venetian; airport transfer"
+   ],
+   "info": [
+    "Duration: 4D3N and 5D4N options",
+    "Departs: Manila, Cebu or Davao",
+    "Dates: 2026-2027, subject to availability"
+   ],
+   "know": [
+    "Shared group tours; non-shopping private tours for 10+ people on request",
+    "Some itineraries include shop visits",
+    "Non-refundable reservation fee; balance due 45 days before travel",
+    "China group visa help for Philippine passports",
+    "Some tours cross borders; check passport validity"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "China group visa assistance"
+   ],
+   "exclusions": [
+    "Optional cruises, dinners and theme parks unless stated",
+    "Own-expense dinner on the Macau day"
+   ],
+   "rates": [
+    "From Manila, Macau-Chikan-Canton-Zhuhai 5D4N: from USD 269",
+    "From Cebu, HK-Shenzhen-Zhuhai 5D4N: from USD 369",
+    "From Davao, HK-Shenzhen-Zhuhai-Disneyland 5D4N: from USD 439",
+    "From Manila, HK-Macau 4D3N: from USD 449",
+    "From Cebu, HK-Zhuhai-Disneyland 5D4N: from USD 479"
+   ],
+   "priceText": "US$269",
+   "priceNote": "From, per person"
   },
   {
    "id": "chengdu-tours-pandas-jiuzhaigou-chongqing",
@@ -4608,9 +4913,9 @@
    "rank": 83,
    "name": "Chengdu Tours: Pandas, Jiuzhaigou & Chongqing",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "5 days 4 nights",
    "price": null,
-   "blurb": "",
+   "blurb": "Chengdu tours explore southwest China's culture and food, including giant pandas, Sichuan cuisine and alpine valleys. Most trips pair Chengdu with Chongqing or a winter ski resort.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
@@ -4621,7 +4926,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/Jiuzhai-valley-national-park.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Modern-sculpture-outside-skyscraper-in-Chongqing-China-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/zhegu-mountain-skii-resort.webp"
-   ]
+   ],
+   "steps": [
+    "Chongqing + Chengdu 5D4N, Day 1: arrive, Liziba Station (train through a building)",
+    "Day 2: Chongqing: Jiefangbei, Kaibu Ruins Park, Danzishi Old Street",
+    "Day 3: Transfer to Chengdu; Chunxi Road and Taikoo Li",
+    "Day 4: Panda Park, Guanxian Ancient City",
+    "Day 5: Panda statue square, shops, flight home",
+    "Skiing 5D4N: Zhegu Mountain ski resort, Chengdu Panda Base, Maoxian ancient town"
+   ],
+   "info": [
+    "Duration: 5 days 4 nights",
+    "Departs: Manila (also from Cebu)",
+    "Dates: city tour Nov 2026 to Mar 2027; skiing Jan 17 and Jan 24, 2027",
+    "Type: shared group tour"
+   ],
+   "know": [
+    "China group visa: scanned passport and ID photo, no personal appearance",
+    "Some itineraries include shopping stops",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "4-5 star hotels, twin-sharing",
+    "Be at the airport 3 hours before departure"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Hotels with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Optional tours",
+    "Personal expenses",
+    "Food street meals"
+   ],
+   "rates": [
+    "Chengdu Skiing Tour 5D4N: from USD 468",
+    "Chengdu-Chongqing City Tour 5D4N: ask for current rate"
+   ],
+   "priceText": "US$468",
+   "priceNote": "From, per person"
   },
   {
    "id": "chongqing-tours-yangtze-river-cruise",
@@ -4630,9 +4975,9 @@
    "rank": 84,
    "name": "Chongqing Tours & Yangtze River Cruise",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "5D4N to 8D7N, depending on package",
    "price": null,
-   "blurb": "",
+   "blurb": "Chongqing is a mountain city known for riverside views, neon night scenery and as the gateway to the Yangtze River. Packages include Yangtze River cruises and a Chongqing-Chengdu 5D4N option, departing from Manila or Cebu.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/Riverside-town-in-Chongqing-China.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/Riverside-town-in-Chongqing-China.webp",
@@ -4643,7 +4988,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/Giant-pandas-in-Chengdu-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/1.-ChongqingChengdu-5D4N-Out-Manila-2026-2027-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/10/5.-Manila-ChongqingYangtze-RiverVista-Aurora-Cruise-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Sample Chongqing + Chengdu 5D4N, Day 1: Dujiangyan Panda Park and Guanxian Ancient City",
+    "Day 2: Two hours of skiing at Zhegu Mountain; optional acrobatics show",
+    "Day 3: Shopping stops, then Chengdu's Kuanzhai Alley and Chunxi Road",
+    "Day 4: Chongqing: Liziba Station, Jiefangbei and Hongya Cave night views",
+    "Day 5: Ciqikou Ancient Town, then fly to Manila"
+   ],
+   "info": [
+    "Duration: 5D4N to 8D7N, depending on package",
+    "Departs: Manila or Cebu",
+    "Dates: Nov 2026 to Mar 2027",
+    "Type: Shared group tours"
+   ],
+   "know": [
+    "Shared tours include shopping stops",
+    "Private non-shopping tours for groups of 10+ on request",
+    "China group visa for Philippine passports, no personal appearance",
+    "Passport must be valid for 6+ months",
+    "Travel insurance is not included"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Manila or Cebu",
+    "Hotels with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Travel insurance",
+    "Free-time meals",
+    "Driver and guide tips",
+    "Snow suits for skiing"
+   ],
+   "rates": [
+    "Chongqing + Chengdu 5D4N (Manila): from USD 388",
+    "Chongqing + Avatar + Furong 7D6N Skiing (Manila): from USD 629",
+    "Avatar + Furong + Chongqing 8D7N (Cebu): from USD 659",
+    "Avatar Skiing + Chongqing 8D7N (Cebu): from USD 699",
+    "Chongqing + Yangtze River Vista Aurora Cruise (Manila): from USD 1,399"
+   ],
+   "priceText": "US$388",
+   "priceNote": "From, per person"
   },
   {
    "id": "yunnan-tour-packages-from-manila-manila",
@@ -4652,9 +5040,9 @@
    "rank": 85,
    "name": "Yunnan Tour Packages from Manila",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "8D7N (or 9D8N with Guangzhou)",
    "price": null,
-   "blurb": "",
+   "blurb": "Shared group tours from Manila covering Kunming, Dali, Lijiang, Shangri-La and the Stone Forest. Alpine scenery, old towns and minority culture at a relaxed pace, with a Guangzhou extension available.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/Lijiang-Old-Town-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4666,7 +5054,52 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/Yuanyang-Rice-Terraces-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Ganden-Sumtseling-Monastery-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/Erhai-Lake-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Fly Manila to Kunming via Guangzhou",
+    "Day 2: Stone Forest, then Chuxiong Yi People Ancient Town",
+    "Day 3: Dali (Santorini with afternoon tea), then Lijiang and Black Dragon Pool",
+    "Day 4: Jade Dragon Snow Mountain, Impression Lijiang show, Blue Moon Valley",
+    "Day 5: Shangri-La: Tiger Leaping Gorge, Napa Sea, Dukezong, giant prayer wheel",
+    "Day 6: Songzanlin Monastery, Dali Ancient City, bullet train to Kunming",
+    "Day 7: Kunming city walk",
+    "Day 8: Fly home via Guangzhou"
+   ],
+   "info": [
+    "Duration: 8D7N (or 9D8N with Guangzhou)",
+    "Departs: Manila",
+    "Airline: China Southern",
+    "Dates: many departures Oct 2026 to Mar 2027; some sold out",
+    "Type: Shared group tour"
+   ],
+   "know": [
+    "Private non-shopping tours possible for 10+ passengers",
+    "China group visa, no personal appearance",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "Long transfers and high altitude; good health advised",
+    "Attraction order may change"
+   ],
+   "inclusions": [
+    "Round-trip economy airfare and taxes (China Southern)",
+    "One 23 kg checked bag",
+    "7 nights twin-share hotel with breakfast",
+    "Private coach with English-speaking guide",
+    "Lijiang to Kunming bullet train",
+    "Listed entrance fees"
+   ],
+   "exclusions": [
+    "Fuel surcharge, about USD 75",
+    "PH travel tax PHP 1,620",
+    "China group visa USD 40",
+    "Tips USD 80"
+   ],
+   "rates": [
+    "Charming Yunnan + Guangzhou 9D8N: from USD 1,388 per person",
+    "Charming Yunnan 8D7N: from USD 1,488 per person",
+    "Single supplement: USD 258"
+   ],
+   "priceText": "US$1,388",
+   "priceNote": "From, per person"
   },
   {
    "id": "xiamen-tours-manila",
@@ -4675,9 +5108,9 @@
    "rank": 86,
    "name": "Xiamen Tours",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "4D3N or 7D6N",
    "price": null,
-   "blurb": "",
+   "blurb": "Xiamen is a relaxed coastal city in southeastern China known for historic streets, island scenery and nearby cultural sites. Packages from Manila and Cebu include city sightseeing and combined trips.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/Xiamen-gulanyo-island.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4689,7 +5122,49 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/xiamen-traditional-temple-courtyard-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/Xiamen-Jimei-Village.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/Xiamen-4D3N-Tour-Out-Manila-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Jimei Village, Huandao Road, Zengcuo'an and Zhongshan Road",
+    "Day 2: Hua'an Tulou earthen houses and tea tasting; optional night cruise and BBQ buffet",
+    "Day 3: Gulangyu Island and its old architecture district",
+    "Day 4: Mall stop and flight to Manila"
+   ],
+   "info": [
+    "Duration: 4D3N or 7D6N",
+    "Departs: Manila (also Cebu)",
+    "Airline: Xiamen Airlines",
+    "Dates: through Mar 2027, depending on package",
+    "Type: Shared group tours"
+   ],
+   "know": [
+    "Shopping stops are optional, no penalty for skipping",
+    "China group visa: scanned passport and ID photo",
+    "Listed prices are starting rates",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "Insurance not included"
+   ],
+   "inclusions": [
+    "Economy round-trip airfare and taxes (Xiamen Airlines)",
+    "23 kg checked and 7 kg carry-on",
+    "5-star hotel with daily breakfast",
+    "Private bus with English-speaking guide",
+    "Listed sightseeing",
+    "Bottled water daily"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Travel insurance",
+    "PH travel tax USD 30",
+    "China group visa USD 40"
+   ],
+   "rates": [
+    "Xiamen 4D3N: from USD 299 per person",
+    "Xiamen + Avatar + Furong 7D6N: from USD 499",
+    "Xiamen + Harbin 7D6N (no shopping): from USD 1,558",
+    "Single supplement: USD 120"
+   ],
+   "priceText": "US$299",
+   "priceNote": "From, per person"
   },
   {
    "id": "harbin-ice-snow-world-tours",
@@ -4698,9 +5173,9 @@
    "rank": 87,
    "name": "Harbin Ice & Snow World Tours",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "5D4N to 7D6N",
    "price": null,
-   "blurb": "",
+   "blurb": "Harbin winter tours from the Philippines featuring the Ice and Snow World, ski resorts and optional Beijing combinations. Philippine passport holders can apply through group visa processing.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/harbin-ice-snow-world-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/harbin-ice-snow-world-scaled.webp",
@@ -4711,7 +5186,44 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/harbin-city-night-view.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/Harbin-5D4N-Out-Manila-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/08/Mohe-Harbin-Winter-Tour-6D5N-Out-Manila-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Sample Harbin 5D4N, Day 1: Fly via Beijing to Harbin; winter clothing shop",
+    "Day 2: Siberian Tiger Park and Harbin Ice & Snow World",
+    "Day 3: Chateau Volga, St. Nicholas Church, Snow Circle, vodka tasting",
+    "Day 4: Central Street, Stalin Park, Saint Sophia Square, Middle East Railway Bridge, chocolate workshop",
+    "Day 5: Fly home via Beijing"
+   ],
+   "info": [
+    "Duration: 5D4N to 7D6N",
+    "Departs: Manila",
+    "Dates: selected departures Dec 2026 to Jan 2027; some sold out",
+    "Type: shared group tours"
+   ],
+   "know": [
+    "All packages on request; confirm availability first",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "China group visa: scanned passport and ID photo",
+    "Expect very cold weather; attractions may change"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Harbin 6D5N (no shopping): from USD 1,398 per person",
+    "Harbin 5D4N (no shopping): from USD 1,458",
+    "Harbin + Shenyang + Jilin 7D6N: from USD 1,458",
+    "Xiamen + Harbin + Changchun 7D6N: from USD 1,558",
+    "Mohe + Harbin Winter 6D5N: from USD 1,599"
+   ],
+   "priceText": "US$1,398",
+   "priceNote": "From, per person"
   },
   {
    "id": "shanghai-tour-packages",
@@ -4720,9 +5232,9 @@
    "rank": 88,
    "name": "Shanghai Tour Packages",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "3 to 7 days, depending on package",
    "price": null,
-   "blurb": "",
+   "blurb": "Shanghai packages from Manila and Cebu covering the skyline, heritage sites, water towns and optional Disneyland. Group visa processing is offered for Philippine passport holders.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-bund-skyline-daytime-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-bund-skyline-daytime-scaled.webp",
@@ -4733,7 +5245,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/33.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-huangpu-river-bridge-aerial-view-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/shanghai-water-town-night-reflections-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Sample 5D4N, Day 1: Starbucks Reserve Roastery, Zhang Garden, hotel check-in",
+    "Day 2: Chenghuang Temple, shopping stop, Nanjing Road",
+    "Day 3: Wuzhen water town",
+    "Day 4: Free day; optional Shanghai Disneyland or Jinmao Tower",
+    "Day 5: Holy Trinity Church photo stop, flight home"
+   ],
+   "info": [
+    "Duration: 3 to 7 days, depending on package",
+    "Departs: Manila or Cebu",
+    "Dates: 2026-2027, subject to availability",
+    "Type: shared group tours"
+   ],
+   "know": [
+    "Shared tours include compulsory shopping stops",
+    "Non-shopping private tours for 10+ persons",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "China group visa help, no personal appearance",
+    "Itinerary may change due to weather or flights"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Manila or Cebu",
+    "Hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Optional tours (Disneyland, cruises, shows)"
+   ],
+   "rates": [
+    "Shanghai 5D3N (from Cebu): from USD 399",
+    "Shanghai + Wuzhen 5D4N (from Manila): from USD 419",
+    "Shanghai Mini Kyoto 5D4N (from Manila): from USD 429",
+    "Shanghai Disneyland 4D3N (from Cebu): from USD 479",
+    "Shanghai 4D3N (from Manila): from USD 499"
+   ],
+   "priceText": "US$399",
+   "priceNote": "From, per person"
   },
   {
    "id": "beijing-tour-packages",
@@ -4742,9 +5294,9 @@
    "rank": 89,
    "name": "Beijing Tour Packages",
    "destination": "China",
-   "duration": "Ask for details",
+   "duration": "4D3N to 9D8N",
    "price": null,
-   "blurb": "",
+   "blurb": "Shared group tours to Beijing with guided sightseeing, hotels and flights from Manila or Cebu. Visit the Great Wall, Forbidden City and Temple of Heaven, with Shanghai, Xi'an or Universal Studios add-ons.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/02/great-wall-of-china-beijing-section-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/02/great-wall-of-china-beijing-section-scaled.webp",
@@ -4755,7 +5307,45 @@
     "https://triphappy.ph/wp-content/uploads/2026/02/beijing-cbd-cityscape-night-1-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/02/beijing-skyline-cbd_2mb-1.jpg",
     "https://triphappy.ph/wp-content/uploads/2026/02/modern-architecture-beijing-galaxy-soho_2mb.jpg"
-   ]
+   ],
+   "steps": [
+    "Sample 5D4N, Day 1: Wangfujing Walking Street and old Beijing street",
+    "Day 2: Juyongguan Great Wall, Water Cube and Bird's Nest (outside)",
+    "Day 3: Tea shop, Hanfu dress-up, Tiananmen Square",
+    "Day 4: Beihai Park",
+    "Day 5: Qianmen Street, food street, flight home"
+   ],
+   "info": [
+    "Duration: 4D3N to 9D8N",
+    "Departs: Manila or Cebu",
+    "Dates: 2026-2027, many sold out",
+    "Type: shared group tours"
+   ],
+   "know": [
+    "Moderate walking and stairs; wear comfortable shoes",
+    "Some itineraries include shop visits",
+    "China group visa: scanned passport and ID photo",
+    "Non-refundable reservation fee; balance due 45 days before",
+    "Starting rates; surcharges vary by date"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Beijing 5D4N (from Manila): from USD 439",
+    "Beijing 6D5N (from Manila): from USD 499",
+    "Beijing + Universal Studios 5D4N: from USD 559",
+    "Beijing W Town 5D4N: from USD 650",
+    "Beijing + Shanghai 8D7N (from Cebu): from USD 699"
+   ],
+   "priceText": "US$439",
+   "priceNote": "From, per person"
   },
   {
    "id": "mongolia-nomadic-culture-ulaanbaatar-city-manila",
@@ -4766,7 +5356,7 @@
    "destination": "Mongolia",
    "duration": "5D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "A first-timer trip covering Ulaanbaatar's sights, nomadic camps and Gorkhi-Terelj National Park, with horseback riding and traditional food. Roundtrip airfare, a 5-star hotel and private transport are included.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4778,7 +5368,44 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive in Ulaanbaatar, hotel check-in",
+    "Day 2: Nomadic camp visit, dairy tasting, felt making, Bogd Khan Palace Museum",
+    "Day 3: Gandan Monastery, National History Museum, Sukhbaatar Square, Chinggis Khaan Statue, Gorkhi-Terelj horseback riding and horhog dinner",
+    "Day 4: Zaisan Hill, cashmere shop, evening cultural show",
+    "Day 5: Flight home"
+   ],
+   "info": [
+    "Duration: 5 days 4 nights",
+    "Departs: Manila",
+    "Airline: Air China",
+    "Dates: Sep 11–15, 2026 (ask for new dates)"
+   ],
+   "know": [
+    "Philippine passport holders may enter visa-free for up to 21 days",
+    "Rates assume twin sharing and may change until confirmed",
+    "Itinerary order may change due to weather or roads"
+   ],
+   "inclusions": [
+    "Roundtrip Air China airfare",
+    "23 kg checked bag plus 5 kg hand carry",
+    "4 nights 5-star hotel with breakfast",
+    "Private transport and English-speaking guide",
+    "Sightseeing, entrance fees and a 30-minute horse ride"
+   ],
+   "exclusions": [
+    "PH travel tax: USD 30",
+    "Fuel surcharge",
+    "Tips: USD 30",
+    "Single room: USD 450"
+   ],
+   "rates": [
+    "USD 1,799 per person, twin sharing",
+    "Single room supplement: USD 450"
+   ],
+   "priceText": "US$1,799",
+   "priceNote": "From, per person"
   },
   {
    "id": "mongolia-nomadic-journey-manila",
@@ -4789,7 +5416,7 @@
    "destination": "Mongolia",
    "duration": "7D5N",
    "price": null,
-   "blurb": "",
+   "blurb": "A longer Mongolia trip with wide landscapes, nomadic traditions and major cultural sites. Stays are in 4-star hotels with daily breakfast.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4801,7 +5428,26 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
-   ]
+   ],
+   "steps": [],
+   "info": [
+    "Duration: 7 days 5 nights",
+    "Departs: Manila",
+    "Dates: Aug 19–25, 2026 (ask for new dates)"
+   ],
+   "know": [
+    "Philippine passport holders may enter visa-free for up to 21 days",
+    "Ask TripHappy for the day-by-day plan"
+   ],
+   "inclusions": [
+    "4-star hotels with daily breakfast"
+   ],
+   "exclusions": [],
+   "rates": [
+    "From USD 2,199 per person, twin sharing"
+   ],
+   "priceText": "US$2,199",
+   "priceNote": "From, per person"
   },
   {
    "id": "mongolia-winter-thrill-manila",
@@ -4812,11 +5458,9 @@
    "destination": "Mongolia",
    "duration": "6D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "A winter Mongolia trip with snowy scenery, seasonal activities and winter attractions over the year-end holidays. Stays are in 4-star hotels with daily breakfast.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Mongolian-Grasslands-with-Horses-and-Mountains-scaled.webp",
    "departs": "Out of Manila",
-   "priceText": "From US$1,599",
-   "priceNote": "Per person",
    "dates": [
     "Late Dec 2026 to early Jan 2027 (ask for exact dates)"
    ],
@@ -4829,7 +5473,26 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Golden-Eagle-Hunter-in-the-Altai-Mountains-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Scenic-Rock-Formations-in-Gorkhi-Terelj-National-Park-Mongolia-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Sukhbaatar-Equestrian-Statue-Ulaanbaatar-Mongolia-scaled.webp"
-   ]
+   ],
+   "steps": [],
+   "info": [
+    "Duration: 6 days 4 nights",
+    "Departs: Manila",
+    "Dates: Dec 25–30, 2026 and Dec 30, 2026–Jan 4, 2027"
+   ],
+   "know": [
+    "Philippine passport holders may enter visa-free for up to 21 days",
+    "Ask TripHappy for the day-by-day plan"
+   ],
+   "inclusions": [
+    "4-star hotels with daily breakfast"
+   ],
+   "exclusions": [],
+   "rates": [
+    "From USD 1,599 per person, twin sharing"
+   ],
+   "priceText": "US$1,599",
+   "priceNote": "From, per person"
   },
   {
    "id": "korea-tour-packages-manila",
@@ -4840,7 +5503,7 @@
    "destination": "South Korea",
    "duration": "5D4N to 7D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "Guided group tours from Manila with roundtrip airfare, hotels, daily breakfast, sightseeing and an English-speaking guide. Options include 5D4N and 6D4N trips, winter snow tours and a Suwon–Seoul–Incheon route.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/N-Seoul-Tower.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -4852,7 +5515,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/Hyundai-Premium-Outlet.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/Yeouido-Park.jpg",
     "https://triphappy.ph/wp-content/uploads/2026/01/Hongdae-Shopping-Street.png"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive in Seoul, Nami Island, optional skiing, COEX Starfield Library",
+    "Day 2: Gyeongbokgung Palace, National Folk Museum, Ginseng Gallery, Cheonggyecheon Stream, Myeongdong",
+    "Day 3: Kimchi making and hanbok wearing, N Seoul Tower, Hongdae Shopping Street",
+    "Day 4: Free day or optional Everland",
+    "Day 5: Hyundai Premium Outlet, supermarket, flight to Manila"
+   ],
+   "info": [
+    "Duration: 5D4N or 6D4N",
+    "Departs: Manila to Incheon",
+    "Airline: Cebu Pacific or AirAsia",
+    "Dates: 2027 departures available"
+   ],
+   "know": [
+    "Korea visa required for Philippine passport holders",
+    "PH travel tax and tips not included",
+    "Travel insurance recommended",
+    "Ski equipment may be needed at snow resorts"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Manila",
+    "4 nights hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Korea visa",
+    "PH travel tax",
+    "Travel insurance",
+    "Personal expenses"
+   ],
+   "rates": [
+    "Seoul 6D4N (2027 dates): from PHP 32,888 per person",
+    "Suwon–Seoul–Incheon 6D4N (2027 dates): from PHP 36,888 per person",
+    "Seoul 5D4N and winter tours: from PHP 29,888 (current dates sold out)"
+   ],
+   "priceText": "₱32,888",
+   "priceNote": "From, per person"
   },
   {
    "id": "korea-tour-packages-cebu",
@@ -4863,7 +5566,7 @@
    "destination": "South Korea",
    "duration": "5D4N to 7D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "Guided 5-day Korea packages from Cebu with roundtrip airfare, hotels, daily breakfast, transfers and sightseeing. Regular and winter season departures, plus a Busan option.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Gyeongbokgung-Palace-Seoul-South-Korea-scaled.webp",
    "departs": "Out of Cebu",
    "gallery": [
@@ -4875,7 +5578,49 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Nami-Island-Winter-Scenery-South-Korea-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/Hyundai-Premium-Outlet.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/National-Folk-Museum.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Arrive Incheon, hotel check-in",
+    "Day 2: Nami Island ferry, Jaraseom Suspension Bridge, COEX Starfield Library",
+    "Day 3: Gyeongbokgung Palace (optional hanbok), N Seoul Tower, Namsan Hanok Village, Ikseon-dong",
+    "Day 4: Free day; optional Everland or DMZ tour (USD 100, min 10 guests)",
+    "Day 5: Incheon tour (Chinatown, Songwol-dong), flight to Cebu"
+   ],
+   "info": [
+    "Duration: 5 days 4 nights",
+    "Departs: Cebu to Incheon",
+    "Airline: Cebu Pacific",
+    "Dates: regular and winter seasons through Aug 2027",
+    "Private tours on request, minimum 3 pax"
+   ],
+   "know": [
+    "Korea visa required for Philippine passport holders",
+    "PH travel tax and tips not included",
+    "Travel insurance recommended",
+    "Snow areas may require ski suits, paid separately"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Cebu",
+    "4 nights hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees",
+    "Meals as listed"
+   ],
+   "exclusions": [
+    "Korea visa",
+    "PH travel tax",
+    "Tips",
+    "Travel insurance"
+   ],
+   "rates": [
+    "Cebu–Seoul 5D4N (Mar–Jun 2027 dates): from PHP 29,888 per person",
+    "Cebu–Seoul Winter 5D4N: from PHP 33,888 per person",
+    "Cebu–Busan 5D4N: from PHP 42,888 per person",
+    "Higher rates on peak and holiday dates"
+   ],
+   "priceText": "₱29,888",
+   "priceNote": "From, per person"
   },
   {
    "id": "korea-tour-packages-davao",
@@ -4886,7 +5631,7 @@
    "destination": "South Korea",
    "duration": "5D4N to 7D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "A 7-day guided Korea package from Davao covering Seoul highlights, shopping streets and Nami Island. Includes hotel stays, transfers and an English-speaking guide at a relaxed pace.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/Gyeongbokgung-Palace.png",
    "departs": "Out of Davao",
    "gallery": [
@@ -4897,7 +5642,33 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-City-Skyline-at-Sunset-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Seoul-Night-View-from-Namsan-Tower-scaled.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/N-Seoul-Tower.webp"
-   ]
+   ],
+   "steps": [],
+   "info": [
+    "Duration: 7 days 4 nights",
+    "Departs: Davao",
+    "Type: shared tour; private tours on request, minimum 3 pax"
+   ],
+   "know": [
+    "Current departures are sold out; ask TripHappy for new dates",
+    "Korea visa required for Philippine passport holders",
+    "PH travel tax and tips not included",
+    "Travel insurance recommended"
+   ],
+   "inclusions": [
+    "Roundtrip airfare from Davao",
+    "4 nights hotel with daily breakfast",
+    "Airport transfers and private coach",
+    "English-speaking guide",
+    "Listed sightseeing and entrance fees"
+   ],
+   "exclusions": [
+    "Korea visa",
+    "PH travel tax",
+    "Tips",
+    "Travel insurance"
+   ],
+   "rates": []
   },
   {
    "id": "tokyo-private-car-charter-10-hours",
@@ -4908,11 +5679,43 @@
    "destination": "Japan",
    "duration": "10 hours",
    "price": null,
-   "blurb": "",
+   "blurb": "Private Tokyo car charter with a professional driver for up to 10 hours, in the city or to nearby spots. Choose a Toyota Alphard for small groups or a HiAce van for larger ones.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-10-hrs.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-10-hrs.png"
-   ]
+   ],
+   "steps": [
+    "Pick your start time and set your own route",
+    "Tokyo city tour",
+    "Or day trips to Mount Fuji, Hakone, Nikko or Yokohama"
+   ],
+   "info": [
+    "Duration: up to 10 hours",
+    "Pickup: any start time you choose",
+    "Vehicle: Toyota Alphard (up to 6) or HiAce van (up to 9)",
+    "Luggage: backpacks and personal items only"
+   ],
+   "know": [
+    "Overtime beyond 10 hours: PHP 2,400 per hour",
+    "20% surcharge in January, July, August and December",
+    "Trips over 300 km add PHP 1,500 per extra 10 km",
+    "Long routes (e.g. Tokyo to Osaka) need a custom quote"
+   ],
+   "inclusions": [
+    "Private vehicle with driver",
+    "Up to 10 hours of charter",
+    "Vehicle reserved only for your group",
+    "Licensed local charter company"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Tokyo city tour, Alphard: PHP 21,000 per vehicle",
+    "Tokyo city tour, HiAce van: PHP 25,650 per vehicle",
+    "Outside Tokyo (per 300 km), Alphard: PHP 25,680 per vehicle",
+    "Outside Tokyo (per 300 km), HiAce van: PHP 30,350 per vehicle"
+   ],
+   "priceText": "₱21,000",
+   "priceNote": "From, per vehicle"
   },
   {
    "id": "tokyo-disney-resort-transfers-private-car",
@@ -4923,11 +5726,39 @@
    "destination": "Japan",
    "duration": "Ask for details",
    "price": null,
-   "blurb": "",
+   "blurb": "Private car transfers straight to the entrance of Tokyo Disneyland or DisneySea, skipping crowded trains. A chauffeured Toyota Alphard or HiAce van picks you up from your Tokyo hotel.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-dddddd.jpg",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/09/tokyo-dddddd.jpg"
-   ]
+   ],
+   "steps": [
+    "Driver meets you at your Tokyo hotel",
+    "Direct ride to the Disney park entrance",
+    "Pick-up from the park at your agreed time",
+    "Driver coordinates with you on WhatsApp"
+   ],
+   "info": [
+    "Route: Tokyo hotel to Tokyo Disney Resort",
+    "Vehicle: Toyota Alphard (up to 6) or HiAce van (up to 9)",
+    "Luggage: backpacks and personal items only",
+    "Support: English-speaking team on Messenger, Viber or WhatsApp"
+   ],
+   "know": [
+    "Vehicle is reserved only for your group",
+    "20% surcharge in January, July, August, December, Oct 1–10 and Chinese New Year",
+    "Park tickets can be added on request",
+    "Rates may change without notice"
+   ],
+   "inclusions": [
+    "Private vehicle and driver"
+   ],
+   "exclusions": [],
+   "rates": [
+    "Alphard or similar: PHP 4,480 per way, per vehicle",
+    "HiAce van or similar: PHP 5,850 per way, per vehicle"
+   ],
+   "priceText": "₱4,480",
+   "priceNote": "From, per vehicle"
   },
   {
    "id": "haneda-to-tokyo-private-airport-transfer",
@@ -4938,11 +5769,47 @@
    "destination": "Japan",
    "duration": "Ask for details",
    "price": null,
-   "blurb": "",
+   "blurb": "Private door-to-door rides between Haneda Airport and Tokyo hotels in an Alphard or HiAce van, avoiding trains and stairs. Priced per way in either direction, with 90 minutes of free airport waiting and optional meet-and-greet.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/09/haneda-airport-to_from-tokyo-transfers.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/09/haneda-airport-to_from-tokyo-transfers.png"
-   ]
+   ],
+   "steps": [
+    "Send your date, flight details and hotel address",
+    "Pay by card, GCash or bank transfer",
+    "Receive your voucher and share your WhatsApp number",
+    "Get the driver's name and plate number by 5 PM the day before",
+    "Driver waits at the green-plate pickup area"
+   ],
+   "info": [
+    "Free waiting: 90 minutes from actual landing",
+    "Vehicle: Alphard (up to 6) or HiAce van (up to 9)",
+    "Luggage: Alphard fits 4 large suitcases",
+    "Route: Haneda to Tokyo, same rate both ways"
+   ],
+   "know": [
+    "20% surcharge in January, July, August, December, Oct 1–10 and Chinese New Year",
+    "Big flight delays may mean a different driver",
+    "Drivers speak simple English; support in English and Tagalog",
+    "Larger vans and buses on request"
+   ],
+   "inclusions": [
+    "Private vehicle and driver",
+    "Fuel, tolls and standard parking",
+    "90 minutes free airport waiting"
+   ],
+   "exclusions": [
+    "Extra stops or waiting beyond 90 minutes",
+    "Child seats",
+    "Meet-and-greet unless added"
+   ],
+   "rates": [
+    "Alphard or similar: PHP 4,480 per way, per vehicle",
+    "HiAce van or similar: PHP 5,850 per way, per vehicle",
+    "Meet-and-greet: PHP 1,100"
+   ],
+   "priceText": "₱4,480",
+   "priceNote": "From, per vehicle"
   },
   {
    "id": "narita-to-tokyo-private-airport-transfers",
@@ -4953,11 +5820,47 @@
    "destination": "Japan",
    "duration": "Ask for details",
    "price": null,
-   "blurb": "",
+   "blurb": "Private door-to-door transfers between Narita Airport and Tokyo in a luxury MPV or van. Includes 90 minutes of free airport waiting, with optional meet-and-greet.",
    "image": "https://triphappy.ph/wp-content/uploads/2025/09/narita-to_from-tokyo-private-transfers-1.png",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2025/09/narita-to_from-tokyo-private-transfers-1.png"
-   ]
+   ],
+   "steps": [
+    "Send your date, flight details and hotel address",
+    "Pay by card, GCash or bank transfer",
+    "Receive your voucher and share your WhatsApp number",
+    "Get the driver's name and plate number by 5 PM the day before",
+    "Driver waits at the green-plate pickup area"
+   ],
+   "info": [
+    "Free waiting: 90 minutes from actual landing",
+    "Vehicle: Toyota Alphard (up to 6) or HiAce (up to 9)",
+    "Route: Narita to Tokyo, same rate both ways"
+   ],
+   "know": [
+    "20% surcharge in January, July, August, December, Oct 1–10 and Chinese New Year",
+    "Big flight delays may mean a different driver",
+    "Drivers speak simple English; support in English and Tagalog",
+    "Larger vans and buses on request"
+   ],
+   "inclusions": [
+    "Private vehicle and driver",
+    "Fuel, tolls and standard parking",
+    "90 minutes free airport waiting"
+   ],
+   "exclusions": [
+    "Extra stops",
+    "Waiting beyond 90 minutes",
+    "Child seats",
+    "Meet-and-greet unless added"
+   ],
+   "rates": [
+    "Alphard or similar: PHP 7,650 per way, per vehicle",
+    "HiAce van or similar: PHP 10,500 per way, per vehicle",
+    "Meet-and-greet: PHP 1,100"
+   ],
+   "priceText": "₱7,650",
+   "priceNote": "From, per vehicle"
   },
   {
    "id": "taiwan-tour-packages-2026-manila",
@@ -4966,9 +5869,9 @@
    "rank": 100,
    "name": "Taiwan Tour Packages 2026",
    "destination": "Taiwan",
-   "duration": "Ask for details",
+   "duration": "3D2N to 5D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "Shared Taiwan tour packages covering Taipei and Taichung, with itineraries that vary by departure city and airline. Packages from Manila, Cebu and Clark include guided sightseeing, hotels and transfers.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/taipei-101.webp",
    "departs": "Out of Manila, Cebu or Clark",
    "gallery": [
@@ -4980,7 +5883,48 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/yehliu7.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/yehliu6.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/yehliu5.webp"
-   ]
+   ],
+   "steps": [
+    "Sample 4D3N, Day 1: Arrive Taoyuan; Taichung flower garden, Sun Moon Lake cruise, tea garden, night market",
+    "Day 2: Taipei: Shilin Residence, Liberty Square honor guard, Taipei 101 (outside), Ximending",
+    "Day 3: Yehliu Geopark, Shifen Waterfall, Shifen Old Street and sky lantern release",
+    "Day 4: Flight home"
+   ],
+   "info": [
+    "Duration: 3D2N to 5D4N",
+    "Departs: Manila, Cebu or Clark",
+    "Airline: AirAsia, EVA Air, Starlux or Cebu Pacific, by package",
+    "Dates: 2026-2027 departures; many dates sold out"
+   ],
+   "know": [
+    "Shared seat-in-coach tours; private or custom on request",
+    "Sun Moon Lake is only in selected itineraries",
+    "Some fares are hand-carry only; confirm baggage before booking",
+    "Departures depend on airline confirmation and minimum passengers"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Twin-sharing hotel",
+    "Daily hotel breakfast",
+    "Listed sightseeing",
+    "English-speaking guide",
+    "Basic travel insurance"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Checked baggage if not in the fare",
+    "PH travel tax",
+    "Tips"
+   ],
+   "rates": [
+    "From Manila, Taiwan 3D2N: USD 468 per person",
+    "From Clark, Taiwan 4D3N (EVA Air): USD 499 per person",
+    "From Manila, Fascinating Taiwan 4D3N (EVA Air): USD 559 per person",
+    "From Cebu, Taiwan 5D4N: USD 659 per person",
+    "From Manila, Taipei + Taichung 4D3N: PHP 27,988 per person"
+   ],
+   "priceText": "US$468",
+   "priceNote": "From, per person"
   },
   {
    "id": "danang-private-tours-hoi-an-ba-na-hills-golden-bridge-hue",
@@ -4989,9 +5933,9 @@
    "rank": 101,
    "name": "Danang Private Tours (Hoi An, Ba Na Hills, Golden Bridge, Hue)",
    "destination": "Vietnam",
-   "duration": "Ask for details",
+   "duration": "3D2N, 4D3N or 5D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "Private Danang tours with your own guide and vehicle, covering Hoi An, Ba Na Hills, the Golden Bridge and optionally Hue. Choose 3-star or 4-star hotels; great for families, couples and small groups. Airfare is not included.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/05/golden-bridge-at-morning.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/05/golden-bridge-at-morning.webp",
@@ -5002,7 +5946,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/05/Love-Bridge.webp",
     "https://triphappy.ph/wp-content/uploads/2026/05/Ba-Na-Hills-SunWorld.webp",
     "https://triphappy.ph/wp-content/uploads/2026/05/marble-mountain-danang.webp"
-   ]
+   ],
+   "steps": [
+    "4D3N, Day 1: Airport transfer to a central Danang hotel",
+    "Day 2: Marble Mountain, coconut village boat ride, Hoi An night market",
+    "Day 3: Ba Na Hills cable car, Golden Bridge, Fantasy Park",
+    "Day 4: Danang city tour, airport transfer",
+    "3D2N: shorter version with Hoi An and Ba Na Hills",
+    "5D4N: adds a full day in Hue (Imperial Citadel, Thien Mu Pagoda, Hai Van Pass)"
+   ],
+   "info": [
+    "Duration: 3D2N, 4D3N or 5D4N",
+    "Type: Private tour with own vehicle and English-speaking guide",
+    "Hotels: 3-star or 4-star"
+   ],
+   "know": [
+    "Airfare not included; flights can be arranged",
+    "Filipino passport holders are generally visa-exempt for short stays",
+    "Check-in 2 PM, check-out 12 noon",
+    "Guide tips: USD 5 per person per day (1–6 pax) or USD 3 (7+ pax)",
+    "Itinerary may change due to weather or traffic"
+   ],
+   "inclusions": [
+    "Hotel (double, twin or triple sharing)",
+    "Private airport transfers",
+    "English-speaking guide",
+    "Entrance fees as listed",
+    "Local meals as listed",
+    "Ba Na Hills cable car where specified"
+   ],
+   "exclusions": [
+    "Airfare",
+    "Vietnam visa if required",
+    "Personal expenses",
+    "Travel insurance"
+   ],
+   "rates": [
+    "3D2N, 3-star, 2–3 pax: USD 350 per person",
+    "3D2N, 4-star, 2–3 pax: USD 370 per person",
+    "4D3N, 3-star, 2–3 pax: USD 495 per person",
+    "4D3N, 4-star, 2–3 pax: USD 520 per person",
+    "5D4N, 3-star, 2–3 pax: USD 520 per person"
+   ],
+   "priceText": "US$350",
+   "priceNote": "From, per person"
   },
   {
    "id": "hanoi-private-tours-sapa-ha-long-bay-ninh-binh",
@@ -5011,9 +5998,9 @@
    "rank": 102,
    "name": "Hanoi Private Tours (Sapa, Ha Long Bay, Ninh Binh)",
    "destination": "Vietnam",
-   "duration": "Ask for details",
+   "duration": "3D2N to 6D5N",
    "price": null,
-   "blurb": "",
+   "blurb": "Customizable private tours of Hanoi, Sapa, Ha Long Bay and Ninh Binh with your own guide and vehicle. Hotels range from 3-star to 5-star; flights from Manila are not included but can be arranged.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay1.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay1.webp",
@@ -5024,7 +6011,50 @@
     "https://triphappy.ph/wp-content/uploads/2026/05/sapa-catcat1-1.webp",
     "https://triphappy.ph/wp-content/uploads/2026/05/sapa-catcat2-1.webp",
     "https://triphappy.ph/wp-content/uploads/2026/05/halong-bay3-room.webp"
-   ]
+   ],
+   "steps": [
+    "Sample 6D5N, Day 1: Airport pickup, Hanoi city tour",
+    "Day 2: Road trip to Sapa, Cat Cat Village",
+    "Day 3: Fansipan cable car, back to Hanoi",
+    "Day 4: Ha Long Bay overnight cruise with cave visit and kayaking",
+    "Day 5: Cruise back to port, return to Hanoi",
+    "Day 6: Airport transfer",
+    "Shorter 3D2N to 5D4N options on request"
+   ],
+   "info": [
+    "Duration: 3D2N to 6D5N",
+    "Departs: any date you choose",
+    "Type: Private, with dedicated guide and vehicle"
+   ],
+   "know": [
+    "Philippine passport holders are currently visa-free for Vietnam",
+    "Tips: about USD 5 per person per day for small groups",
+    "Rates vary by group size, hotel category and dates",
+    "Ask for an exact quote before booking"
+   ],
+   "inclusions": [
+    "Hotel (double, twin or triple sharing)",
+    "Private airport transfers",
+    "English-speaking guide",
+    "Entrance fees",
+    "Meals as listed",
+    "Daily bottled water"
+   ],
+   "exclusions": [
+    "Airfare",
+    "Vietnam visa if applicable",
+    "Guide and driver tips",
+    "Personal expenses"
+   ],
+   "rates": [
+    "3D2N Hanoi + Ha Long Bay, 3-star, 2–3 pax: USD 350 per person",
+    "4D3N Hanoi + Ha Long Cruise, 3-star, 2–3 pax: USD 430 per person",
+    "4D3N Hanoi + Ha Long + Ninh Binh, 4-star, 2–3 pax: USD 540 per person",
+    "5D4N Hanoi + Sapa + Fansipan, 3-star, 2–3 pax: USD 680 per person",
+    "6D5N Hanoi + Sapa + Ha Long Cruise, 4-star, 2–3 pax: USD 845 per person"
+   ],
+   "priceText": "US$350",
+   "priceNote": "From, per person"
   },
   {
    "id": "southern-vietnam-saigon-tour-packages",
@@ -5033,9 +6063,9 @@
    "rank": 103,
    "name": "Southern Vietnam (Saigon) Tour Packages",
    "destination": "Vietnam",
-   "duration": "Ask for details",
+   "duration": "7 days 5 nights",
    "price": null,
-   "blurb": "",
+   "blurb": "Combines Saigon's city life, Mui Ne's sand dunes and Nha Trang's coastline in one trip. Shared group tours depart from Manila; private or custom tours are available on request.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/central-post-office-vietnam-scaled.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/01/central-post-office-vietnam-scaled.webp",
@@ -5046,7 +6076,40 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/fairy-stream-vietnam.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/ho-min-city-hall.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/Red-Sand-Dunes-%E2%80%93-Mui-Ne.webp"
-   ]
+   ],
+   "steps": [
+    "Saigon: city landmarks and colonial heritage",
+    "Mui Ne: red sand dunes and coastline",
+    "Nha Trang: beach time",
+    "Long bus transfers between cities"
+   ],
+   "info": [
+    "Duration: 7 days 5 nights",
+    "Departs: Manila",
+    "Airline: Cebu Pacific, hand-carry only",
+    "Type: shared seat-in-coach tour"
+   ],
+   "know": [
+    "The current package is not available; ask TripHappy for new dates or a private tour",
+    "Only daily breakfast is included; other meals depend on the itinerary",
+    "Departures may need minimum passengers",
+    "Prices vary by travel date"
+   ],
+   "inclusions": [
+    "Round-trip airfare (Cebu Pacific, hand-carry)",
+    "Twin-sharing hotel",
+    "Daily breakfast",
+    "English-speaking guide",
+    "Coach transfers",
+    "Listed entrance fees"
+   ],
+   "exclusions": [
+    "PH travel tax",
+    "Tips",
+    "Single supplement",
+    "Optional tours"
+   ],
+   "rates": []
   },
   {
    "id": "danang-shared-tour-packages",
@@ -5055,9 +6118,9 @@
    "rank": 104,
    "name": "Danang Shared Tour Packages",
    "destination": "Vietnam",
-   "duration": "Ask for details",
+   "duration": "5D3N or 6D4N",
    "price": null,
-   "blurb": "",
+   "blurb": "Danang blends modern city life, culture and scenic landmarks, and is a favorite of Filipino travelers. Shared packages cover Ba Na Hills, the Golden Bridge and Hoi An; private tours on request.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/01/danang-bana-hills.webp",
    "gallery": [
     "https://triphappy.ph/wp-content/uploads/2026/01/danang-bana-hills.webp",
@@ -5068,7 +6131,47 @@
     "https://triphappy.ph/wp-content/uploads/2026/01/Dragon-Bridge-Cau-Rong-%E2%80%93-Da-Nang.jpg",
     "https://triphappy.ph/wp-content/uploads/2026/01/French-Village-at-Sun-World-Ba-Na-Hills-%E2%80%93-Da-Nang.webp",
     "https://triphappy.ph/wp-content/uploads/2026/01/Da-Nang-Vietnam-scaled.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Son Tra Peninsula and Lady Buddha, coconut boat ride, Hoi An Ancient Town",
+    "Day 2: Ba Na Hills cable car, French Village, Golden Bridge",
+    "Day 3: APEC Park, Da Nang Cathedral (Pink Church)",
+    "Day 4: Cham Museum, Dragon Bridge, Love Bridge",
+    "Day 5: Hai Van Pass and Lang Co Beach",
+    "Day 6: Flight to Manila"
+   ],
+   "info": [
+    "Duration: 5D3N or 6D4N",
+    "Departs: Manila (Cebu and Davao currently unavailable)",
+    "Airline: charter or commercial",
+    "Dates: 2026-2027 departures, some sold out"
+   ],
+   "know": [
+    "Shared seat-in-coach tours; private on request",
+    "Departures depend on airline confirmation and minimum passengers",
+    "Prices vary by date and seats left",
+    "Bring walking shoes and sun protection"
+   ],
+   "inclusions": [
+    "Roundtrip airfare",
+    "Hotel",
+    "Daily breakfast",
+    "Tours and transfers in the itinerary",
+    "English-speaking guide"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Tips",
+    "Optional tours",
+    "Travel insurance"
+   ],
+   "rates": [
+    "Danang Charter 5D3N: PHP 22,888 per person",
+    "Danang 6D4N: PHP 23,888 per person",
+    "Rose Danang Charter 6D4N: PHP 24,888 per person"
+   ],
+   "priceText": "₱22,888",
+   "priceNote": "From, per person"
   },
   {
    "id": "manila-to-japan-cruise-adora-manila",
@@ -5077,9 +6180,9 @@
    "rank": 105,
    "name": "Manila to Japan Cruise (Adora)",
    "destination": "Cruise",
-   "duration": "Ask for details",
+   "duration": "7 days 6 nights",
    "price": null,
-   "blurb": "",
+   "blurb": "A 7-day, 6-night roundtrip cruise from Manila to Miyakojima and Naha (Okinawa), Japan, aboard the Adora Mediterranea, with no Japan visa needed. Full-board meals, shows, pools and optional shore excursions for families, couples and seniors.",
    "image": "https://triphappy.ph/wp-content/uploads/2026/07/Cruise-Ship-Exterior-at-Sea.webp",
    "departs": "Out of Manila",
    "gallery": [
@@ -5091,7 +6194,51 @@
     "https://triphappy.ph/wp-content/uploads/2026/07/interior-cabin.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/oceanview-cabin.webp",
     "https://triphappy.ph/wp-content/uploads/2026/07/Main-Dining-Hall.webp"
-   ]
+   ],
+   "steps": [
+    "Day 1: Manila: check in at the port and set sail",
+    "Day 2: At sea: buffets, theme parties, shows and pools",
+    "Day 3: Miyakojima, Japan: viewpoints, beaches and Don Quijote shopping",
+    "Day 4: Naha, Okinawa: Shuri Castle, Kokusai Street, Okinawa World",
+    "Days 5-6: At sea: entertainment and dining",
+    "Day 7: Manila: breakfast and disembark"
+   ],
+   "info": [
+    "Duration: 7 days 6 nights",
+    "Departs: Manila Port",
+    "Ship: Adora Mediterranea",
+    "Dates: Dec 21-27, 2026"
+   ],
+   "know": [
+    "Marketed as visa-free for Japan",
+    "Port charge of USD 150 per person not included",
+    "Japan arrival tax about USD 20",
+    "Cruise gratuities are paid onboard",
+    "Travel insurance recommended"
+   ],
+   "inclusions": [
+    "Roundtrip cruise ticket",
+    "6 nights cabin",
+    "Full-board meals",
+    "Daily shows and entertainment",
+    "Pools, fitness center and kids' water park"
+   ],
+   "exclusions": [
+    "PH travel tax",
+    "Travel insurance",
+    "Port charge: USD 150",
+    "Japan arrival tax: about USD 20"
+   ],
+   "rates": [
+    "Interior, twin sharing: USD 988 per guest",
+    "Oceanview, twin sharing: USD 1,088 per guest",
+    "Balcony, twin sharing: USD 1,288 per guest",
+    "Balcony Suite: USD 1,588 per guest",
+    "Grand Balcony Suite: USD 1,888 per guest",
+    "3rd guest in interior cabin: USD 399"
+   ],
+   "priceText": "US$988",
+   "priceNote": "From, per person"
   }
  ]
 }
