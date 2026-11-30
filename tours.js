@@ -36,7 +36,7 @@ const okImg = (u) => (/^https:\/\//.test(u || "") || /^\/tour-img\/[\w.-]+$/.tes
 const strList = (a, n = 40) => (Array.isArray(a) ? a.filter((x) => typeof x === "string").slice(0, n) : []);
 
 function publicTour(t) {
-  return { id: t.id, type: t.type, rank: t.rank, name: t.name, destination: t.destination, duration: t.duration,
+  return { id: t.id, type: t.type, rank: t.rank, region: t.region || "", name: t.name, destination: t.destination, duration: t.duration,
     price: typeof t.price === "number" ? t.price : null, blurb: t.blurb, image: okImg(t.image), sample: !!t.sample,
     priceText: t.priceText || "", wasText: t.wasText || "", priceNote: t.priceNote || "", departs: t.departs || "", poster: okImg(t.poster),
     badges: strList(t.badges, 6), dates: strList(t.dates, 40), inclusions: strList(t.inclusions), exclusions: strList(t.exclusions), childRates: strList(t.childRates, 6),
