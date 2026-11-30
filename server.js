@@ -3600,6 +3600,19 @@ app.post("/whatsapp/webhook", async (req, res) => {
       const v = change.value || {};
       const names = {};
       (v.contacts || []).forEach((c) => { if (c.wa_id && c.profile && c.profile.name) names[c.wa_id] = c.profile.name; });
+      // Delivery receipts: Meta can accept a reply and still fail to deliver it later.
+      // Show failures in the Admin Console chat and alert the admin, so "customer says no reply" is visible.
+      for (const s of v.statuses || []) {
+        if (s.status !== "failed" || !s.recipient_id) continue;
+        const key = "fail:" + s.id;
+        if (waSeen.has(key)) continue; waSeen.add(key);
+        const e = (s.errors && s.errors[0]) || {};
+        const why = `${e.code || "?"} ${e.title || ""}${e.error_data && e.error_data.details ? " — " + e.error_data.details : ""}`.trim();
+        const psid = "wa" + String(s.recipient_id).replace(/\D/g, "");
+        console.error("[whatsapp] NOT DELIVERED to", psid, why);
+        recordChat(psid, true, `(⚠️ NOT DELIVERED to customer: ${why})`, "system");
+        notifyAdmin({ title: "WhatsApp message NOT delivered", message: `To +${psid.slice(2)}: ${why}`, tags: "warning", priority: 4 }).catch(() => {});
+      }
       for (const m of v.messages || []) {
         if (!m.id || waSeen.has(m.id)) continue;
         waSeen.add(m.id); if (waSeen.size > 2000) waSeen.delete(waSeen.values().next().value);
