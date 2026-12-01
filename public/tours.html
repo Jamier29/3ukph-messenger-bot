@@ -380,7 +380,7 @@ footer a{color:#fff}
     if(tours.length){$('toursBlock').classList.remove('hidden');
       var types=['Local','International'].filter(function(k){return tours.some(function(t){return t.type===k})});
       document.querySelectorAll('[data-f]').forEach(function(x){var k=x.getAttribute('data-f');x.classList.toggle('hidden',types.indexOf(k)<0);x.setAttribute('aria-pressed',k===types[0])});
-      filter=types[0]||'Local';renderRegions();render();
+      var wantType=qs.get('type');filter=(wantType&&types.indexOf(wantType)>=0)?wantType:(types[0]||'Local');document.querySelectorAll('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===filter)});renderRegions();render();
       var want=qs.get('tour');if(want&&tours.some(function(t){return t.id===want})){var w=tours.filter(function(t){return t.id===want})[0];if(w.type!==filter){filter=w.type;document.querySelectorAll('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-f')===filter)});renderRegions();render()}hasDetails(w)?details(want):open(want)}}
     else $('soonBlock').classList.remove('hidden');
   }).catch(function(){$('soonBlock').classList.remove('hidden')});
