@@ -11,7 +11,7 @@
 // before the agency contacts the guest. On submit we:
 //   1. save it (Redis: tours:inq:<ref>, list tours:inq:list)
 //   2. push + email the owner
-//   3. email the agency, only if TOURS_PARTNER_EMAIL is set (comma-separated)
+//   3. email the agency: TOURS_PARTNER_EMAIL (comma-separated) if set, else partnerEmails in tours-data.json
 //   4. email the guest a confirmation with their Ref ID
 //   5. add a row to the Google Sheet tracker, if TOURS_SHEET_WEBHOOK is set
 //      (an Apps Script web app inside the sheet; TOURS_SHEET_SECRET must match the script)
@@ -124,7 +124,7 @@ function install(app, { redis, hasDb, mailer, notifyAdmin, requireAdmin, express
         mailer.sendRaw({ to: ownerEmail(), subject: `Tour inquiry ${ref}: ${tourName}`,
           html: `<p>New tour inquiry from 3ukph.com/tours.</p>${table}<p>Tracker: add or check this Ref ID in the TripHappy tracker sheet.</p>`, text }).catch((e) => console.error("[tours] owner email:", e.message));
 
-        const partner = String(process.env.TOURS_PARTNER_EMAIL || "").split(",").map((s) => s.trim()).filter((s) => mailer.validEmail(s));
+        const partner = String(process.env.TOURS_PARTNER_EMAIL || (data.partnerEmails || []).join(",")).split(",").map((s) => s.trim()).filter((s) => mailer.validEmail(s));
         for (const to of partner) {
           mailer.sendRaw({ to, subject: `New guest from 3UK Philippines (${ref}): ${tourName}`,
             html: `<p>Hi ${esc(data.partner || "team")},</p><p>A 3UK Philippines customer would like to book a tour. Please contact them to finalize the itinerary and date, and quote <b>Ref ID ${esc(ref)}</b> in the tracker when the booking is confirmed.</p>${table}<p>Thank you!<br>3UK Philippines · admin@3ukph.com</p>`,
