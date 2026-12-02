@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>3UK Philippines Admin Console</title>
+<link rel="icon" href="/favicon.png">
+<link rel="manifest" href="/admin/app/manifest.webmanifest?v=2">
+<meta name="theme-color" content="#0e2578">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="3UK Admin">
+<link rel="apple-touch-icon" href="/admin/app/icon-192.png">
+<style>
+  :root { --navy:#0e2578; --red:#d61c28; --gold:#e8b028; --bg:#f4f6fb; --card:#fff; --line:#e3e7f0; --muted:#5b6478; --ok:#1e8e3e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:#151a2d; }
+  header { background:var(--navy); color:#fff; padding:14px 20px; display:flex; align-items:center; gap:12px; }
+  header img { width:40px; height:40px; border-radius:50%; background:#fff; }
+  header h1 { font-size:18px; margin:0; }
+  header small { display:block; opacity:.8; font-weight:400; font-size:12px; }
+  main { max-width:1100px; margin:0 auto; padding:20px 16px 40px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin-bottom:16px; }
+  .msg img.media { display:block; max-width:240px; max-height:320px; border-radius:10px; margin:2px 0 4px; cursor:zoom-in; background:#e9edf5; min-height:60px; min-width:80px; }
+  .msg .dl { display:inline-block; font-size:12px; font-weight:600; margin:0 0 4px; color:inherit; opacity:.9; text-decoration:underline; cursor:pointer; }
+  .attach { display:flex; align-items:center; gap:12px; margin-top:8px; padding:8px; border:1px dashed var(--navy); border-radius:10px; background:#eef1fb; }
+  .attach img { width:72px; height:72px; object-fit:contain; background:#fff; border-radius:8px; border:1px solid var(--line); }
+  .attach .info { flex:1; font-size:13px; color:var(--muted); }
+  .attach .info b { color:#151a2d; display:block; font-size:14px; }
+  .dropping textarea { outline:3px dashed var(--navy); outline-offset:2px; }
+  .msg .tr { display:block; margin-top:6px; padding-top:6px; border-top:1px dashed rgba(0,0,0,.2); font-size:13px; opacity:.85; }
+  .msg.out .tr { border-top-color:rgba(255,255,255,.35); }
+  .step { display:inline-block; background:var(--gold); color:var(--navy); font-weight:700; font-size:12px; border-radius:20px; padding:3px 10px; margin-bottom:6px; }
+  h2 { font-size:17px; margin:2px 0 4px; color:var(--navy); }
+  .help { color:var(--muted); font-size:13px; margin:0 0 12px; line-height:1.45; }
+  table.ledger { width:100%; border-collapse:collapse; font-size:14px; }
+  table.ledger th, table.ledger td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  table.ledger td.num, table.ledger th.num { text-align:right; white-space:nowrap; }
+  .member { padding:10px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; cursor:pointer; }
+  .member:hover { background:#f8fafc; }
+  input[type=number], input[type=text] { border:1px solid var(--line); border-radius:10px; padding:9px 10px; font:inherit; }
+  select { border:1px solid var(--line); border-radius:10px; padding:9px 10px; font:inherit; background:#fff; }
+  input[type=password], textarea { width:100%; border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; }
+  textarea { min-height:80px; resize:vertical; }
+  button { font:inherit; font-weight:600; border:0; border-radius:10px; padding:10px 16px; cursor:pointer; background:var(--navy); color:#fff; }
+  button.red { background:var(--red); }
+  button.ghost { background:#eef1f8; color:var(--navy); }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .page { display:flex; gap:14px; align-items:center; }
+  .page img { width:64px; height:64px; border-radius:50%; border:1px solid var(--line); }
+  .badge { display:inline-block; font-size:12px; font-weight:600; border-radius:20px; padding:3px 10px; }
+  .badge.ok { background:#e6f4ea; color:var(--ok); }
+  .badge.paused { background:#fdecea; color:var(--red); }
+  .grid { display:grid; grid-template-columns: 320px 1fr; gap:16px; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  .conv { border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-bottom:8px; cursor:pointer; }
+  .conv:hover { border-color:var(--navy); }
+  .conv.active { border-color:var(--navy); background:#eef1fb; }
+  .conv b { display:block; }
+  .conv span { color:var(--muted); font-size:12px; }
+  /* Long lists scroll inside their own box so the page stays short. */
+  .scrollbox { overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; border:1px solid var(--line); border-radius:10px; padding:8px; }
+  .scrollbox::-webkit-scrollbar { width:8px; } .scrollbox::-webkit-scrollbar-thumb { background:#c3c9da; border-radius:8px; }
+  #convList, #memberList { max-height:640px; }   /* about 10 customers / resellers */
+  #poList { max-height:520px; }
+  #kitPosts { max-height:560px; }                 /* scrolls once there are 2 posts */
+  #kitLib { max-height:360px; } #kitResellers { max-height:420px; }
+  .thread { height:340px; overflow-y:auto; background:#f7f8fc; border:1px solid var(--line); border-radius:10px; padding:12px; display:flex; flex-direction:column; gap:6px; margin-bottom:12px; }
+  .msg { max-width:78%; padding:8px 12px; border-radius:16px; font-size:14px; line-height:1.35; white-space:pre-wrap; }
+  .msg.in { align-self:flex-start; background:#e9ebf1; }
+  .msg.out { align-self:flex-end; background:#0a7cff; color:#fff; }
+  .msg small { display:block; font-size:10px; opacity:.7; margin-top:3px; }
+  .status { font-size:13px; margin-top:8px; }
+  .status.ok { color:var(--ok); } .status.err { color:var(--red); }
+  .hidden { display:none !important; }
+</style>
+</head>
+<body>
+<header>
+  <img src="/logo.png" alt="3UK Philippines logo">
+  <h1>3UK Philippines Admin Console<small>Messenger &amp; WhatsApp chats, resellers and wallets</small></h1>
+  <span style="margin-left:auto;display:flex;gap:8px">
+    <button class="ghost" id="installBtn" title="Install the Admin Console as an app on this device" style="background:#fff">⬇ Install app</button>
+    <button class="ghost hidden" id="logoutBtn" title="Sign out on this device" style="background:#fff">Sign out</button>
+  </span>
+</header>
+<div id="installHelp" class="hidden" style="background:#fff8e1;border-bottom:1px solid #f0d58a;padding:12px 20px;font-size:14px;line-height:1.5">
+  <b>How to install the Admin Console as an app</b>
+  <ul style="margin:6px 0 6px 18px;padding:0">
+    <li><b>Android (Chrome):</b> tap the <b>⋮</b> menu (top right) → <b>Add to Home screen</b> → <b>Install</b>. If you only see "Create shortcut", wait 30 seconds on this page, reload once, then try again.</li>
+    <li><b>iPhone (Safari):</b> tap the <b>Share</b> button → <b>Add to Home Screen</b> → <b>Add</b>.</li>
+    <li>If you opened this link from Messenger, Facebook or another app, open it in <b>Chrome</b> (or Safari) first: ⋮ → <b>Open in Chrome</b>. In-app browsers can't install apps.</li>
+    <li>If you installed it before and deleted it, Chrome may hide the Install option for a while; use <b>Add to Home screen</b> from the menu.</li>
+  </ul>
+  <button class="ghost" id="installHelpClose">Got it</button>
+</div>
+
+<main>
+  <!-- Login -->
+  <section class="card" id="loginCard">
+    <span class="step">Sign in</span>
+    <h2>Admin sign-in</h2>
+    <p class="help">Only the page owner can use this console. Enter the admin key to continue.</p>
+    <div class="row">
+      <input type="password" id="keyInput" placeholder="Admin key" style="max-width:340px" autocomplete="current-password">
+      <button id="loginBtn" title="Sign in to the admin console">Sign in</button>
+    </div>
+    <div class="status" id="loginStatus"></div>
+  </section>
+
+  <div id="app" class="hidden">
+    <!-- Step 1: connected Page -->
+    <section class="card">
+      <span class="step">Step 1</span>
+      <h2>Connected Facebook Page</h2>
+      <p class="help">This is the Facebook Page this app sends and receives Messenger messages for (asset connected through the Messenger API with the pages_messaging permission).</p>
+      <div class="page" id="pageBox">Loading…</div>
+    </section>
+
+    <div class="grid">
+      <!-- Step 2: conversations -->
+      <section class="card">
+        <span class="step">Step 2</span>
+        <h2>Choose a conversation</h2>
+        <p class="help">Recent customers who messaged the Page (since the server last restarted). Click one to open the chat.</p>
+        <div class="row" style="margin-bottom:10px"><button class="ghost" id="refreshBtn" title="Reload the list of conversations">↻ Refresh</button></div>
+        <div id="convList" class="scrollbox">Loading…</div>
+      </section>
+
+      <!-- Step 3: send -->
+      <section class="card">
+        <span class="step">Step 3</span>
+        <h2>Send a reply</h2>
+        <p class="help">Type a message and click <b>Send</b>. To send the eSIM QR code or any picture, tap <b>📎 Image</b> (or paste / drag the image here); your typed message goes with it. Tap <b>⬇ Download</b> under any image in the chat to save it. While an admin is replying, the AI assistant pauses in this chat; click <b>Resume AI assistant</b> to turn it back on.</p>
+        <div class="row" style="justify-content:space-between;margin-bottom:8px">
+          <b id="chatTitle">No conversation selected</b>
+          <span id="botBadge"></span>
+        </div>
+        <div class="thread" id="thread"><span class="help">Select a conversation in Step 2.</span></div>
+        <textarea id="msgInput" placeholder="Type your reply to the customer…" disabled></textarea>
+        <label class="hidden" id="trRow" style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px">
+          <input type="checkbox" id="trChk" checked> 🌐 Type in English, send in <b id="trLang"></b> (auto-translate)
+        </label>
+        <div class="attach hidden" id="attachBox">
+          <img id="attachPrev" alt="Image to send">
+          <div class="info"><b id="attachName">image</b><span id="attachInfo"></span><br>Your message above (if any) is sent with the image.</div>
+          <button class="ghost" id="attachRemove" type="button" title="Remove this image">✕ Remove</button>
+        </div>
+        <input type="file" id="imgFile" accept="image/png,image/jpeg,image/webp" class="hidden">
+        <div class="row" style="margin-top:10px">
+          <button class="ghost" id="imgBtn" disabled type="button" title="Attach an image (eSIM QR code, receipt). You can also paste or drag an image here.">📎 Image</button>
+          <button class="red" id="sendBtn" disabled title="Send this message to the customer's Messenger">Send to Messenger</button>
+          <button class="ghost hidden" id="resumeBtn" title="Let the AI assistant answer this customer again">Resume AI assistant</button>
+        </div>
+        <div class="status" id="sendStatus"></div>
+        <div class="row hidden" id="resellerRow" style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
+          <b>Reseller:</b>
+          <select id="tierSelect" title="Approve this customer as a reseller">
+            <option value="none">Not a reseller</option>
+            <option value="starter">Starter (cost +25%)</option>
+            <option value="gold">Gold (wallet, cost +20%)</option>
+          </select>
+          <button class="ghost" id="tierBtn" title="Save reseller status for this customer">Save</button>
+        </div>
+        <div class="status" id="tierStatus"></div>
+        <div class="hidden" id="esimBox" style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
+          <b>📶 This customer's eSIMs</b> <span class="help" id="esimApi"></span>
+          <div id="esimList" class="help" style="margin:8px 0">Loading…</div>
+          <div class="row" style="gap:6px">
+            <input type="text" id="esimIccid" placeholder="ICCID (89…)" inputmode="numeric" style="max-width:220px">
+            <input type="text" id="esimPlan" placeholder="Plan, e.g. Europe 20GB 30 days" style="max-width:240px">
+            <input type="text" id="esimEmail" placeholder="Email (optional)" style="max-width:200px">
+            <button class="ghost" id="esimAddBtn" title="Save this eSIM under the customer">Save eSIM</button>
+          </div>
+          <div class="status" id="esimStatus"></div>
+        </div>
+        <div class="hidden" id="dlvBox" style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px">
+          <b>🚀 Deliver eSIM (1-tap)</b>
+          <p class="help" style="margin:4px 0 8px">Check the payment in your GCash/bank app first. Then tap <b>Buy &amp; send eSIM</b>: it buys the eSIM on eSIMCard, sends the QR code and install links to the customer, and saves the ICCID.</p>
+          <div id="dlvOrder" class="help" style="margin-bottom:8px"></div>
+          <div class="row" style="gap:6px">
+            <input type="text" id="dlvSearch" placeholder="Change plan: e.g. europe 20gb 30" style="max-width:260px">
+            <select id="dlvPick" style="max-width:360px"><option value="">— search to change the plan —</option></select>
+          </div>
+          <div id="dlvCheck" class="help" style="margin:8px 0"></div>
+          <div class="row"><label style="display:flex;align-items:center;gap:6px">How many <input type="number" id="dlvQty" min="1" max="10" value="1" style="width:70px"></label><button class="red" id="dlvBtn" disabled>Buy &amp; send eSIM</button></div>
+          <div class="status" id="dlvStatus"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Pending orders + WhatsApp follow-ups -->
+    <section class="card">
+      <span class="step">Pending orders</span>
+      <h2>Unpaid orders &amp; follow-ups</h2>
+      <p class="help">Customers who ordered but haven't been delivered yet (last 7 days). On WhatsApp, the assistant sends <b>one</b> friendly follow-up if a customer goes quiet after getting a price or ordering, only inside WhatsApp's free 24-hour window, never after "no / later", and never while you're replying.</p>
+      <div class="row" style="margin-bottom:10px">
+        <label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="fuOn"> WhatsApp auto follow-up</label>
+        <label style="display:flex;align-items:center;gap:6px">after <input type="number" id="fuHours" min="1" max="20" style="width:70px"> hours of silence</label>
+        <button class="ghost" id="fuSave">Save</button>
+        <button class="ghost" id="poRefresh">Refresh list</button>
+      </div>
+      <div class="status" id="fuStatus"></div>
+      <div id="poList" class="help scrollbox">Loading…</div>
+    </section>
+
+
+    <!-- Referral partners -->
+    <section class="card">
+      <span class="step">Partners</span>
+      <h2>Partner sales &amp; commission</h2>
+      <p class="help">Paid orders from customers who came through a partner's link or code (e.g. TRIPHAPPY). Commission is computed on the amount paid. Resellers' own orders are not counted.</p>
+      <div class="row" style="margin-bottom:10px">
+        <label style="display:flex;align-items:center;gap:6px">Month <input type="month" id="ptMonth" style="max-width:170px"></label>
+        <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="ptAll"> All time</label>
+        <button class="ghost" id="ptLoad">Show</button>
+        <button class="ghost" id="ptCsv">⬇ Download CSV</button>
+      </div>
+      <div class="status" id="ptStatus"></div>
+      <div id="ptList" class="help scrollbox">Loading…</div>
+    </section>
+
+    <!-- TripHappy tour rates -->
+    <section class="card">
+      <span class="step">Tours</span>
+      <h2>TripHappy tour rates &amp; our earning</h2>
+      <p class="help">Published rate (what the guest pays) vs. B2B rate (TripHappy's partner rate). The difference is 3UK's earning per guest. Private: never shown on the website.</p>
+      <div class="row" style="margin-bottom:10px"><input id="trFind" placeholder="Search a tour, e.g. Oslob, Bohol" style="max-width:260px"><button class="ghost" id="trLoad">Show</button></div>
+      <div id="trList" class="help scrollbox">Tap Show.</div>
+    </section>
+
+    <!-- Affiliates -->
+    <section class="card">
+      <span class="step">Affiliates</span>
+      <h2>Affiliate program</h2>
+      <p class="help">People who signed up at 3ukph.com/affiliate. They earn their commission % on paid orders from customers they bring (not their own orders). Pay balances of ₱500+ monthly by GCash/Maya, then tap "Mark paid" (they get an email). Pause an affiliate to stop new commissions.</p>
+      <div class="row" style="margin-bottom:10px">
+        <label style="display:flex;align-items:center;gap:6px">Month <input type="month" id="afMonth" style="max-width:170px"></label>
+        <button class="ghost" id="afLoad">Show</button>
+        <button class="ghost" id="afCsv">⬇ Payout list CSV</button>
+      </div>
+      <div class="status" id="afStatus"></div>
+      <div id="afList" class="help scrollbox">Loading…</div>
+    </section>
+
+    <!-- Morning brief + customers -->
+    <section class="card">
+      <span class="step">Brief &amp; customers</span>
+      <h2>Morning brief and customer list</h2>
+      <p class="help">The morning brief arrives every day at 7:00 AM (Manila) by phone push and email: yesterday's sales and profit, this month so far, and what needs you. Every Monday the weekly report also shows which source (Meta ad, partner, organic chat) brought new chats and sales, plus the top destinations. The customer list collects every buyer email we know. People marked "unsubscribed" must be left out of promotions.</p>
+      <div class="row" style="margin-bottom:10px">
+        <button class="ghost" id="brPreview">Preview today's brief</button>
+        <button class="ghost" id="brSend">Send brief now</button>
+        <button class="ghost" id="wkPreview">📈 Weekly report</button>
+        <button class="ghost" id="cuLoad">Show customers</button>
+        <button class="ghost" id="cuCsv">⬇ Customers CSV</button>
+      </div>
+      <div class="row" style="margin-bottom:10px">
+        <label style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="remOn"> Send "Running low on data?" emails (daily, 10 AM)</label>
+        <button class="ghost" id="remDry">Who would get it now?</button>
+        <a class="ghost" id="remPrev" href="#" style="text-decoration:none">See the email</a>
+      </div>
+      <div class="status" id="brStatus"></div>
+      <div id="brOut" class="help scrollbox" style="white-space:pre-wrap"></div>
+    </section>
+
+    <!-- Reseller Marketing Kit -->
+    <section class="card">
+      <span class="step">Marketing Kit</span>
+      <h2>Ready-to-post content for resellers</h2>
+      <p class="help">Click <b>Generate</b>: the Marketing AI picks one of our post images and writes a caption with real prices. Every reseller gets it with <b>their own name and contact</b> on the image and caption, so buyers inquire with them. <b>Send to resellers</b> sends it on WhatsApp to resellers who messaged in the last 24 hours (WhatsApp's rule); everyone can always see all posts on their private kit link.</p>
+      <div class="row" style="margin-bottom:10px">
+        <select id="kitLang" style="max-width:160px"><option value="taglish">Taglish</option><option value="english">English</option></select>
+        <button id="kitGen">✨ Generate post</button>
+        <button class="ghost" id="kitRefresh">Refresh</button>
+      </div>
+      <div class="status" id="kitStatus"></div>
+      <div id="kitPosts" class="help scrollbox">Loading…</div>
+      <details style="margin-top:12px"><summary><b>Kit image library</b> · add your new post images here</summary>
+        <p class="help">Upload a JPEG/PNG post image and describe it in a few words (e.g. "Japan winter trip, couple in snow"). It's added to every reseller's kit pool.</p>
+        <div class="row"><input type="file" id="kitFile" accept="image/*" style="max-width:240px"><input type="text" id="kitTopic" placeholder="What is this image about?" style="max-width:320px"><button class="ghost" id="kitUpload">Add image</button></div>
+        <div class="status" id="kitLibStatus"></div>
+        <div id="kitLib" class="help scrollbox"></div>
+      </details>
+      <details style="margin-top:8px"><summary><b>Resellers' kit links</b></summary><div id="kitResellers" class="help scrollbox"></div></details>
+    </section>
+    <!-- ICCID lookup -->
+    <section class="card">
+      <span class="step">eSIM lookup</span>
+      <h2>Check an ICCID</h2>
+      <p class="help">Paste an ICCID to see its live data usage and which customer it belongs to.</p>
+      <div class="row"><input type="text" id="lookIccid" placeholder="ICCID (89…)" inputmode="numeric" style="max-width:280px"><button class="ghost" id="lookBtn">Check</button></div>
+      <div class="status" id="lookStatus"></div>
+    </section>
+
+    <!-- Reseller program -->
+    <section class="card">
+      <span class="step">Resellers</span>
+      <h2>Reseller prices</h2>
+      <p class="help">Approved resellers automatically see and pay their reseller price in Messenger. Prices are your cost + markup, so upload the latest eSIMCard <b>reseller_pricing</b> export (.xlsx) here whenever eSIMCard prices change. The same file also updates the plan list and retail prices on the website, the bot and the partner API, and links every plan to its exact eSIMCard package. Your cost is saved privately in your database, never on the website.</p>
+      <div id="costsBox" class="help">Loading…</div>
+      <div class="row" style="margin-top:10px">
+        <input type="file" id="costsFile" accept=".xlsx">
+        <button class="ghost" id="costsBtn" title="Upload the eSIMCard price export">Upload prices</button>
+      </div>
+      <div class="status" id="costsStatus"></div>
+      <h2 style="margin-top:16px">Approved resellers &amp; wallets</h2>
+      <p class="help">Click a reseller to see their wallet, add a top-up, or refund an order. Wallet orders are deducted automatically; orders paid by GCash/bank are logged too.</p>
+      <div id="memberList" class="help scrollbox">Loading…</div>
+      <h2 style="margin-top:16px">Partner rate sheet</h2>
+      <p class="help">Excel price list for travel agencies and partners, using the same reseller prices the bot charges. Your cost is never in the file.</p>
+      <div class="row"><button class="ghost" id="sheetAsiaBtn">⬇ Asia rate sheet (Excel)</button><button class="ghost" id="sheetAllBtn">⬇ All destinations (Excel)</button></div>
+      <div class="status" id="sheetStatus"></div>
+      <div class="row" style="margin-top:8px"><button class="ghost" id="allCsvBtn" title="Download every reseller's purchases for Excel">⬇ Download all purchases (CSV)</button></div>
+    </section>
+
+    <!-- Wallet of one reseller -->
+    <section class="card hidden" id="walletCard">
+      <span class="step">Wallet</span>
+      <h2 id="walletTitle">Wallet</h2>
+      <div class="row" style="gap:24px;margin:6px 0 12px">
+        <div><span class="help">Balance</span><br><b id="walletBal" style="font-size:26px">₱0.00</b></div>
+        <div><span class="help">Orders this month</span><br><b id="walletMonth">0</b></div>
+        <div><span class="help">Total purchased</span><br><b id="walletTotal">₱0.00</b></div>
+        <div><span class="help">Total topped up</span><br><b id="walletTopups">₱0.00</b></div>
+      </div>
+      <div class="row">
+        <select id="txType" title="What kind of change">
+          <option value="topup">Top-up (they paid you)</option>
+          <option value="refund">Refund an order</option>
+          <option value="adjust">Correction (+ or −)</option>
+        </select>
+        <input type="number" id="txAmount" placeholder="Amount ₱" step="0.01" style="max-width:140px">
+        <input type="text" id="txNote" placeholder="Note, e.g. GCash ref 1234" style="max-width:260px">
+        <button id="txBtn" title="Save this wallet change">Save</button>
+      </div>
+      <div class="status" id="txStatus"></div>
+      <h2 style="margin-top:14px">Staff numbers</h2>
+      <p class="help">Extra WhatsApp numbers that order for this reseller: they get the same reseller prices, and Wallet orders are paid from this one wallet. Their orders show "by staff +63…" in the history below.</p>
+      <div id="staffList" class="help">Loading…</div>
+      <div class="row" style="margin-top:6px"><input type="tel" id="staffNum" placeholder="WhatsApp number, e.g. +63 917 123 4567" style="max-width:260px"><button class="ghost" id="staffAddBtn">Add staff number</button></div>
+      <div class="status" id="staffStatus"></div>
+      <h2 style="margin-top:14px">API access</h2>
+      <p class="help">Lets this partner's website order automatically, paid from this wallet. Docs for their developer: <a href="/partner/docs" target="_blank">3ukph.com/partner/docs</a></p>
+      <div id="apiKeyBox" class="help">Loading…</div>
+      <div class="row" style="margin-top:6px"><button class="ghost" id="apiKeyBtn">Create API key</button><button class="ghost hidden" id="apiRevokeBtn">Revoke key</button></div>
+      <div class="status" id="apiKeyStatus"></div>
+      <div class="row" style="margin:10px 0"><button class="ghost" id="csvBtn" title="Download this reseller's history for Excel">⬇ Download CSV</button></div>
+      <div style="overflow-x:auto"><table class="ledger" id="ledgerTable"></table></div>
+    </section>
+  </div>
+</main>
+
+<script>
+(function () {
+  var key = "";
+  try { key = localStorage.getItem("adminKey") || sessionStorage.getItem("adminKey") || ""; } catch (e) {}
+  var current = null, pollTimer = null;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function api(path, opts) {
+    opts = opts || {};
+    opts.headers = Object.assign({ "x-admin-key": key }, opts.headers || {});
+    return fetch(path, opts).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        if (!r.ok) throw new Error(d.error || ("Error " + r.status));
+        return d;
+      });
+    });
+  }
+  function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+  function fmt(t) { try { return new Date(t).toLocaleString(); } catch (e) { return t; } }
+
+  function login() {
+    key = $("keyInput").value.trim() || key;
+    $("loginStatus").textContent = "Checking…"; $("loginStatus").className = "status";
+    api("/admin/api/page").then(function (p) {
+      try { localStorage.setItem("adminKey", key); } catch (e) { try { sessionStorage.setItem("adminKey", key); } catch (e2) {} }
+      $("logoutBtn").classList.remove("hidden");
+      $("loginCard").classList.add("hidden"); $("app").classList.remove("hidden");
+      $("pageBox").innerHTML = (p.picture ? '<img src="' + esc(p.picture) + '" alt="">' : "") +
+        '<div><b style="font-size:18px">' + esc(p.name) + '</b><br><span class="help">' + esc(p.category) + ' · Page ID ' + esc(p.id) +
+        '</span><br><span class="badge ok">✓ Connected to Messenger</span></div>';
+      loadConversations(); loadPending(); loadKit(); loadPartners(); loadAffiliates();
+      loadResellers();
+    }).catch(function (e) {
+      $("loginStatus").textContent = e.message; $("loginStatus").className = "status err";
+    });
+  }
+
+  function loadConversations() {
+    $("convList").textContent = "Loading…";
+    api("/admin/api/conversations").then(function (list) {
+      if (!list.length) { $("convList").innerHTML = '<span class="help">No conversations yet.</span>'; return; }
+      $("convList").innerHTML = "";
+      list.forEach(function (c) {
+        var el = document.createElement("div");
+        el.className = "conv" + (current && current.id === c.id ? " active" : "");
+        el.innerHTML = "<b>" + esc(c.customerName) + "</b>" + (c.channel === "WhatsApp" ? ' <span class="badge ok">WhatsApp</span>' : "") + (c.reseller ? ' <span class="badge ok">' + (c.reseller === "gold" ? "Gold" : "Starter") + " reseller</span>" : "") + "<span>" + esc(c.snippet).slice(0, 70) + "</span><br><span>" + fmt(c.updated) + "</span>";
+        el.onclick = function () { openConversation(c); };
+        $("convList").appendChild(el);
+      });
+    }).catch(function (e) { $("convList").innerHTML = '<span class="status err">' + esc(e.message) + "</span>"; });
+  }
+
+  function setBotBadge(paused) {
+    $("botBadge").innerHTML = paused ? '<span class="badge paused">AI assistant paused (admin replying)</span>' : '<span class="badge ok">AI assistant active</span>';
+    $("resumeBtn").classList.toggle("hidden", !paused);
+  }
+
+  function openConversation(c) {
+    current = c;
+    $("chatTitle").textContent = "Chat with " + c.customerName;
+    $("msgInput").disabled = false; $("sendBtn").disabled = false; $("imgBtn").disabled = false; clearAttach();
+    $("sendStatus").textContent = "";
+    setBotBadge(c.botPaused);
+    $("sendBtn").textContent = "Send to " + (c.channel || "Messenger"); $("trRow").classList.add("hidden");
+    $("resellerRow").classList.remove("hidden"); $("tierStatus").textContent = "";
+    $("tierSelect").value = c.reseller || "none";
+    $("esimBox").classList.remove("hidden"); $("esimStatus").textContent = ""; loadEsims(); dlvLoad("");
+    Array.prototype.forEach.call(document.querySelectorAll(".conv"), function (x) { x.classList.remove("active"); });
+    loadMessages();
+    clearInterval(pollTimer); pollTimer = setInterval(loadMessages, 4000);
+    loadConversations();
+  }
+
+  function loadMessages() {
+    if (!current) return;
+    api("/admin/api/messages?conv=" + encodeURIComponent(current.id)).then(function (msgs) {
+      var t = $("thread"); var atBottom = t.scrollTop + t.clientHeight >= t.scrollHeight - 30;
+      t.innerHTML = msgs.map(function (m) {
+        var tr = m.en ? '<span class="tr">🌐 ' + (m.fromPage && m.fromName && /admin/.test(m.fromName) ? "You wrote" : "English") + ": " + esc(m.en) + "</span>" : "";
+        var body = m.hasMedia
+          ? (/pdf|document/i.test(m.mediaType || "") ? '<a href="#" class="media-doc" data-id="' + esc(m.id) + '">📄 Open document</a>' : '<img class="media" data-id="' + esc(m.id) + '" alt="image" src="' + (mediaCache[m.id] || "") + '"><a class="dl" data-id="' + esc(m.id) + '">⬇ Download</a>') + (m.text && m.text !== "(image)" ? "<br>" + esc(m.text.replace(/^\(image\)\s*/, "")) : "")
+          : esc(m.text);
+        return '<div class="msg ' + (m.fromPage ? "out" : "in") + '">' + body + tr + "<small>" + (m.fromPage ? "3UK Philippines" : esc(m.fromName)) + " · " + fmt(m.time) + "</small></div>";
+      }).join("") || '<span class="help">No messages.</span>';
+      if (atBottom) t.scrollTop = t.scrollHeight;
+      loadMedia();
+      // Offer auto-translation when the customer's latest message wasn't in English.
+      var lang = null;
+      for (var i = msgs.length - 1; i >= 0; i--) { if (!msgs[i].fromPage && /[A-Za-z\u00C0-\uFFFF]{3,}/.test(msgs[i].text) && !/^\(.*\)$/.test(msgs[i].text)) { lang = msgs[i].lang || null; break; } }
+      $("trRow").classList.toggle("hidden", !lang); if (lang) $("trLang").textContent = lang;
+    }).catch(function () {});
+  }
+
+  // Images in chats are fetched with the admin key, then shown from memory.
+  var mediaCache = {}, mediaLoading = {}, mediaType = {};
+  function fetchMedia(id) {
+    return fetch("/admin/api/media?psid=" + encodeURIComponent(current.psid) + "&id=" + encodeURIComponent(id), { headers: { "x-admin-key": key } })
+      .then(function (r) { if (!r.ok) throw new Error("not available"); return r.blob(); })
+      .then(function (b) { mediaType[id] = b.type || "image/jpeg"; mediaCache[id] = URL.createObjectURL(b); return mediaCache[id]; });
+  }
+  function loadMedia() {
+    Array.prototype.forEach.call(document.querySelectorAll("#thread img.media"), function (img) {
+      var id = img.getAttribute("data-id");
+      img.onclick = function () { if (mediaCache[id]) window.open(mediaCache[id], "_blank"); };
+      if (mediaCache[id]) { img.src = mediaCache[id]; return; }
+      if (mediaLoading[id]) return; mediaLoading[id] = true;
+      fetchMedia(id).then(function (u) { img.src = u; }).catch(function () { img.replaceWith(document.createTextNode("(image not available)")); });
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#thread a.dl"), function (a) {
+      a.onclick = function (e) {
+        e.preventDefault(); var id = a.getAttribute("data-id");
+        (mediaCache[id] ? Promise.resolve(mediaCache[id]) : fetchMedia(id)).then(function (u) {
+          var t = mediaType[id] || "image/jpeg", ext = /png/.test(t) ? "png" : /webp/.test(t) ? "webp" : /gif/.test(t) ? "gif" : /pdf/.test(t) ? "pdf" : "jpg";
+          var name = ((current && current.customerName) || "chat").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "") || "chat";
+          var x = document.createElement("a"); x.href = u; x.download = "3UKPH-" + name + "-" + id + "." + ext;
+          document.body.appendChild(x); x.click(); setTimeout(function () { x.remove(); }, 500);
+        }).catch(function () { alert("Image not available."); });
+      };
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#thread a.media-doc"), function (a) {
+      a.onclick = function (e) { e.preventDefault(); var id = a.getAttribute("data-id"); (mediaCache[id] ? Promise.resolve(mediaCache[id]) : fetchMedia(id)).then(function (u) { window.open(u, "_blank"); }).catch(function () { alert("Document not available."); }); };
+    });
+  }
+
+  function usageText(u) {
+    if (!u) return "";
+    var parts = [];
+    if (u.used || u.total) parts.push("Used " + (u.used || "?") + " of " + (u.total || (u.unlimited ? "Unlimited" : "?")) + (u.percentUsed != null ? " (" + u.percentUsed + "%)" : ""));
+    if (u.remaining) parts.push(u.remaining + " left");
+    if (u.expires) parts.push("expires " + u.expires);
+    if (u.status) parts.push(String(u.status));
+    return parts.join(" · ") || "No usage data returned.";
+  }
+  function loadEsims() {
+    if (!current) return;
+    api("/admin/api/esims?psid=" + encodeURIComponent(current.psid)).then(function (d) {
+      $("esimApi").textContent = d.apiConnected ? "· live usage on" : "· live usage off (add ESIMCARD_TOKEN in Render)";
+      var l = d.esims || [];
+      $("esimList").innerHTML = l.length ? l.map(function (e) {
+        return '<div style="padding:6px 0;border-bottom:1px solid var(--line)"><b>' + esc(e.iccid) + '</b> <span>' + esc(e.plan || "") + '</span><br><span>' +
+          esc(fmt(e.addedAt)) + (e.email ? " · " + esc(e.email) : "") + '</span> ' +
+          '<a href="#" data-u="' + esc(e.iccid) + '">Check usage</a> · <a href="#" data-c="' + esc(e.iccid) + '">Copy</a> · <a href="#" data-r="' + esc(e.iccid) + '">Remove</a>' +
+          '<div class="help" id="u' + esc(e.iccid) + '"></div></div>';
+      }).join("") : "No eSIM saved yet. After delivering, paste the ICCID below and click Save.";
+      Array.prototype.forEach.call($("esimList").querySelectorAll("a"), function (a) {
+        a.onclick = function (ev) {
+          ev.preventDefault();
+          var ic = a.getAttribute("data-u") || a.getAttribute("data-c") || a.getAttribute("data-r");
+          if (a.hasAttribute("data-c")) { try { navigator.clipboard.writeText(ic); a.textContent = "Copied ✓"; } catch (e) {} return; }
+          if (a.hasAttribute("data-r")) {
+            if (!confirm("Remove eSIM " + ic + " from this customer?")) return;
+            api("/admin/api/esims", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, remove: ic }) }).then(loadEsims);
+            return;
+          }
+          var box = document.getElementById("u" + ic); box.textContent = "Checking…";
+          api("/admin/api/esim-usage?iccid=" + encodeURIComponent(ic)).then(function (u) { box.textContent = usageText(u); }).catch(function (e) { box.textContent = e.message; });
+        };
+      });
+    }).catch(function (e) { $("esimList").textContent = e.message; });
+  }
+  function addEsim() {
+    if (!current) return;
+    $("esimStatus").className = "status"; $("esimStatus").textContent = "Saving…";
+    api("/admin/api/esims", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, iccid: $("esimIccid").value, plan: $("esimPlan").value, email: $("esimEmail").value }) })
+      .then(function () { $("esimStatus").className = "status ok"; $("esimStatus").textContent = "✓ eSIM saved. The bot can now check this customer's data usage."; $("esimIccid").value = ""; $("esimPlan").value = ""; $("esimEmail").value = ""; loadEsims(); })
+      .catch(function (e) { $("esimStatus").className = "status err"; $("esimStatus").textContent = e.message; });
+  }
+  function lookIccid() {
+    var ic = $("lookIccid").value.replace(/\D/g, "");
+    $("lookStatus").className = "status"; $("lookStatus").textContent = "Checking…";
+    Promise.all([
+      api("/admin/api/esim-find?iccid=" + ic).catch(function () { return {}; }),
+      api("/admin/api/esim-usage?iccid=" + ic).catch(function (e) { return { error: e.message }; })
+    ]).then(function (r) {
+      var who = r[0] && r[0].psid ? "Customer: " + r[0].customerName + " (" + r[0].channel + ")" : "Not saved under any customer yet.";
+      $("lookStatus").className = "status ok";
+      $("lookStatus").textContent = who + " — " + (r[1].error ? "Usage: " + r[1].error : usageText(r[1]));
+    });
+  }
+
+  // ---- Image attach (eSIM QR codes etc.): button, paste, or drag & drop ----
+  var attached = null; // { dataUrl, name, size }
+  function clearAttach() { attached = null; $("attachBox").classList.add("hidden"); $("imgFile").value = ""; }
+  function kb(n) { return n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
+  function readImage(file) {
+    if (!file || !/^image\//.test(file.type)) { $("sendStatus").className = "status err"; $("sendStatus").textContent = "Please choose an image (PNG or JPG)."; return; }
+    if (file.size > 20 * 1048576) { $("sendStatus").className = "status err"; $("sendStatus").textContent = "That image is too big (max 20 MB)."; return; }
+    var fr = new FileReader();
+    fr.onload = function () {
+      var src = fr.result, img = new Image();
+      img.onload = function () {
+        // Keep small PNGs (QR codes) exactly as they are; shrink big photos so they send fast.
+        var keep = (file.type === "image/png" && file.size <= 600 * 1024) || (file.type === "image/jpeg" && file.size <= 600 * 1024 && Math.max(img.width, img.height) <= 2000);
+        var out = src, type = file.type;
+        if (!keep) {
+          var scale = Math.min(1, 1600 / Math.max(img.width, img.height));
+          var c = document.createElement("canvas"); c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+          var g = c.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+          out = c.toDataURL("image/jpeg", 0.9); type = "image/jpeg";
+        }
+        var bytes = Math.round((out.length - out.indexOf(",") - 1) * 3 / 4);
+        attached = { dataUrl: out, name: file.name || "pasted-image", size: bytes };
+        $("attachPrev").src = out; $("attachName").textContent = attached.name;
+        $("attachInfo").textContent = img.width + "×" + img.height + " · " + kb(bytes) + (keep ? "" : " (resized to send faster)");
+        $("attachBox").classList.remove("hidden"); $("sendStatus").textContent = "";
+      };
+      img.onerror = function () { $("sendStatus").className = "status err"; $("sendStatus").textContent = "Couldn't read that image."; };
+      img.src = src;
+    };
+    fr.readAsDataURL(file);
+  }
+  $("imgBtn").onclick = function () { $("imgFile").click(); };
+  $("imgFile").onchange = function () { if (this.files && this.files[0]) readImage(this.files[0]); };
+  $("attachRemove").onclick = clearAttach;
+  document.addEventListener("paste", function (e) {
+    if (!current || !e.clipboardData) return;
+    var items = e.clipboardData.items || [];
+    for (var i = 0; i < items.length; i++) if (items[i].kind === "file" && /^image\//.test(items[i].type)) { e.preventDefault(); readImage(items[i].getAsFile()); return; }
+  });
+  ["dragover", "dragenter"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (!current) return; if (e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], "Files") >= 0) { e.preventDefault(); document.body.classList.add("dropping"); } }); });
+  ["dragleave", "drop"].forEach(function (ev) { document.addEventListener(ev, function (e) { if (ev === "dragleave" && e.relatedTarget) return; document.body.classList.remove("dropping"); }); });
+  document.addEventListener("drop", function (e) { if (!current || !e.dataTransfer || !e.dataTransfer.files || !e.dataTransfer.files.length) return; e.preventDefault(); readImage(e.dataTransfer.files[0]); });
+
+  function sendImage() {
+    var caption = $("msgInput").value.trim();
+    $("sendBtn").disabled = true; $("imgBtn").disabled = true; $("sendStatus").className = "status"; $("sendStatus").textContent = "Sending image…";
+    api("/admin/api/send-image", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, image: attached.dataUrl, caption: caption, translate: !$("trRow").classList.contains("hidden") && $("trChk").checked }) })
+      .then(function () {
+        $("sendStatus").className = "status ok"; $("sendStatus").textContent = "✓ Image delivered to " + (current.channel || "Messenger");
+        $("msgInput").value = ""; clearAttach(); setBotBadge(true); loadMessages();
+        var t = $("thread"); setTimeout(function () { t.scrollTop = t.scrollHeight; }, 800);
+      })
+      .catch(function (e) { $("sendStatus").className = "status err"; $("sendStatus").textContent = "Image not sent: " + e.message; })
+      .then(function () { $("sendBtn").disabled = false; $("imgBtn").disabled = false; });
+  }
+
+  // ---- Pending orders & follow-up settings ----
+  function loadPending() {
+    api("/admin/api/followup-settings").then(function (st) { $("fuOn").checked = !!st.enabled; $("fuHours").value = st.hours; }).catch(function () {});
+    api("/admin/api/pending-orders").then(function (d) {
+      if (!d.orders.length) { $("poList").innerHTML = "No unpaid orders right now. 🎉"; return; }
+      $("poList").innerHTML = '<table class="ledger"><tr><th>Customer</th><th>Plan</th><th>Ordered</th><th>Status</th></tr>' + d.orders.map(function (o, i) {
+        var st = o.paymentProof ? '<b style="color:var(--ok)">💳 Payment screenshot sent: deliver now</b>' : (o.followupAt ? "Followed up " + fmt(o.followupAt) : (o.channel === "WhatsApp" ? "Waiting for payment" : "Waiting (Messenger: no auto follow-up)"));
+        return '<tr class="po" data-i="' + i + '" style="cursor:pointer"><td><b>' + esc(o.customerName) + "</b><br><span>" + esc(o.channel) + "</span></td><td>" + esc(o.plan) + "<br><span>" + esc(o.price || "") + " · " + esc(o.method || "") + "</span></td><td>" + fmt(o.at) + "</td><td>" + st + "</td></tr>";
+      }).join("") + "</table>";
+      Array.prototype.forEach.call(document.querySelectorAll("#poList tr.po"), function (tr) {
+        tr.onclick = function () { var o = d.orders[+tr.getAttribute("data-i")]; openConversation({ id: o.psid, psid: o.psid, customerName: o.customerName, channel: o.channel }); window.scrollTo({ top: $("thread").getBoundingClientRect().top + window.scrollY - 120, behavior: "smooth" }); };
+      });
+    }).catch(function (e) { $("poList").textContent = "Couldn't load: " + e.message; });
+  }
+  $("fuSave").onclick = function () {
+    api("/admin/api/followup-settings", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ enabled: $("fuOn").checked, hours: +$("fuHours").value }) })
+      .then(function (st) { $("fuStatus").className = "status ok"; $("fuStatus").textContent = "✓ Saved: follow-up " + (st.enabled ? "ON, after " + st.hours + " h" : "OFF"); })
+      .catch(function (e) { $("fuStatus").className = "status err"; $("fuStatus").textContent = e.message; });
+  };
+  $("poRefresh").onclick = loadPending;
+
+
+  // ---- Marketing Kit ----
+  var kitData = null;
+  function kitImg(id, el) {
+    fetch("/admin/api/kit/image/" + encodeURIComponent(id), { headers: { "x-admin-key": key } })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.blob(); })
+      .then(function (b) { el.src = URL.createObjectURL(b); }).catch(function () { el.alt = "Preview unavailable"; });
+  }
+
+  // ---- TripHappy tour rates ----
+  var trData = null;
+  function renderTr() {
+    if (!trData) return;
+    var q = ($("trFind").value || "").toLowerCase();
+    var ts = trData.tours.filter(function (t) { return !q || t.name.toLowerCase().indexOf(q) >= 0; });
+    if (!ts.length) { $("trList").textContent = "No tours match."; return; }
+    $("trList").innerHTML = ts.map(function (t) {
+      return "<div style='margin:0 0 12px'><b>" + esc(t.name) + "</b>" + (t.updated ? " <span style='color:#888'>(rates " + esc(t.updated) + ")</span>" : "") +
+        "<table style='width:100%;border-collapse:collapse;margin-top:4px'><tr><th align='left'>Option / pax</th><th align='right'>Published</th><th align='right'>B2B</th><th align='right'>Our earning</th></tr>" +
+        t.rates.map(function (r) { return "<tr><td>" + esc((r.option ? r.option + " · " : "") + r.pax) + "</td><td align='right'>" + peso(r.published) + "</td><td align='right'>" + (r.b2b ? peso(r.b2b) : "—") + "</td><td align='right'><b>" + (r.earningPerPax != null ? peso(r.earningPerPax) + "/pax" : "ask TripHappy") + "</b></td></tr>"; }).join("") +
+        "</table></div>";
+    }).join("");
+  }
+  $("trLoad").onclick = function () {
+    $("trList").textContent = "Loading…";
+    api("/admin/api/tours/partner-rates").then(function (d) { trData = d; renderTr(); }).catch(function (e) { $("trList").textContent = "Couldn't load: " + (e.message || e); });
+  };
+  $("trFind").oninput = renderTr;
+
+  // ---- Referral partners ----
+  var ptData = null;
+  (function () { var d = new Date(Date.now() + 8 * 3600000); $("ptMonth").value = d.toISOString().slice(0, 7); })();
+  function peso(n) { return "₱" + Number(n || 0).toLocaleString("en-PH", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function loadPartners() {
+    var m = $("ptAll").checked ? "" : $("ptMonth").value;
+    $("ptList").textContent = "Loading…";
+    api("/admin/api/partners" + (m ? "?month=" + encodeURIComponent(m) : "")).then(function (d) {
+      ptData = d;
+      if (!d.partners || !d.partners.length) { $("ptList").textContent = "No partners set up."; return; }
+      $("ptList").innerHTML = d.partners.map(function (p) {
+        var head = "<p><b>" + esc(p.partner.name) + "</b> (" + esc(p.partner.code) + ", " + p.partner.pct + "%) · " + (d.month === "all" ? "All time" : esc(d.month)) +
+          "<br>Orders: <b>" + p.orders + "</b> · Sales: <b>" + peso(p.salesPHP) + "</b> · Commission: <b>" + peso(p.commissionPHP) + "</b>" +
+          " (credited to wallet " + peso(p.creditedToWalletPHP) + " · still to pay " + peso(p.stillToPayPHP) + ")</p>" +
+          "<div class='row' style='margin-bottom:8px'>Commission goes to wallet: <select data-ptw='" + esc(p.partner.code) + "' style='max-width:260px'><option value=''>None (pay monthly)</option>" +
+          (p.wallet ? "<option value='" + esc(p.wallet) + "' selected>" + esc(p.walletName || p.wallet) + "</option>" : "") +
+          "</select> <button class='ghost' data-ptsave='" + esc(p.partner.code) + "'>Save</button></div>";
+        if (!p.rows.length) return head + "<p>No paid orders yet.</p>";
+        return head + "<table style='width:100%;border-collapse:collapse;font-size:13px'><tr><th align=left>Date</th><th align=left>Customer</th><th align=left>Plan</th><th align=right>Paid</th><th align=right>Commission</th><th align=left>Paid</th></tr>" +
+          p.rows.slice().reverse().map(function (r) {
+            return "<tr><td>" + esc(fmt(r.at)) + "</td><td>" + esc(r.customerName || r.customer) + "</td><td>" + esc((r.quantity > 1 ? r.quantity + " × " : "") + r.plan) +
+              "</td><td align=right>" + peso(r.amountPHP) + "</td><td align=right>" + peso(r.commissionPHP) + "</td><td>" + (r.creditedToWallet ? "to wallet" : "monthly") + "</td></tr>";
+          }).join("") + "</table>";
+      }).join("<hr>");
+      // Fill the wallet pickers with approved resellers.
+      api("/admin/api/resellers").then(function (r) {
+        Array.prototype.forEach.call(document.querySelectorAll("[data-ptw]"), function (sel) {
+          (r.members || []).forEach(function (m) {
+            if (m.psid === sel.value) return;
+            var o = document.createElement("option"); o.value = m.psid;
+            o.textContent = (m.name || m.psid) + " (" + (m.tier || "reseller") + ", " + peso(m.balance) + ")"; sel.appendChild(o);
+          });
+        });
+      }).catch(function () {});
+      Array.prototype.forEach.call(document.querySelectorAll("[data-ptsave]"), function (b) {
+        b.onclick = function () {
+          var code = b.getAttribute("data-ptsave"), sel = document.querySelector("[data-ptw='" + code + "']");
+          api("/admin/api/partners/wallet", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: code, psid: sel.value }) })
+            .then(function () { $("ptStatus").className = "status ok"; $("ptStatus").textContent = "✓ Saved. " + (sel.value ? "New commissions go to that wallet automatically." : "Commissions will be paid monthly."); loadPartners(); })
+            .catch(function (e) { $("ptStatus").className = "status err"; $("ptStatus").textContent = e.message; });
+        };
+      });
+    }).catch(function (e) { $("ptList").textContent = "Couldn't load: " + e.message; });
+  }
+  $("ptLoad").onclick = loadPartners;
+  $("ptAll").onchange = loadPartners;
+  $("ptMonth").onchange = function () { $("ptAll").checked = false; loadPartners(); };
+  $("ptCsv").onclick = function () {
+    if (!ptData) return;
+    var q = function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var lines = [["Partner", "Date (Manila)", "Order ref", "Customer", "Plan", "Qty", "Amount paid (PHP)", "Commission %", "Commission (PHP)", "Paid via"].join(",")];
+    ptData.partners.forEach(function (p) {
+      p.rows.forEach(function (r) {
+        var dt = new Date(new Date(r.at).getTime() + 8 * 3600000).toISOString().replace("T", " ").slice(0, 16);
+        lines.push([p.partner.name, dt, r.orderRef, r.customerName || r.customer, r.plan, r.quantity || 1, r.amountPHP.toFixed(2), r.pct, r.commissionPHP.toFixed(2), r.creditedToWallet ? "Wallet credit" : "Monthly payout"].map(q).join(","));
+      });
+      lines.push([p.partner.name + " TOTAL", "", "", "", "", p.orders, p.salesPHP.toFixed(2), p.partner.pct, p.commissionPHP.toFixed(2)].map(q).join(","));
+    });
+    var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = "3UK-partner-commission-" + (ptData.month || "all") + ".csv"; document.body.appendChild(a); a.click(); a.remove();
+  };
+  // ---- Affiliates ----
+  var afData = null;
+  (function () { var d = new Date(Date.now() + 8 * 3600000); $("afMonth").value = d.toISOString().slice(0, 7); })();
+  function loadAffiliates() {
+    $("afList").textContent = "Loading…";
+    api("/admin/api/affiliates?month=" + encodeURIComponent($("afMonth").value)).then(function (d) {
+      afData = d;
+      if (!d.affiliates.length) { $("afList").textContent = "No affiliates yet. Share 3ukph.com/affiliate to recruit."; return; }
+      $("afList").innerHTML = "<p>" + d.affiliates.length + " affiliate(s) · commission " + d.pct + "% · payout minimum " + peso(d.minPayoutPHP) + "</p>" +
+        "<table style='width:100%;border-collapse:collapse;font-size:13px'><tr><th align=left>Affiliate</th><th align=left>Payout to</th><th align=right>Clicks</th><th align=right>Chats</th><th align=right>" + esc(d.month) + " sales</th><th align=right>" + esc(d.month) + " comm.</th><th align=right>Balance</th><th></th></tr>" +
+        d.affiliates.map(function (a) {
+          return "<tr style='border-top:1px solid #e3e6f0'><td><b>" + esc(a.code) + "</b>" + (a.status === "paused" ? " <span style='color:#b3261e'>(paused)</span>" : "") + "<br>" + esc(a.name) + "<br><small>" + esc(a.email) + " · " + esc(a.mobile) + "</small>" + (a.how ? "<br><small>" + esc(a.how) + "</small>" : "") +
+            "</td><td>" + esc(a.payoutMethod) + " +" + esc(a.payoutNumber) + "<br><small>" + esc(a.payoutName) + "</small></td><td align=right>" + a.clicksAllTime + "</td><td align=right>" + a.chats +
+            "</td><td align=right>" + a.monthOrders + " · " + peso(a.monthSalesPHP) + "</td><td align=right>" + peso(a.monthCommissionPHP) + "</td><td align=right><b" + (a.payoutDue ? " style='color:#0e7a3e'" : "") + ">" + peso(a.balancePHP) + "</b>" + (a.payoutDue ? "<br><small>due</small>" : "") +
+            "</td><td><button class='ghost' data-afpay='" + esc(a.code) + "' data-bal='" + a.balancePHP + "'>Mark paid</button> <button class='ghost' data-afst='" + esc(a.code) + "' data-to='" + (a.status === "paused" ? "active" : "paused") + "'>" + (a.status === "paused" ? "Resume" : "Pause") + "</button></td></tr>";
+        }).join("") + "</table>";
+      Array.prototype.forEach.call(document.querySelectorAll("[data-afpay]"), function (b) {
+        b.onclick = function () {
+          var amt = prompt("Amount you sent to " + b.getAttribute("data-afpay") + " (₱):", b.getAttribute("data-bal"));
+          if (!amt) return;
+          var note = prompt("GCash/Maya reference no. (optional):", "") || "";
+          api("/admin/api/affiliates/paid", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: b.getAttribute("data-afpay"), amountPHP: Number(amt), month: $("afMonth").value, note: note }) })
+            .then(function () { $("afStatus").className = "status ok"; $("afStatus").textContent = "✓ Payout recorded and the affiliate was emailed."; loadAffiliates(); })
+            .catch(function (e) { $("afStatus").className = "status err"; $("afStatus").textContent = e.message; });
+        };
+      });
+      Array.prototype.forEach.call(document.querySelectorAll("[data-afst]"), function (b) {
+        b.onclick = function () {
+          api("/admin/api/affiliates/status", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: b.getAttribute("data-afst"), status: b.getAttribute("data-to") }) })
+            .then(loadAffiliates).catch(function (e) { $("afStatus").className = "status err"; $("afStatus").textContent = e.message; });
+        };
+      });
+    }).catch(function (e) { $("afList").textContent = "Couldn't load: " + e.message; });
+  }
+  $("afLoad").onclick = loadAffiliates;
+  $("afMonth").onchange = loadAffiliates;
+  $("afCsv").onclick = function () {
+    if (!afData) return;
+    var q = function (v) { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+    var lines = [["Code", "Name", "Email", "Payout method", "Payout number", "Account name", "Balance (PHP)", "Due"].join(",")];
+    afData.affiliates.forEach(function (a) { lines.push([a.code, a.name, a.email, a.payoutMethod, "+" + a.payoutNumber, a.payoutName, a.balancePHP.toFixed(2), a.payoutDue ? "yes" : "no"].map(q).join(",")); });
+    var blob = new Blob(["\ufeff" + lines.join("\n")], { type: "text/csv" });
+    var x = document.createElement("a"); x.href = URL.createObjectURL(blob); x.download = "3UK-affiliate-payouts-" + afData.month + ".csv"; document.body.appendChild(x); x.click(); x.remove();
+  };
+  $("brPreview").onclick = function () {
+    $("brOut").textContent = "Loading…";
+    api("/admin/api/brief").then(function (d) { $("brOut").textContent = d.text; }).catch(function (e) { $("brOut").textContent = e.message; });
+  };
+  function loadRem() { api("/admin/api/reminders").then(function (d) { $("remOn").checked = !!d.on; }).catch(function () {}); }
+  $("remOn").onchange = function () {
+    api("/admin/api/reminders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ on: $("remOn").checked }) })
+      .then(function (d) { $("brStatus").className = "status ok"; $("brStatus").textContent = d.on ? "✓ Data reminders are ON (daily at 10 AM)." : "Data reminders are OFF."; })
+      .catch(function (e) { $("brStatus").className = "status err"; $("brStatus").textContent = e.message; });
+  };
+  $("remDry").onclick = function () {
+    $("brOut").textContent = "Checking eSIMs (sends nothing)…";
+    api("/admin/api/reminders?dry=1").then(function (d) {
+      $("brOut").textContent = "Checked " + d.checked + " eSIM(s). Would email " + d.due.length + ":\n" + d.due.map(function (x) { return "- " + x.email + " · " + x.plan + " (" + x.why + (x.remaining ? ", " + x.remaining + " left" : "") + ")"; }).join("\n");
+    }).catch(function (e) { $("brOut").textContent = e.message; });
+  };
+  $("remPrev").onclick = function (e) {
+    e.preventDefault();
+    fetch("/admin/api/reminders?preview=1", { headers: { "x-admin-key": key } }).then(function (r) { return r.text(); })
+      .then(function (h) { var w = window.open("", "_blank"); if (w) { w.document.write(h); w.document.close(); } else { $("brOut").innerHTML = h; } });
+  };
+  loadRem();
+  $("wkPreview").onclick = function () {
+    $("brOut").textContent = "Loading…";
+    api("/admin/api/weekly").then(function (d) { $("brOut").textContent = d.text; }).catch(function (e) { $("brOut").textContent = e.message; });
+  };
+  $("brSend").onclick = function () {
+    $("brStatus").className = "status"; $("brStatus").textContent = "Sending…";
+    api("/admin/api/brief?send=1").then(function (d) { $("brStatus").className = "status ok"; $("brStatus").textContent = "✓ Sent to your phone" + (d.emailed ? " and email." : ". (Email not sent: check BRIEF_EMAIL / email setup.)"); $("brOut").textContent = d.text; })
+      .catch(function (e) { $("brStatus").className = "status err"; $("brStatus").textContent = e.message; });
+  };
+  $("cuLoad").onclick = function () {
+    $("brOut").textContent = "Loading…";
+    api("/admin/api/customers").then(function (d) {
+      $("brOut").innerHTML = "<b>" + d.total + " emails</b> · " + d.buyers + " buyers · " + d.unsubscribed + " unsubscribed<br><br>" +
+        d.customers.slice(0, 200).map(function (c) { return esc(c.email) + (c.name ? " · " + esc(c.name) : "") + (c.lastPlan ? " · " + esc(c.lastPlan) + " (" + esc(c.lastDate) + ")" : "") + (c.unsubscribed ? " · <b>unsubscribed</b>" : ""); }).join("<br>");
+    }).catch(function (e) { $("brOut").textContent = e.message; });
+  };
+  $("cuCsv").onclick = function () {
+    fetch("/admin/api/customers?format=csv", { headers: { "x-admin-key": key } }).then(function (r) { if (!r.ok) throw new Error("Error " + r.status); return r.blob(); })
+      .then(function (b) { var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = "3UK-customers.csv"; document.body.appendChild(a); a.click(); a.remove(); })
+      .catch(function (e) { $("brStatus").className = "status err"; $("brStatus").textContent = e.message; });
+  };
+  function loadKit() {
+    api("/admin/api/kit").then(function (d) {
+      kitData = d;
+      var posts = d.posts.slice(0, 8);
+      $("kitPosts").innerHTML = posts.length ? posts.map(function (p, i) {
+        return '<div style="display:flex;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding:12px 0">' +
+          '<img data-kit="' + esc(p.id) + '" style="width:180px;max-width:100%;border-radius:10px;border:1px solid var(--line)">' +
+          '<div style="flex:1;min-width:220px"><div style="font-size:12px;color:#4a5170">' + fmt(p.createdAt) + (p.sentAt ? " · sent " + fmt(p.sentAt) : " · not sent yet") + ' · ' + esc(p.topic) + '</div>' +
+          '<pre style="white-space:pre-wrap;font-family:inherit;font-size:13px;margin:6px 0">' + esc(p.caption) + '</pre>' +
+          '<div class="row"><button data-send="' + esc(p.id) + '">📤 Send to resellers</button><button class="ghost" data-del="' + esc(p.id) + '">Delete</button></div></div></div>';
+      }).join("") : "No posts yet. Click Generate post.";
+      Array.prototype.forEach.call(document.querySelectorAll("#kitPosts img[data-kit]"), function (im) { kitImg(im.getAttribute("data-kit"), im); });
+      Array.prototype.forEach.call(document.querySelectorAll("#kitPosts [data-send]"), function (b) { b.onclick = function () { kitSend(b.getAttribute("data-send"), b); }; });
+      Array.prototype.forEach.call(document.querySelectorAll("#kitPosts [data-del]"), function (b) { b.onclick = function () {
+        api("/admin/api/kit/delete", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: b.getAttribute("data-del") }) }).then(loadKit); }; });
+      $("kitLib").innerHTML = '<table class="ledger"><tr><th>Image</th><th>About</th><th></th></tr>' + d.library.map(function (x) {
+        return "<tr><td>" + (x.uploaded ? "Uploaded" : "Built-in") + "</td><td>" + esc(x.topic) + "</td><td>" + (x.uploaded ? '<button class="ghost" data-rm="' + esc(x.id) + '">Remove</button>' : "") + "</td></tr>";
+      }).join("") + "</table>";
+      Array.prototype.forEach.call(document.querySelectorAll("#kitLib [data-rm]"), function (b) { b.onclick = function () {
+        api("/admin/api/kit/library", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ remove: b.getAttribute("data-rm") }) }).then(loadKit); }; });
+      $("kitResellers").innerHTML = d.resellers.length ? '<table class="ledger"><tr><th>Reseller</th><th>Kit link</th><th>WhatsApp now?</th></tr>' + d.resellers.map(function (r, i) {
+        return "<tr><td><b>" + esc(r.name) + "</b><br><span>" + esc(r.contact || "no contact saved") + " · " + esc(r.tier) + "</span></td><td><a href=\"" + esc(r.link) + "\" target=\"_blank\">" + esc(r.link) + '</a><br><button class="ghost" data-copy="' + i + '">Copy link</button></td><td>' + (r.canSendNow ? "✅ yes" : "Send the link manually") + "</td></tr>";
+      }).join("") + "</table>" : "No approved resellers yet.";
+      Array.prototype.forEach.call(document.querySelectorAll("#kitResellers [data-copy]"), function (b) { b.onclick = function () {
+        var link = d.resellers[+b.getAttribute("data-copy")].link;
+        (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(function () { b.textContent = "Copied ✓"; }, function () { prompt("Copy this link:", link); }); }; });
+    }).catch(function (e) { $("kitPosts").textContent = "Couldn't load: " + e.message; });
+  }
+  function kitSend(id, btn) {
+    btn.disabled = true; $("kitStatus").className = "status"; $("kitStatus").textContent = "Sending…";
+    api("/admin/api/kit/send", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id: id }) }).then(function (r) {
+      var msg = "✓ Sent on WhatsApp to " + r.sent.length + " reseller(s)" + (r.sent.length ? ": " + r.sent.join(", ") : "") + ".";
+      var later = r.skipped.concat(r.failed);
+      if (later.length) msg += " Not sent to " + later.length + " (outside WhatsApp's 24-hour window or Messenger): they can see it on their kit link. Copy their links under \"Resellers' kit links\".";
+      $("kitStatus").className = "status ok"; $("kitStatus").textContent = msg; loadKit();
+    }).catch(function (e) { $("kitStatus").className = "status err"; $("kitStatus").textContent = e.message; }).then(function () { btn.disabled = false; });
+  }
+  $("kitGen").onclick = function () {
+    $("kitGen").disabled = true; $("kitStatus").className = "status"; $("kitStatus").textContent = "✨ Marketing AI is writing a post…";
+    api("/admin/api/kit/generate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ language: $("kitLang").value }) })
+      .then(function () { $("kitStatus").className = "status ok"; $("kitStatus").textContent = "✓ New post ready. Check it below, then Send to resellers (or Delete and generate again)."; loadKit(); })
+      .catch(function (e) { $("kitStatus").className = "status err"; $("kitStatus").textContent = e.message; })
+      .then(function () { $("kitGen").disabled = false; });
+  };
+  $("kitRefresh").onclick = loadKit;
+  $("kitUpload").onclick = function () {
+    var f = $("kitFile").files[0];
+    if (!f) { $("kitLibStatus").className = "status err"; $("kitLibStatus").textContent = "Choose an image first."; return; }
+    var rd = new FileReader();
+    rd.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        var scale = Math.min(1, 1200 / Math.max(img.width, img.height));
+        var c = document.createElement("canvas"); c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        api("/admin/api/kit/library", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ dataUrl: c.toDataURL("image/jpeg", 0.85), topic: $("kitTopic").value }) })
+          .then(function () { $("kitLibStatus").className = "status ok"; $("kitLibStatus").textContent = "✓ Added to the kit library."; $("kitFile").value = ""; $("kitTopic").value = ""; loadKit(); })
+          .catch(function (e) { $("kitLibStatus").className = "status err"; $("kitLibStatus").textContent = e.message; });
+      };
+      img.src = rd.result;
+    };
+    rd.readAsDataURL(f);
+  };
+  // ---- 1-tap delivery ----
+  var dlv = null;
+  function dlvLoad(planId, keepStatus) {
+    if (!current) return;
+    $("dlvBox").classList.remove("hidden"); $("dlvBtn").disabled = true; if (!keepStatus) $("dlvStatus").textContent = "";
+    $("dlvCheck").textContent = "Checking eSIMCard…";
+    var psid = current.psid;
+    api("/admin/api/delivery?psid=" + encodeURIComponent(psid) + (planId ? "&planId=" + encodeURIComponent(planId) : "")).then(function (d) {
+      if (!current || current.psid !== psid) return;
+      dlv = d;
+      var o = d.order;
+      var oq = (o && Number(o.quantity)) || 1;
+      $("dlvQty").value = oq; dlvQtyLabel();
+      $("dlvOrder").innerHTML = o ? ("Latest order: <b>" + (oq > 1 ? oq + " × " : "") + esc(o.plan) + "</b> · " + esc(o.price || "") + " · " + esc(o.method || "") + (o.email ? " · " + esc(o.email) : "") + " · " + fmt(o.at) + (o.deliveredAt ? ' · <b style="color:var(--ok)">✓ delivered ' + fmt(o.deliveredAt) + (o.iccid ? " (ICCID " + esc(o.iccid) + ")" : "") + "</b>" : "")) : "No order from the bot in this chat yet. Search for the plan below.";
+      if (!d.apiConnected) { $("dlvCheck").textContent = "eSIMCard isn't connected (ESIMCARD_TOKEN missing)."; return; }
+      if (!d.plan) { $("dlvCheck").textContent = "Pick a plan to deliver."; return; }
+      if (!d.package) { $("dlvCheck").innerHTML = "⚠️ <b>" + esc(d.plan.name) + "</b>: " + esc(d.packageError || "no matching package on eSIMCard. Deliver this one manually."); return; }
+      $("dlvCheck").innerHTML = "Will buy: <b>" + esc(d.package.name) + "</b>" + (d.package.price != null ? " · cost <b>$" + Number(d.package.price).toFixed(2) + "</b>" : "") + (d.balanceUSD != null ? " · eSIMCard balance $" + Number(d.balanceUSD).toFixed(2) : "") + " · customer price " + esc(d.plan.price);
+      $("dlvBtn").disabled = false;
+    }).catch(function (e) { $("dlvCheck").textContent = "Couldn't check: " + e.message; });
+  }
+  var dlvTimer = null;
+  $("dlvSearch").oninput = function () {
+    clearTimeout(dlvTimer); var q = this.value.trim();
+    dlvTimer = setTimeout(function () {
+      if (q.length < 3) return;
+      api("/admin/api/plan-search?q=" + encodeURIComponent(q)).then(function (d) {
+        $("dlvPick").innerHTML = '<option value="">— ' + d.plans.length + " plans found —</option>" + d.plans.map(function (p) { return '<option value="' + esc(p.planId) + '">' + esc(p.name) + " · " + esc(p.price) + "</option>"; }).join("");
+      });
+    }, 350);
+  };
+  $("dlvPick").onchange = function () { if (this.value) dlvLoad(this.value); };
+  function dlvQtyLabel() {
+    var n = Math.max(1, Math.min(10, parseInt($("dlvQty").value, 10) || 1));
+    $("dlvBtn").textContent = n > 1 ? "Buy & send " + n + " eSIMs" : "Buy & send eSIM";
+  }
+  $("dlvQty").oninput = dlvQtyLabel;
+  $("dlvBtn").onclick = function () {
+    if (!dlv || !dlv.package || !current) return;
+    var o = dlv.order;
+    var n = Math.max(1, Math.min(10, parseInt($("dlvQty").value, 10) || 1));
+    if (o && o.deliveredAt && o.planId === dlv.plan.planId && !confirm("This order was already delivered on " + fmt(o.deliveredAt) + ". Buy ANOTHER eSIM?")) return;
+    if (!confirm("Buy and send " + (n > 1 ? n + " eSIMs" : "this eSIM") + " to " + current.customerName + "?\n\n" + (n > 1 ? n + " × " : "") + dlv.package.name + (dlv.package.price != null ? "\nCost: $" + (Number(dlv.package.price) * n).toFixed(2) + " from your eSIMCard balance" : "") + "\n\nOnly continue if the payment is confirmed.")) return;
+    $("dlvBtn").disabled = true; $("dlvStatus").className = "status"; $("dlvStatus").textContent = "Buying on eSIMCard and sending" + (n > 1 ? " " + n + " eSIMs, one by one" : "") + "… (up to " + (30 * n) + " seconds)";
+    api("/admin/api/deliver", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, planId: dlv.plan.planId, packageId: dlv.package.id, quantity: n }) })
+      .then(function (r) {
+        $("dlvStatus").className = "status ok"; $("dlvStatus").textContent = "✓ Delivered" + (n > 1 ? " all " + n + " eSIMs" : "") + "! QR and install links sent" + (r.iccids ? ". ICCIDs " + r.iccids.join(", ") + " saved." : r.iccid ? ". ICCID " + r.iccid + " saved." : ".");
+        loadMessages(); loadEsims(); setBotBadge(true); setTimeout(function () { dlvLoad(dlv.plan.planId, true); }, 1500);
+      })
+      .catch(function (e) { $("dlvStatus").className = "status err"; $("dlvStatus").textContent = "Not delivered: " + e.message; $("dlvBtn").disabled = false; });
+  };
+
+  function send() {
+    if (attached && current) return sendImage();
+    var text = $("msgInput").value.trim();
+    if (!text || !current) return;
+    $("sendBtn").disabled = true; $("sendStatus").className = "status"; $("sendStatus").textContent = "Sending…";
+    api("/admin/api/send", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, text: text, translate: !$("trRow").classList.contains("hidden") && $("trChk").checked }) })
+      .then(function (d) {
+        $("sendStatus").className = "status ok";
+        $("sendStatus").textContent = "✓ Delivered to " + (current.channel || "Messenger") + (d.sentText && d.sentText !== text ? " (sent as: " + d.sentText + ")" : "");
+        $("msgInput").value = ""; setBotBadge(true); loadMessages();
+        var t = $("thread"); setTimeout(function () { t.scrollTop = t.scrollHeight; }, 600);
+      })
+      .catch(function (e) { $("sendStatus").className = "status err"; $("sendStatus").textContent = "Not sent: " + e.message; })
+      .then(function () { $("sendBtn").disabled = false; });
+  }
+
+  function resume() {
+    if (!current) return;
+    api("/admin/api/resume-bot", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid }) })
+      .then(function () { setBotBadge(false); $("sendStatus").className = "status ok"; $("sendStatus").textContent = "AI assistant is answering this customer again."; })
+      .catch(function (e) { $("sendStatus").className = "status err"; $("sendStatus").textContent = e.message; });
+  }
+
+  function loadResellers() {
+    api("/admin/api/resellers").then(function (d) {
+      var c = d.costs || {};
+      $("costsBox").innerHTML = c.count
+        ? "✓ Reseller prices ready for <b>" + c.count + "</b> plans (uploaded " + esc(fmt(c.updatedAt)) + "). Starter: cost +" + c.starterMarkupPercent + "%, Gold: cost +" + c.goldMarkupPercent + "%, reseller earns at least ₱" + c.minResellerProfit + " where possible."
+        : '<span class="status err">No prices uploaded yet. Resellers can\'t see reseller prices until you upload the eSIMCard export.</span>';
+      var m = d.members || [];
+      $("memberList").innerHTML = "";
+      if (!m.length) $("memberList").textContent = "No approved resellers yet. Open a chat above and set Reseller to Starter or Gold.";
+      m.forEach(function (x) {
+        var el = document.createElement("div"); el.className = "member";
+        el.innerHTML = "<b>" + esc(x.name || x.psid) + '</b> <span class="badge ok">' + (x.tier === "gold" ? "Gold" : "Starter") + "</span><br>" +
+          (x.contact ? "<span>" + esc(x.contact) + "</span><br>" : "") + "<span>Balance <b>" + peso(x.balance) + "</b> · " + x.ordersThisMonth + " order(s) this month · " + peso(x.purchased) + " purchased in total" + (x.staffCount ? " · " + x.staffCount + " staff number" + (x.staffCount > 1 ? "s" : "") : "") + "</span>";
+        el.onclick = function () { openWallet(x.psid, x.name); };
+        $("memberList").appendChild(el);
+      });
+    }).catch(function (e) { $("costsBox").innerHTML = '<span class="status err">' + esc(e.message) + "</span>"; });
+  }
+
+  function peso(n) { return "₱" + Number(n || 0).toLocaleString("en-PH", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  var walletPsid = null, walletName = "", walletLedger = [];
+  var TYPE_LABEL = { topup: "Top-up", order: "Order", refund: "Refund", adjust: "Correction" };
+
+  function openWallet(psid, name) {
+    walletPsid = psid; walletName = name || psid;
+    $("walletCard").classList.remove("hidden"); $("walletTitle").textContent = "Wallet: " + walletName; $("txStatus").textContent = "";
+    $("apiKeyStatus").textContent = ""; $("staffStatus").textContent = ""; loadWallet(); loadApiKey(); loadStaff();
+    setTimeout(function () { $("walletCard").scrollIntoView({ behavior: "smooth" }); }, 50);
+  }
+
+  function loadApiKey() {
+    if (!walletPsid) return;
+    api("/admin/api/partner-key?psid=" + encodeURIComponent(walletPsid)).then(function (d) {
+      $("apiKeyBox").innerHTML = d.active ? "✓ API key active (ends in <b>" + esc(d.last4) + "</b>, created " + esc(fmt(d.createdAt)) + ")." : "No API key yet.";
+      $("apiKeyBtn").textContent = d.active ? "Replace API key" : "Create API key";
+      $("apiRevokeBtn").classList.toggle("hidden", !d.active);
+    }).catch(function (e) { $("apiKeyBox").textContent = e.message; });
+  }
+  function createApiKey() {
+    if (!walletPsid) return;
+    if ($("apiKeyBtn").textContent.indexOf("Replace") === 0 && !confirm("Replace the key? The old key stops working right away.")) return;
+    api("/admin/api/partner-key", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: walletPsid }) }).then(function (d) {
+      $("apiKeyStatus").className = "status ok";
+      $("apiKeyStatus").innerHTML = "New key (shown only once, copy it now and send it privately to the partner):<br><code style='user-select:all;word-break:break-all'>" + esc(d.key) + "</code>";
+      loadApiKey();
+    }).catch(function (e) { $("apiKeyStatus").className = "status err"; $("apiKeyStatus").textContent = e.message; });
+  }
+  function revokeApiKey() {
+    if (!walletPsid || !confirm("Revoke this partner's API key? Their website will stop ordering.")) return;
+    api("/admin/api/partner-key/revoke", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: walletPsid }) })
+      .then(function () { loadApiKey(); $("apiKeyStatus").className = "status ok"; $("apiKeyStatus").textContent = "Key revoked."; })
+      .catch(function (e) { $("apiKeyStatus").className = "status err"; $("apiKeyStatus").textContent = e.message; });
+  }
+  function loadWallet() {
+    if (!walletPsid) return;
+    api("/admin/api/wallet?psid=" + encodeURIComponent(walletPsid)).then(function (d) {
+      walletLedger = d.ledger || [];
+      $("walletBal").textContent = peso(d.balance);
+      $("walletMonth").textContent = d.summary.ordersThisMonth;
+      $("walletTotal").textContent = peso(d.summary.purchased);
+      $("walletTopups").textContent = peso(d.summary.toppedUp);
+      $("ledgerTable").innerHTML = walletLedger.length
+        ? "<tr><th>Date</th><th>Type</th><th>Details</th><th class='num'>Amount</th><th class='num'>Balance after</th></tr>" +
+          walletLedger.map(function (e) {
+            var amt = e.type === "order" && e.method !== "Wallet" ? peso(e.price) + " (" + esc(e.method) + ")" : (e.amount > 0 ? "+" : "−") + peso(Math.abs(e.amount));
+            var det = esc(e.plan || "") + (e.note ? (e.plan ? "<br>" : "") + esc(e.note) : "") + (e.status ? "<br><span class='help'>" + esc(e.status) + "</span>" : "");
+            return "<tr><td>" + esc(fmt(e.at)) + "</td><td>" + (TYPE_LABEL[e.type] || e.type) + "</td><td>" + det + "</td><td class='num'>" + amt + "</td><td class='num'>" + peso(e.balanceAfter) + "</td></tr>";
+          }).join("")
+        : "<tr><td class='help'>No wallet activity yet.</td></tr>";
+    }).catch(function (e) { $("txStatus").className = "status err"; $("txStatus").textContent = e.message; });
+  }
+
+  function showStaff(list) {
+    $("staffList").innerHTML = list.length ? "" : "No staff numbers yet.";
+    list.forEach(function (x) {
+      var row = document.createElement("div"); row.className = "row"; row.style.gap = "8px";
+      var num = String(x.id).replace(/^wa/, "+");
+      row.innerHTML = "<span><b>" + esc(num) + "</b>" + (x.name && x.name !== x.id && x.name.indexOf(num.slice(1)) < 0 ? " · " + esc(x.name) : "") + "</span>";
+      var btn = document.createElement("button"); btn.className = "ghost"; btn.textContent = "Remove";
+      btn.onclick = function () {
+        if (!confirm("Remove " + num + " as staff of " + walletName + "? They will see retail prices again.")) return;
+        api("/admin/api/reseller/staff", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ owner: walletPsid, staff: x.id, remove: true }) })
+          .then(function () { $("staffStatus").className = "status ok"; $("staffStatus").textContent = "✓ Removed " + num + "."; loadStaff(); })
+          .catch(function (e) { $("staffStatus").className = "status err"; $("staffStatus").textContent = e.message; });
+      };
+      row.appendChild(btn); $("staffList").appendChild(row);
+    });
+  }
+  function loadStaff() {
+    if (!walletPsid) return;
+    api("/admin/api/reseller/staff?owner=" + encodeURIComponent(walletPsid)).then(function (d) { showStaff(d.staff || []); })
+      .catch(function (e) { $("staffList").textContent = e.message; });
+  }
+  function addStaff() {
+    var n = $("staffNum").value.trim();
+    if (!n) { $("staffStatus").className = "status err"; $("staffStatus").textContent = "Enter a WhatsApp number."; return; }
+    $("staffAddBtn").disabled = true;
+    api("/admin/api/reseller/staff", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ owner: walletPsid, staff: n }) })
+      .then(function (d) { $("staffNum").value = ""; $("staffStatus").className = "status ok"; $("staffStatus").textContent = "✓ Added " + String(d.id).replace(/^wa/, "+") + ". They get " + walletName + "'s prices and wallet."; loadStaff(); })
+      .catch(function (e) { $("staffStatus").className = "status err"; $("staffStatus").textContent = e.message; })
+      .then(function () { $("staffAddBtn").disabled = false; });
+  }
+
+  function saveTx() {
+    var type = $("txType").value, amount = parseFloat($("txAmount").value);
+    if (!amount) { $("txStatus").className = "status err"; $("txStatus").textContent = "Enter an amount."; return; }
+    if (type !== "adjust" && amount < 0) { $("txStatus").className = "status err"; $("txStatus").textContent = "Use a positive amount."; return; }
+    if (!confirm(TYPE_LABEL[type] + " of " + peso(amount) + " for " + walletName + "?")) return;
+    $("txBtn").disabled = true; $("txStatus").className = "status"; $("txStatus").textContent = "Saving…";
+    api("/admin/api/wallet", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: walletPsid, type: type, amount: amount, note: $("txNote").value }) })
+      .then(function (d) {
+        $("txStatus").className = "status ok"; $("txStatus").textContent = "✓ Saved. New balance " + peso(d.balance) + (type !== "adjust" ? ". The reseller was notified in Messenger." : ".");
+        $("txAmount").value = ""; $("txNote").value = ""; loadWallet(); loadResellers();
+      })
+      .catch(function (e) { $("txStatus").className = "status err"; $("txStatus").textContent = e.message; })
+      .then(function () { $("txBtn").disabled = false; });
+  }
+
+  function csvRows(name, ledger) {
+    return ledger.map(function (e) {
+      var paid = e.type === "order" ? (e.method === "Wallet" ? -e.amount : e.price || 0) : "";
+      return [fmt(e.at), name, TYPE_LABEL[e.type] || e.type, e.plan || "", e.method || "", paid, e.type !== "order" ? e.amount : (e.method === "Wallet" ? e.amount : 0), e.balanceAfter, e.retail || "", e.email || "", e.status || "", e.note || ""];
+    });
+  }
+  function downloadCsv(filename, rows) {
+    var head = ["Date", "Reseller", "Type", "Plan", "Paid with", "Order amount (PHP)", "Wallet change (PHP)", "Wallet balance after (PHP)", "Retail price (PHP)", "Customer email", "Status", "Note"];
+    var csv = [head].concat(rows).map(function (r) { return r.map(function (v) { v = String(v == null ? "" : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(","); }).join("\r\n");
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv" })); a.download = filename; a.click();
+  }
+  function walletCsv() { downloadCsv("3UKPH-wallet-" + walletName.replace(/\W+/g, "-") + ".csv", csvRows(walletName, walletLedger)); }
+  function allCsv() {
+    api("/admin/api/resellers").then(function (d) {
+      return Promise.all((d.members || []).map(function (m) {
+        return api("/admin/api/wallet?psid=" + encodeURIComponent(m.psid)).then(function (w) { return csvRows(m.name || m.psid, w.ledger || []); });
+      }));
+    }).then(function (parts) { downloadCsv("3UKPH-reseller-purchases.csv", [].concat.apply([], parts)); })
+      .catch(function (e) { alert(e.message); });
+  }
+
+  function saveTier() {
+    if (!current) return;
+    var tier = $("tierSelect").value;
+    $("tierStatus").className = "status"; $("tierStatus").textContent = "Saving…";
+    api("/admin/api/reseller", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ psid: current.psid, tier: tier }) })
+      .then(function () {
+        current.reseller = tier === "none" ? null : tier;
+        $("tierStatus").className = "status ok";
+        $("tierStatus").textContent = tier === "none" ? "Removed from resellers." : "✓ Approved as " + (tier === "gold" ? "Gold" : "Starter") + " reseller. They got a welcome message in Messenger.";
+        loadConversations(); loadResellers();
+      })
+      .catch(function (e) { $("tierStatus").className = "status err"; $("tierStatus").textContent = e.message; });
+  }
+
+  function uploadCosts() {
+    var f = $("costsFile").files[0];
+    if (!f) { $("costsStatus").className = "status err"; $("costsStatus").textContent = "Choose the .xlsx file first."; return; }
+    $("costsStatus").className = "status"; $("costsStatus").textContent = "Uploading…";
+    api("/admin/api/reseller-costs", { method: "POST", headers: { "Content-Type": "application/octet-stream" }, body: f })
+      .then(function (d) {
+        $("costsStatus").className = d.savedToDatabase ? "status ok" : "status err";
+        var cat = d.catalog ? (d.catalog.error ? " " + d.catalog.error : " Website, bot and partner API now use this file: " + d.catalog.plans + " plans (" + d.catalog.added + " new, " + d.catalog.removed + " removed, " + d.catalog.priceChanged + " price changes).") : "";
+        $("costsStatus").textContent = (d.savedToDatabase ? "✓ Reseller prices updated for " + d.plans + " plans." : "Loaded " + d.plans + " plans, but the database isn't connected, so they'll be lost on restart.") + cat;
+        loadResellers();
+      })
+      .catch(function (e) { $("costsStatus").className = "status err"; $("costsStatus").textContent = e.message; });
+  }
+
+  $("tierBtn").onclick = saveTier;
+  $("esimAddBtn").onclick = addEsim;
+  $("lookBtn").onclick = lookIccid;
+  $("txBtn").onclick = saveTx;
+  $("staffAddBtn").onclick = addStaff;
+  $("csvBtn").onclick = walletCsv;
+  function partnerSheet(scope) {
+    $("sheetStatus").className = "status"; $("sheetStatus").textContent = "Preparing the Excel file…";
+    fetch("/admin/api/partner-sheet?scope=" + scope, { headers: { "x-admin-key": key } }).then(function (r) {
+      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (d) { throw new Error(d.error || ("Error " + r.status)); });
+      var name = ((r.headers.get("Content-Disposition") || "").match(/filename="([^"]+)"/) || [])[1] || ("3UK-Partner-Rates-" + scope + ".xlsx");
+      return r.blob().then(function (b) {
+        var a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+        $("sheetStatus").className = "status ok"; $("sheetStatus").textContent = "✓ Downloaded " + name;
+      });
+    }).catch(function (e) { $("sheetStatus").className = "status err"; $("sheetStatus").textContent = e.message; });
+  }
+  $("sheetAsiaBtn").onclick = function () { partnerSheet("asia"); };
+  $("sheetAllBtn").onclick = function () { partnerSheet("all"); };
+  $("apiKeyBtn").onclick = createApiKey;
+  $("apiRevokeBtn").onclick = revokeApiKey;
+  $("allCsvBtn").onclick = allCsv;
+  $("costsBtn").onclick = uploadCosts;
+  // Installable app: register the service worker and offer an Install button.
+  if ("serviceWorker" in navigator) { navigator.serviceWorker.register("/admin/sw.js", { scope: "/admin/" }).catch(function () {}); }
+  var installEvt = null;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  if (standalone) $("installBtn").classList.add("hidden");   // already running as the installed app
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvt = e; });
+  window.addEventListener("appinstalled", function () { $("installBtn").classList.add("hidden"); $("installHelp").classList.add("hidden"); });
+  $("installBtn").onclick = function () {
+    if (installEvt) { installEvt.prompt(); installEvt.userChoice.then(function () { installEvt = null; }); return; }
+    $("installHelp").classList.toggle("hidden");   // browser didn't offer a prompt: show manual steps
+  };
+  $("installHelpClose").onclick = function () { $("installHelp").classList.add("hidden"); };
+  $("logoutBtn").onclick = function () {
+    if (!confirm("Sign out of the Admin Console on this device?")) return;
+    try { localStorage.removeItem("adminKey"); sessionStorage.removeItem("adminKey"); } catch (e) {}
+    location.reload();
+  };
+
+  $("loginBtn").onclick = login;
+  $("keyInput").addEventListener("keydown", function (e) { if (e.key === "Enter") login(); });
+  $("refreshBtn").onclick = loadConversations;
+  $("sendBtn").onclick = send;
+  $("resumeBtn").onclick = resume;
+  if (key) login();
+})();
+</script>
+</body>
+</html>
