@@ -40,18 +40,20 @@ function info(code) { return getP(code); }
 function list() { return Object.values(PARTNERS); } // the fixed partners (affiliates have their own console card)
 function listAffiliates() { return Object.values(DYN); }
 
-// Finds a partner code written anywhere in a message ("TRIPHAPPY", "ref: triphappy", "Partner: TRIPHAPPY").
+// Finds a partner code the customer gave on purpose. Strict, so that a customer who only talks ABOUT
+// the partner (e.g. asks about "TripHappy tours" or pastes a triphappy.ph link) is NOT linked to it.
+// Counts only:
+//   - a labelled code: "Partner: TRIPHAPPY" (added by our website), "ref TRIPHAPPY", "code: TRIPHAPPY", "referred by TRIPHAPPY"
+//   - a short message that is just the code: "TRIPHAPPY", "triphappy po", "TRIPHAPPY code"
 function findCodeInText(text) {
   const t = String(text || "").toUpperCase();
-  for (const code of Object.keys(PARTNERS)) {
-    if (new RegExp(`(^|[^A-Z0-9])${code}([^A-Z0-9]|$)`).test(t)) return code;
-    // Also "Trip Happy", "triphappy.ph", "trip-happy" (long codes only, to avoid false matches).
-    if (code.length >= 6 && t.replace(/[^A-Z0-9]/g, "").includes(code)) return code;
-  }
-  // Affiliate codes (letters + digits, e.g. MARIA482): exact word match only.
-  for (const [code, p] of Object.entries(DYN)) {
-    if (p.status === "paused") continue;
-    if (new RegExp(`(^|[^A-Z0-9])${code}([^A-Z0-9]|$)`).test(t)) return code;
+  const short = t.replace(/[^A-Z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
+  const fillers = new Set(["PO", "CODE", "PARTNER", "REF", "REFERRAL", "PROMO", "MY", "IS", "THE", "USE", "USING", "HI", "HELLO", "OPO", "YES"]);
+  const all = Object.keys(PARTNERS).concat(Object.entries(DYN).filter(([, p]) => p.status !== "paused").map(([c]) => c));
+  for (const code of all) {
+    if (new RegExp(`(^|\\n|[^A-Z0-9])(PARTNER|REF|REFERRAL|REFERRAL CODE|PARTNER CODE|CODE|REFERRED BY)\\s*[:=#-]?\\s*${code}([^A-Z0-9.]|$)`).test(t)) return code;
+    const words = short.split(" ");
+    if (words.length <= 4 && words.includes(code) && words.every((w) => w === code || fillers.has(w))) return code;
   }
   return null;
 }
@@ -142,6 +144,32 @@ async function recordPaid({ senderId, orderRef, amountPHP, plan, quantity, credi
   }
 }
 
+// Admin: take a wrongly credited order off a partner's statement, and (optionally) unlink that customer
+// so their future orders are not credited either. Returns the removed record or null.
+async function removeOrder(code, orderRef, { unlink = true } = {}) {
+  const p = getAny(code);
+  if (!p || !orderRef) return null;
+  let rows = [];
+  if (redis) {
+    const v = await redis(["LRANGE", `partner:orders:${p.code}`, "0", "-1"]).catch(() => []);
+    rows = v || [];
+  } else rows = (memOrders.get(p.code) || []).map((r) => JSON.stringify(r));
+  const hit = rows.find((x) => { try { return JSON.parse(x).orderRef === String(orderRef); } catch { return false; } });
+  if (!hit) return null;
+  const rec = JSON.parse(hit);
+  if (redis) await redis(["LREM", `partner:orders:${p.code}`, "1", hit]);
+  else memOrders.set(p.code, (memOrders.get(p.code) || []).filter((r) => r.orderRef !== rec.orderRef));
+  if (unlink && rec.customer) {
+    const link = await linkOf(rec.customer).catch(() => null);
+    if (link && link.code === p.code) {
+      memLink.delete(String(rec.customer));
+      if (redis) await redis(["DEL", `partner:link:${rec.customer}`]).catch(() => {});
+    }
+  }
+  console.log(`[partners] ${p.code}: removed ${rec.orderRef} (customer ${rec.customer})`);
+  return rec;
+}
+
 // All recorded orders for a partner, optionally for one month "YYYY-MM" (Manila time).
 async function statement(code, month) {
   const p = getAny(code);
@@ -160,4 +188,4 @@ async function statement(code, month) {
     creditedToWalletPHP: Math.round(credited * 100) / 100, stillToPayPHP: Math.round((commission - credited) * 100) / 100, wallet: await walletOf(p.code), rows };
 }
 
-module.exports = { init, isCode, info, list, listAffiliates, addDynamic, getAny, norm, findCodeInText, attach, linkOf, noteText, recordPaid, statement, walletOf, setWallet };
+module.exports = { init, isCode, info, list, listAffiliates, addDynamic, getAny, norm, findCodeInText, attach, linkOf, noteText, recordPaid, removeOrder, statement, walletOf, setWallet };

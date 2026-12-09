@@ -642,6 +642,7 @@
   // ---- Referral partners ----
   var ptData = null;
   (function () { var d = new Date(Date.now() + 8 * 3600000); $("ptMonth").value = d.toISOString().slice(0, 7); })();
+  function viaLabel(v) { return ({ "typed": "code in chat (typed, or from a partner link on our site)", "messenger link": "partner Messenger link", "website checkout": "partner website link" })[v] || v || "?"; }
   function peso(n) { return "₱" + Number(n || 0).toLocaleString("en-PH", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function loadPartners() {
     var m = $("ptAll").checked ? "" : $("ptMonth").value;
@@ -657,10 +658,11 @@
           (p.wallet ? "<option value='" + esc(p.wallet) + "' selected>" + esc(p.walletName || p.wallet) + "</option>" : "") +
           "</select> <button class='ghost' data-ptsave='" + esc(p.partner.code) + "'>Save</button></div>";
         if (!p.rows.length) return head + "<p>No paid orders yet.</p>";
-        return head + "<table style='width:100%;border-collapse:collapse;font-size:13px'><tr><th align=left>Date</th><th align=left>Customer</th><th align=left>Plan</th><th align=right>Paid</th><th align=right>Commission</th><th align=left>Paid</th></tr>" +
+        return head + "<table style='width:100%;border-collapse:collapse;font-size:13px'><tr><th align=left>Date</th><th align=left>Customer</th><th align=left>Plan</th><th align=right>Paid</th><th align=right>Commission</th><th align=left>Paid</th><th align=left>How linked</th><th></th></tr>" +
           p.rows.slice().reverse().map(function (r) {
             return "<tr><td>" + esc(fmt(r.at)) + "</td><td>" + esc(r.customerName || r.customer) + "</td><td>" + esc((r.quantity > 1 ? r.quantity + " × " : "") + r.plan) +
-              "</td><td align=right>" + peso(r.amountPHP) + "</td><td align=right>" + peso(r.commissionPHP) + "</td><td>" + (r.creditedToWallet ? "to wallet" : "monthly") + "</td></tr>";
+              "</td><td align=right>" + peso(r.amountPHP) + "</td><td align=right>" + peso(r.commissionPHP) + "</td><td>" + (r.creditedToWallet ? "to wallet" : "monthly") + "</td><td>" + esc(viaLabel(r.via)) + "</td>" +
+              "<td><button class='ghost' style='padding:2px 8px;font-size:12px' data-ptrm='" + esc(p.partner.code) + "|" + esc(r.orderRef) + "' title='Not a partner customer? Remove this order'>Remove</button></td></tr>";
           }).join("") + "</table>";
       }).join("<hr>");
       // Fill the wallet pickers with approved resellers.
@@ -673,6 +675,15 @@
           });
         });
       }).catch(function () {});
+      Array.prototype.forEach.call(document.querySelectorAll("[data-ptrm]"), function (b) {
+        b.onclick = function () {
+          var parts = b.getAttribute("data-ptrm").split("|");
+          if (!confirm("Remove this order from the partner's commission? The customer is also unlinked from the partner, and if the commission went to a wallet it is taken back.")) return;
+          api("/admin/api/partners/remove", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: parts[0], orderRef: parts[1] }) })
+            .then(function (d) { $("ptStatus").className = "status ok"; $("ptStatus").textContent = "✓ Removed " + parts[1] + "." + (d.reversedFromWalletPHP ? " " + peso(d.reversedFromWalletPHP) + " taken back from the wallet." : "") + (d.walletError ? " Wallet not changed: " + d.walletError : ""); loadPartners(); })
+            .catch(function (e) { $("ptStatus").className = "status err"; $("ptStatus").textContent = e.message; });
+        };
+      });
       Array.prototype.forEach.call(document.querySelectorAll("[data-ptsave]"), function (b) {
         b.onclick = function () {
           var code = b.getAttribute("data-ptsave"), sel = document.querySelector("[data-ptw='" + code + "']");

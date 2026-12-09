@@ -1869,6 +1869,24 @@ app.post("/admin/api/partners/wallet", requireAdmin, express.json(), async (req,
   } catch (e) { res.status(400).json({ error: e.message }); }
 });
 
+// Remove a wrongly credited order from a partner's statement. Unlinks the customer from that partner and,
+// if the commission was put in a wallet, takes it back out of that wallet.
+app.post("/admin/api/partners/remove", requireAdmin, express.json(), async (req, res) => {
+  try {
+    const b = req.body || {};
+    const rec = await partners.removeOrder(b.code, b.orderRef, { unlink: b.unlink !== false });
+    if (!rec) return res.status(404).json({ error: "That order is not on this partner's statement." });
+    let reversed = 0, walletError = null;
+    if (rec.creditedToWallet && rec.wallet && rec.commissionPHP > 0) {
+      try {
+        await reseller.walletTransaction(rec.wallet, { type: "adjust", amountPHP: -rec.commissionPHP, note: `Partner commission reversed on ${rec.orderRef} (customer was not a partner referral)`, by: "admin" });
+        reversed = rec.commissionPHP;
+      } catch (e) { walletError = e.message; }
+    }
+    res.json({ ok: true, removed: rec, reversedFromWalletPHP: reversed, walletError });
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
 app.post("/admin/api/deliver", requireAdmin, async (req, res) => {
   const b = req.body || {};
   const psid = String(b.psid || "");
