@@ -210,6 +210,7 @@ app.use("/qr", express.static(path.join(__dirname, "public", "qr")));
 
 // Privacy policy page (required by Meta for app review): <PUBLIC_URL>/privacy
 app.get("/privacy", (req, res) => res.sendFile(path.join(__dirname, "public", "privacy.html")));
+for (const pg of ["terms", "refund-policy", "dispute-resolution"]) app.get("/" + pg, (req, res) => res.sendFile(path.join(__dirname, "public", pg + ".html")));
 // One link for bios (TikTok, Instagram): choose WhatsApp or Messenger.
 app.get("/chat", (req, res) => res.sendFile(path.join(__dirname, "public", "chat.html")));
 
