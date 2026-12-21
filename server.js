@@ -853,21 +853,49 @@ async function runTool(name, input, senderId) {
           };
         }
         const customer = await getCustomerName(senderId);
-        await notifyAdmin({
+        const walletRef = "W-" + Date.now().toString(36).toUpperCase();
+        // Paid from the wallet: buy and send each eSIM automatically (one QR per eSIM), like a PayMongo order.
+        const autoWallet = AUTO_DELIVER && process.env.WALLET_AUTO_DELIVER !== "off";
+        notifyAdmin({
           title: `${resellerTag}order: ${plan.price} paid from WALLET`,
-          priority: "urgent",
+          priority: autoWallet ? "default" : "urgent",
           message:
             `Reseller: ${customer}${member.name ? ` (${member.name})` : ""}\n` +
             `Plan: ${planLabel}\n` +
             `Deducted ${plan.price} from their wallet (retail ${basePlan.price}). New balance: ${formatPHP(w.balance)}\n` +
-            `Email: ${email}\nDeliver via: ${input.deliverVia || "not specified"}\n` +
+            `Email: ${email}\nRef: ${walletRef}\n` +
             (input.notes ? `Notes: ${input.notes}\n` : "") +
-            "👉 Already paid -- send the eSIM. If you can't fulfil it, refund it in the Admin Console.",
+            (autoWallet ? "Sending the eSIM automatically; you'll get an alert if it fails." : "👉 Already paid -- send the eSIM. If you can't fulfil it, refund it in the Admin Console."),
           tags: "moneybag"
-        });
+        }).catch(() => {});
+        if (autoWallet) {
+          const unitPHP = Math.round((plan.pricePHP / qty) * 100) / 100;
+          const planId = basePlan.planId;
+          (async () => {
+            let done = 0;
+            try {
+              for (let i = 1; i <= qty; i++) {
+                if (i > 1) await new Promise((r) => setTimeout(r, 5000)); // let eSIMCard list the previous eSIM first
+                for (let t = 0; deliveryLocks.has(senderId) && t < 30; t++) await new Promise((r) => setTimeout(r, 2000));
+                await deliverEsim(senderId, planId, { auto: true, paidPHP: unitPHP, reference: qty > 1 ? `${walletRef}-${i}` : walletRef, method: "Reseller wallet", email, label: qty > 1 ? `eSIM ${i} of ${qty}` : "" });
+                done = i;
+              }
+            } catch (e) {
+              console.error(`[wallet] auto-delivery ${done + 1}/${qty} failed:`, e.message);
+              await notifyAdmin({ title: "WALLET order needs you", priority: "urgent", tags: "rotating_light",
+                message: `${customer} paid ${plan.price} from their wallet for ${planLabel} (ref ${walletRef}), but ` +
+                  (qty > 1 ? `only ${done} of ${qty} eSIMs were sent. ` : "the eSIM was NOT sent. ") +
+                  (e.bought ? "⚠️ The eSIM WAS bought but the QR didn't come back -- check eSIMCard > My eSIMs, don't buy again. " : "") +
+                  `${e.message}\n👉 Use 1-tap Deliver in the console (quantity ${qty - done}), or refund the wallet.` }).catch(() => {});
+              await adminSendText(senderId, `Your ${qty - done > 1 ? (qty - done) + " remaining eSIMs need" : "eSIM needs"} a quick check by our team; ${qty - done > 1 ? "they" : "it"} will be sent here shortly. Thank you for your patience! 🙏`).catch(() => {});
+            }
+          })();
+        }
         return {
           ok: true, plan: plan.name, price: plan.price, paymentMethod: "Reseller wallet", walletBalanceNow: formatPHP(w.balance),
-          instructionsForYou: `Tell the reseller the order is placed and ${plan.price} was deducted from their wallet; their remaining balance is ${formatPHP(w.balance)}. Their eSIM QR code arrives within about 5 minutes.`
+          instructionsForYou: `Tell the reseller the order is placed and ${plan.price} was deducted from their wallet; their remaining balance is ${formatPHP(w.balance)}. ` +
+            (autoWallet ? `${qty > 1 ? `All ${qty} eSIMs (one QR code each) are` : "The eSIM QR code is"} being sent here in this chat automatically within a few minutes, and also to ${email}. Do not promise a specific time beyond "a few minutes".`
+              : "Our team will send the eSIM QR code here shortly.")
         };
       }
 
