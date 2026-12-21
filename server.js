@@ -467,29 +467,10 @@ partners.init(UPSTASH_URL && UPSTASH_TOKEN ? redis : null);
 kit.init({ redis: UPSTASH_URL && UPSTASH_TOKEN ? redis : null, callClaude: (sys, user, max) => callClaudeText(sys, user, max, 0.9), findPlans: (q, n) => findPlansByText(q, n) });
 esims.init(UPSTASH_URL && UPSTASH_TOKEN ? redis : null);
 
-// Yesim (second supplier): cheaper Yesim plans replace eSIMCard ones automatically (see yesim.js).
+// Yesim is switched OFF (Dec 21, 2026): we sell eSIMCard only. Yesim plans are no longer added to the catalog
+// or bought. The wrapper below only keeps data-usage checks working for any Yesim eSIM sold before.
 const yesim = require("./yesim");
-{
-  const ps = require("./planSearch");
-  let byPkg = new Map(), byPkgAt = 0;
-  const findRaw = (packageId) => {
-    if (Date.now() - byPkgAt > 60000) { byPkg = new Map(allPlans().filter((p) => p.packageId).map((p) => [String(p.packageId), p])); byPkgAt = Date.now(); }
-    return byPkg.get(String(packageId)) || null;
-  };
-  yesim.wrapEsimcard(esims, { redis: UPSTASH_URL && UPSTASH_TOKEN ? redis : null, findRaw });
-  const refreshYesim = async () => {
-    if (!yesim.configured()) return;
-    try {
-      const n = await yesim.buildOverlayIndex();
-      ps.setOverlay(yesim.overlay);
-      byPkgAt = 0;
-      const st = yesim.overlayStats();
-      console.log(`[yesim] ${n} plan sizes loaded; ${st.swapped} of ${st.checked} matching plans are cheaper on Yesim; ${st.added} Yesim-only plans added${st.routing ? "" : " (routing OFF)"}`);
-    } catch (e) { console.error("[yesim] refresh failed:", yesim.redact(e.message)); }
-  };
-  setTimeout(refreshYesim, 5000);
-  setInterval(refreshYesim, 6 * 3600000).unref?.();
-}
+yesim.wrapEsimcard(esims, { redis: UPSTASH_URL && UPSTASH_TOKEN ? redis : null, findRaw: () => null });
 
 if (UPSTASH_URL && UPSTASH_TOKEN) {
   checkDiscountDb().then((r) => console.log(`[discount] Discount database: ${r.ok ? "✅" : "❌"} ${r.message}`));
@@ -3720,53 +3701,6 @@ async function handleWhatsAppMessage(m, profileName) {
 }
 
 // ---------------------------------------------------------------------
-// Yesim (second supplier), Phase 1: check the connection and make one test purchase with the test credit.
-//   https://3ukph.com/admin/yesim-check?key=ADMIN_KEY[&dest=Indonesia]
-//   https://3ukph.com/admin/yesim-test-order?key=ADMIN_KEY&plan=PLAN_ID&confirm=yes
-// ---------------------------------------------------------------------
-app.get("/admin/yesim-check", async (req, res) => {
-  if (!adminKeyOk(req.query.key)) return res.status(403).send("Wrong or missing key.");
-  res.type("text/plain");
-  if (!yesim.configured()) return res.send("YESIM_API_TOKEN is not set in Render yet.");
-  const out = [];
-  try {
-    const list = await yesim.plans({ fresh: true });
-    out.push(`✅ Connected to Yesim. ${list.length} plans loaded (currency: ${list[0] ? list[0].currency : "?"}).`);
-    const dests = req.query.dest ? [String(req.query.dest).slice(0, 40)] : ["Indonesia", "Thailand", "Europe", "United States", "Japan"];
-    for (const d of dests) {
-      const ps = (await yesim.findPlans(d)).filter((p) => p.dataGB >= 1).sort((a, b) => (a.dataGB - b.dataGB) || (a.days - b.days)).slice(0, 12);
-      out.push("", `== ${d} (${ps.length} shown) ==`);
-      ps.forEach((p) => out.push(`${p.name} | ${p.dataGB}GB / ${p.days} days | cost ${p.cost} ${p.currency} | plan=${p.id}`));
-    }
-  } catch (e) { out.push("❌ Plans: " + yesim.redact(e.message)); }
-  {
-    const st = yesim.overlayStats();
-    out.push("", `== Auto-routing: ${st.routing ? "ON" : "OFF"} | markup x${st.markup} | €1 = ₱${st.eurPhp} | ${st.swapped} of ${st.checked} matching plans now use Yesim, ${st.added || 0} Yesim-only plans added (updated ${st.at || "not yet"}) ==`);
-    const sw = allPlans().filter((p) => p.supplier === "yesim").sort((a, b) => a.destination.localeCompare(b.destination) || a.validityDays - b.validityDays);
-    const pick = req.query.dest ? sw.filter((p) => p.destination.toLowerCase() === String(req.query.dest).toLowerCase()) : sw.slice(0, 40);
-    pick.forEach((p) => out.push(`${p.destination} | ${p.data} / ${p.validityDays}d | ${p.yesimOnly ? "NEW (Yesim only)" : "was " + formatPHP(Math.round(p.esimcardRetailUSD * getRate() * 100) / 100)} -> now ${formatPHP(Math.round(p.retailPrice * getRate() * 100) / 100)} (cost ${formatPHP(Math.round(p.yesimCostUSD * getRate() * 100) / 100)})`));
-    if (!req.query.dest && sw.length > 40) out.push(`... and ${sw.length - 40} more (add &dest=Country to see one country)`);
-  }
-  try { const o = await yesim.orders(); out.push("", `Orders so far: ${o.length}`); } catch (e) { out.push("", "Orders: " + yesim.redact(e.message)); }
-  out.push("", "To test one purchase (uses the test credit): /admin/yesim-test-order?key=...&plan=PLAN_ID&confirm=yes");
-  res.send(out.join("\n"));
-});
-app.get("/admin/yesim-test-order", async (req, res) => {
-  if (!adminKeyOk(req.query.key)) return res.status(403).send("Wrong or missing key.");
-  res.type("text/plain");
-  if (!yesim.configured()) return res.send("YESIM_API_TOKEN is not set in Render yet.");
-  const plan = String(req.query.plan || "").trim();
-  if (!/^[0-9a-f]{32}$|^\d+$/i.test(plan)) return res.status(400).send("Add &plan=PLAN_ID (copy it from /admin/yesim-check).");
-  if (req.query.confirm !== "yes") return res.send(`This will BUY one eSIM with plan ${plan} using your Yesim balance. Add &confirm=yes to continue.`);
-  try {
-    const sim = await yesim.purchase(plan, "3UK-TEST-" + Date.now());
-    console.log("[yesim] test purchase ok, ICCID", sim.iccid);
-    let info = null; try { info = await yesim.simInfo(sim.iccid); } catch (_) {}
-    res.send([`✅ Test eSIM bought.`, `ICCID: ${sim.iccid}`, `LPA (QR text): ${sim.lpa}`, `SM-DP+: ${sim.smdp}`, `Activation code: ${sim.matching}`,
-      `iPhone one-tap install: ${sim.ios || "-"}`, info ? `Status: ${info.status} | data left: ${info.dataLeftMB} MB of ${info.dataPackageMB} MB` : ""].join("\n"));
-  } catch (e) { res.status(500).send("❌ " + yesim.redact(e.message)); }
-});
-
 // One-time: register the WhatsApp number with a 6-digit two-step verification PIN you choose.
 // Open https://3ukph.com/admin/whatsapp-register?key=YOUR_ADMIN_KEY&pin=123456
 app.get("/admin/whatsapp-register", async (req, res) => {
