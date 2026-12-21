@@ -2444,6 +2444,12 @@ app.post("/admin/api/reseller", requireAdmin, async (req, res) => {
   if (!["starter", "gold", "none"].includes(tier)) return res.status(400).json({ error: "Tier must be starter, gold or none." });
   try {
     const before = await reseller.getMember(psid);
+    // A staff number shares its reseller's record and wallet: never give it its own (empty) one or remove the owner from here.
+    if (before && before.staffOf) return res.status(409).json({ error: `This number is a staff number of reseller ${before.name || before.staffOf}. Its status follows that reseller; change it in the reseller's own chat, or remove it from the staff list.` });
+    if (tier === "none" && before && !req.body.force) {
+      const bal = await reseller.getBalance(psid).catch(() => 0);
+      if (bal > 0) return res.status(409).json({ error: `${before.name || "This reseller"} still has ${formatPHP(bal)} in their wallet. Refund or adjust it to ₱0 first, or confirm removal.`, needsForce: true, balance: bal });
+    }
     const member = tier === "none" ? await reseller.setMember(psid, null)
       : await reseller.setMember(psid, await (async () => {
           const app = await reseller.getApplicant(psid).catch(() => null);
@@ -2489,7 +2495,8 @@ app.get("/admin/api/resellers", requireAdmin, async (req, res) => {
     const withWallets = await Promise.all(members.map(async (m) => {
       const [balance, ledger] = await Promise.all([reseller.getBalance(m.psid), reseller.getLedger(m.psid, 1000)]);
       const staff = await reseller.listStaff(m.psid).catch(() => []);
-      return { ...m, balance, staffCount: staff.length, ...reseller.summarize(ledger) };
+      const name = m.name || (m.removed ? await getCustomerName(m.psid).catch(() => m.psid) : "");
+      return { ...m, name, balance, staffCount: staff.length, ...reseller.summarize(ledger) };
     }));
     res.json({ members: withWallets, costs: reseller.getCostsInfo() });
   } catch (e) { res.status(502).json({ error: e.message }); }

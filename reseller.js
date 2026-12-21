@@ -160,9 +160,20 @@ async function listMembers() {
   if (!redis) return [...membersMemory].filter(([k]) => !k.startsWith("applicant:")).map(([psid, r]) => ({ psid, ...r }));
   const keys = (await redis(["KEYS", "reseller:member:*"])) || [];
   const out = [];
+  const seen = new Set();
   for (const k of keys.slice(0, 200)) {
-    const r = await getOwnMember(k.split(":").pop()).catch(() => null);
-    if (r) out.push({ psid: k.split(":").pop(), ...r });
+    const id = k.split(":").pop();
+    const r = await getOwnMember(id).catch(() => null);
+    if (r) { out.push({ psid: id, ...r }); seen.add(id); }
+  }
+  // Wallets whose reseller record is gone (e.g. status saved as "Not a reseller" by mistake): still listed,
+  // so their balance and history never disappear from the console. Reapprove them in their chat.
+  const wkeys = [...((await redis(["KEYS", "reseller:wallet:*"]).catch(() => [])) || []), ...((await redis(["KEYS", "reseller:ledger:*"]).catch(() => [])) || [])];
+  for (const k of wkeys) {
+    const id = k.split(":").pop();
+    if (seen.has(id) || (await ownerOf(id)) !== id) continue;
+    seen.add(id);
+    out.push({ psid: id, tier: "removed", removed: true, name: "", contact: "", since: "" });
   }
   return out.sort((a, b) => String(a.since).localeCompare(String(b.since)));
 }
