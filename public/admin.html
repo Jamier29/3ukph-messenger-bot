@@ -262,6 +262,13 @@
         <button class="ghost" id="remDry">Who would get it now?</button>
         <a class="ghost" id="remPrev" href="#" style="text-decoration:none">See the email</a>
       </div>
+      <div class="row" style="margin-bottom:10px">
+        <b>🎉 New Year email:</b>
+        <button class="ghost" id="nyPrev">See the email</button>
+        <button class="ghost" id="nyList">Who will get it?</button>
+        <button class="ghost" id="nyTest">Send a test to me</button>
+        <button id="nySend">Send to buyers</button>
+      </div>
       <div class="status" id="brStatus"></div>
       <div id="brOut" class="help scrollbox" style="white-space:pre-wrap"></div>
     </section>
@@ -786,6 +793,35 @@
     $("brStatus").className = "status"; $("brStatus").textContent = "Sending…";
     api("/admin/api/brief?send=1").then(function (d) { $("brStatus").className = "status ok"; $("brStatus").textContent = "✓ Sent to your phone" + (d.emailed ? " and email." : ". (Email not sent: check BRIEF_EMAIL / email setup.)"); $("brOut").textContent = d.text; })
       .catch(function (e) { $("brStatus").className = "status err"; $("brStatus").textContent = e.message; });
+  };
+  function nyStat(cls, t) { $("brStatus").className = "status " + cls; $("brStatus").textContent = t; }
+  function nyPost(b) { return api("/admin/api/greeting", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }); }
+  function nyWatch() {
+    api("/admin/api/greeting").then(function (d) {
+      if (d.job.running) { nyStat("", "Sending… " + d.job.sent + " sent"); return setTimeout(nyWatch, 3000); }
+      nyStat(d.job.error ? "err" : "ok", (d.job.error ? "Stopped: " + d.job.error + ". " : "✓ Done. ") + d.job.sent + " sent now, " + d.alreadySent + " in total, " + d.remaining + " still waiting." + (d.remaining && !d.leftToday ? " Today's limit (" + d.batch + ") is reached: press Send again tomorrow." : ""));
+      $("nySend").disabled = false;
+    }).catch(function (e) { nyStat("err", e.message); $("nySend").disabled = false; });
+  }
+  $("nyPrev").onclick = function () {
+    fetch("/admin/api/greeting?preview=1", { headers: { "x-admin-key": key } }).then(function (r) { if (!r.ok) throw new Error("Error " + r.status); return r.text(); })
+      .then(function (h) { $("brOut").innerHTML = ""; var f = document.createElement("iframe"); f.setAttribute("sandbox", ""); f.style.cssText = "width:100%;height:760px;border:0"; f.srcdoc = h; $("brOut").appendChild(f); }).catch(function (e) { nyStat("err", e.message); });
+  };
+  $("nyList").onclick = function () {
+    $("brOut").textContent = "Loading…";
+    api("/admin/api/greeting?list=1").then(function (d) {
+      $("brOut").innerHTML = "<b>" + d.remaining + " will get it</b> · " + d.alreadySent + " already sent · " + d.unsubscribed + " unsubscribed (skipped) · reseller customers skipped · up to " + d.batch + " a day<br><br>" + d.next.map(function (c) { return esc(c.email) + (c.name ? " · " + esc(c.name) : ""); }).join("<br>");
+    }).catch(function (e) { $("brOut").textContent = e.message; });
+  };
+  $("nyTest").onclick = function () { nyStat("", "Sending test…"); nyPost({ test: true }).then(function (d) { nyStat("ok", "✓ Test sent to " + d.to); }).catch(function (e) { nyStat("err", e.message); }); };
+  $("nySend").onclick = function () {
+    $("nySend").disabled = true;
+    api("/admin/api/greeting").then(function (d) {
+      var n = Math.min(d.remaining, d.leftToday);
+      if (!n) { nyStat("ok", d.remaining ? "Today's limit is reached. " + d.remaining + " left: press Send again tomorrow." : "Everyone already got it. 🎉"); $("nySend").disabled = false; return; }
+      if (!confirm("Send the New Year email to " + n + " buyer(s) now? This can't be undone.")) { $("nySend").disabled = false; return; }
+      return nyPost({ send: true }).then(nyWatch);
+    }).catch(function (e) { nyStat("err", e.message); $("nySend").disabled = false; });
   };
   $("cuLoad").onclick = function () {
     $("brOut").textContent = "Loading…";
